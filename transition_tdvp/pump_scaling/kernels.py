@@ -60,9 +60,16 @@ def _round_pauli(y, cap, normalize, relative_tol=0.0):
     discarded = 0.0
     for j in range(y.n - 1):
         a = y.tensors[j]
-        u, s, vh = np.linalg.svd(
-            a.reshape(4 * a.shape[0], a.shape[-1]), full_matrices=False
-        )
+        core = a.reshape(4 * a.shape[0], a.shape[-1])
+        try:
+            u, s, vh = np.linalg.svd(core, full_matrices=False)
+        except np.linalg.LinAlgError:
+            if not np.isfinite(core).all():
+                raise
+            # QR iteration can resolve finite cores where divide-and-conquer fails.
+            from scipy.linalg import svd
+
+            u, s, vh = svd(core, full_matrices=False, lapack_driver="gesvd")
         if relative_tol:
             tails = np.r_[np.cumsum((s * s)[::-1])[::-1], 0.0]
             desired = max(1, int(np.flatnonzero(tails <= cut_budget)[0]))

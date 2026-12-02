@@ -1,0 +1,89 @@
+[
+  {
+    "n": 16,
+    "cap": 6,
+    "dimension": 5376,
+    "snapshot": "cap24_n16_g1_t1.0.npz",
+    "decoded_max_rank": 30,
+    "insertion_max_rank": 18,
+    "decoded": {
+      "prepare_s": 0.0022401670000000706,
+      "median_call_s": 0.023874249999999986,
+      "median_cpu_s": 0.004773999999999945,
+      "peak_alloc_mib": 2.1607818603515625,
+      "relative_difference": 0.0
+    },
+    "insertions": {
+      "prepare_s": 0.004171291999999882,
+      "median_call_s": 0.008877707999999984,
+      "median_cpu_s": 0.003567000000000098,
+      "peak_alloc_mib": 1.6179656982421875,
+      "relative_difference": 8.445777789478593e-16
+    },
+    "real": {
+      "prepare_s": 0.01080512499999986,
+      "median_call_s": 0.0022995420000000433,
+      "median_cpu_s": 0.0022969999999999935,
+      "peak_alloc_mib": 1.8331451416015625,
+      "relative_difference": 0.0
+    }
+  },
+  {
+    "n": 16,
+    "cap": 16,
+    "dimension": 34816,
+    "snapshot": "cap24_n16_g1_t1.0.npz",
+    "decoded_max_rank": 80,
+    "insertion_max_rank": 48,
+    "decoded": {
+      "prepare_s": 0.004795167000000156,
+      "median_call_s": 0.2382227079999999,
+      "median_cpu_s": 0.06726300000000007,
+      "peak_alloc_mib": 27.478191375732422,
+      "relative_difference": 0.0
+    },
+    "insertions": {
+      "prepare_s": 0.08925270800000007,
+      "median_call_s": 0.1078730409999995,
+      "median_cpu_s": 0.045731999999999884,
+      "peak_alloc_mib": 24.324703216552734,
+      "relative_difference": 2.4054474010101002e-15
+    },
+    "real": {
+      "prepare_s": 0.017330457999999993,
+      "median_call_s": 0.20543854200000045,
+      "median_cpu_s": 0.07330700000000001,
+      "peak_alloc_mib": 25.31613540649414,
+      "relative_difference": 0.0
+    }
+  },
+  {
+    "n": 32,
+    "cap": 16,
+    "dimension": 83968,
+    "snapshot": "cap24_n32_g1_t1.0.npz",
+    "decoded_max_rank": 80,
+    "insertion_max_rank": 48,
+    "decoded": {
+      "prepare_s": 0.008699415999999793,
+      "median_call_s": 0.5829535409999993,
+      "median_cpu_s": 0.17765999999999993,
+      "peak_alloc_mib": 56.116942405700684,
+      "relative_difference": 0.0
+    },
+    "insertions": {
+      "prepare_s": 0.2818952079999999,
+      "median_call_s": 0.30042316599999985,
+      "median_cpu_s": 0.09494700000000034,
+      "peak_alloc_mib": 52.239498138427734,
+      "relative_difference": 2.503109259644901e-15
+    },
+    "real": {
+      "prepare_s": 0.01366070800000152,
+      "median_call_s": 0.4564831250000001,
+      "median_cpu_s": 0.16491299999999942,
+      "peak_alloc_mib": 50.83070659637451,
+      "relative_difference": 0.0
+    }
+  }
+]

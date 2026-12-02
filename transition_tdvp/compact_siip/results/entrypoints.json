@@ -1,0 +1,82 @@
+[
+  {
+    "model": "ring",
+    "rate": 0.15,
+    "n": 4,
+    "reached": 0.125,
+    "frobenius_norm": 1.0000000000000004,
+    "matvecs": 50,
+    "forces": 13,
+    "peak_stored_bond": 2
+  },
+  {
+    "model": "ring",
+    "rate": 0.3,
+    "n": 4,
+    "reached": 0.125,
+    "frobenius_norm": 1.0,
+    "matvecs": 50,
+    "forces": 13,
+    "peak_stored_bond": 2
+  },
+  {
+    "model": "ring",
+    "rate": 0.44,
+    "n": 4,
+    "reached": 0.125,
+    "frobenius_norm": 1.0,
+    "matvecs": 50,
+    "forces": 13,
+    "peak_stored_bond": 2
+  },
+  {
+    "model": "ring",
+    "rate": 0.8,
+    "n": 4,
+    "reached": 0.125,
+    "frobenius_norm": 0.9999999999999999,
+    "matvecs": 47,
+    "forces": 13,
+    "peak_stored_bond": 2
+  },
+  {
+    "model": "pump",
+    "rate": 0,
+    "n": 4,
+    "reached": 0.125,
+    "frobenius_norm": 0.9999999999999994,
+    "matvecs": 106,
+    "forces": 37,
+    "peak_stored_bond": 16
+  },
+  {
+    "model": "pump",
+    "rate": 1,
+    "n": 4,
+    "reached": 0.125,
+    "frobenius_norm": 1.0000000000000002,
+    "matvecs": 112,
+    "forces": 40,
+    "peak_stored_bond": 16
+  },
+  {
+    "model": "spin",
+    "rate": 0,
+    "n": 4,
+    "reached": 0.125,
+    "frobenius_norm": 0.9999999999999996,
+    "matvecs": 289,
+    "forces": 13,
+    "peak_stored_bond": 11
+  },
+  {
+    "model": "spin",
+    "rate": 1,
+    "n": 4,
+    "reached": 0.125,
+    "frobenius_norm": 0.9999999999999998,
+    "matvecs": 284,
+    "forces": 16,
+    "peak_stored_bond": 7
+  }
+]

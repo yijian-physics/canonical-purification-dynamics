@@ -1,0 +1,26 @@
+[
+  {
+    "case": "window_n16",
+    "t": 0.08056758528303201,
+    "width": 8,
+    "factor_bond": 16,
+    "root_work_bond": 16,
+    "distance": 0.0015002166127555385,
+    "cut": 5.935819520909939e-06,
+    "density_trace_upper": 9.090342753215918e-05,
+    "signed_upper": 0.01163802044662306,
+    "seconds": 3.5861905
+  },
+  {
+    "case": "general_n16",
+    "t": 0.125,
+    "width": 8,
+    "factor_bond": 16,
+    "root_work_bond": 16,
+    "distance": 0.007804914444781461,
+    "cut": 7.202591047965694e-06,
+    "density_trace_upper": 0.00010880139900256802,
+    "signed_upper": 0.018904760439140997,
+    "seconds": 3.5569777499999997
+  }
+]

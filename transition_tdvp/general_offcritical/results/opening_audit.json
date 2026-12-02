@@ -1,0 +1,27 @@
+{
+  "cases": 10,
+  "accepted_receipts": 428,
+  "full_prefix_checks": 3,
+  "snapshot_checks": [
+    {
+      "tag": "coldlong",
+      "t": 4.0,
+      "upper": 0.005853865905821495
+    },
+    {
+      "tag": "long05",
+      "t": 1.0,
+      "upper": 0.004102684550323061
+    },
+    {
+      "tag": "cold05",
+      "t": 1.0,
+      "upper": 0.004211917557234912
+    },
+    {
+      "tag": "cold8",
+      "t": 8.0,
+      "upper": 0.001108933928127685
+    }
+  ]
+}

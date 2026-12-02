@@ -1,0 +1,115 @@
+{
+  "journals": 18,
+  "accepted_receipts": 564,
+  "rescored_worst": 18,
+  "cases": [
+    {
+      "case": "baseline_n8",
+      "accepted_receipts": 22,
+      "t_worst": 0.01,
+      "rescored_upper": 0.0025033753292632234
+    },
+    {
+      "case": "general_n10",
+      "accepted_receipts": 25,
+      "t_worst": 0.01,
+      "rescored_upper": 0.0034242985568402203
+    },
+    {
+      "case": "general_n12",
+      "accepted_receipts": 23,
+      "t_worst": 0.01,
+      "rescored_upper": 0.004245902033793058
+    },
+    {
+      "case": "general_n16",
+      "accepted_receipts": 17,
+      "t_worst": 0.125,
+      "rescored_upper": 2.0000000000000004
+    },
+    {
+      "case": "general_n6",
+      "accepted_receipts": 29,
+      "t_worst": 0.01,
+      "rescored_upper": 0.0016022811863976904
+    },
+    {
+      "case": "general_n8",
+      "accepted_receipts": 22,
+      "t_worst": 0.01,
+      "rescored_upper": 0.0025033753292632234
+    },
+    {
+      "case": "heldout_n8_g2",
+      "accepted_receipts": 20,
+      "t_worst": 0.01,
+      "rescored_upper": 0.0011917559497444438
+    },
+    {
+      "case": "long_n10",
+      "accepted_receipts": 34,
+      "t_worst": 0.01,
+      "rescored_upper": 0.0034242985568402203
+    },
+    {
+      "case": "long_n12",
+      "accepted_receipts": 32,
+      "t_worst": 0.01,
+      "rescored_upper": 0.004245902033793058
+    },
+    {
+      "case": "long_n8",
+      "accepted_receipts": 36,
+      "t_worst": 0.01,
+      "rescored_upper": 0.0025033753292632234
+    },
+    {
+      "case": "plain_n8",
+      "accepted_receipts": 114,
+      "t_worst": 0.6671647666354642,
+      "rescored_upper": 0.0026664862170241834
+    },
+    {
+      "case": "resolved_n10",
+      "accepted_receipts": 24,
+      "t_worst": 0.01,
+      "rescored_upper": 0.0034242985568402203
+    },
+    {
+      "case": "resolved_n12",
+      "accepted_receipts": 22,
+      "t_worst": 0.01,
+      "rescored_upper": 0.004245902033793058
+    },
+    {
+      "case": "resolved_n8",
+      "accepted_receipts": 26,
+      "t_worst": 0.01,
+      "rescored_upper": 0.0025033753292632234
+    },
+    {
+      "case": "smaller_open_n10",
+      "accepted_receipts": 41,
+      "t_worst": 0.2848528752163669,
+      "rescored_upper": 0.2809586897852224
+    },
+    {
+      "case": "tight_n10",
+      "accepted_receipts": 29,
+      "t_worst": 0.003,
+      "rescored_upper": 0.0006254308442779995
+    },
+    {
+      "case": "window_n10",
+      "accepted_receipts": 25,
+      "t_worst": 0.01,
+      "rescored_upper": 0.0034242985568402203
+    },
+    {
+      "case": "window_n16",
+      "accepted_receipts": 23,
+      "t_worst": 0.08056758528303201,
+      "rescored_upper": 1.9999999999999996
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "n": 16,
+    "file": "cap24_n16_g1_t1.0.npz",
+    "a_bond": 24,
+    "b_bond": 12,
+    "explicit": {
+      "median_cpu_s": 0.009868999999999961,
+      "peak_alloc_mib": 2.0763397216796875,
+      "distance": 0.0005754103768532829
+    },
+    "stream": {
+      "median_cpu_s": 0.005330000000000001,
+      "peak_alloc_mib": 0.30152130126953125,
+      "distance": 0.0005754103768532829
+    }
+  },
+  {
+    "n": 32,
+    "file": "cap24_n32_g1_t1.0.npz",
+    "a_bond": 24,
+    "b_bond": 12,
+    "explicit": {
+      "median_cpu_s": 0.02209250000000007,
+      "peak_alloc_mib": 4.6141815185546875,
+      "distance": 0.000939895727604909
+    },
+    "stream": {
+      "median_cpu_s": 0.012919499999999973,
+      "peak_alloc_mib": 0.30176544189453125,
+      "distance": 0.000939895727604909
+    }
+  },
+  {
+    "n": 64,
+    "file": "pruned_n64_g1_t1.0.npz",
+    "a_bond": 24,
+    "b_bond": 12,
+    "explicit": {
+      "median_cpu_s": 0.05031600000000003,
+      "peak_alloc_mib": 9.689865112304688,
+      "distance": 0.0014004215058633386
+    },
+    "stream": {
+      "median_cpu_s": 0.027283000000000057,
+      "peak_alloc_mib": 0.30225372314453125,
+      "distance": 0.0014004215058633386
+    }
+  }
+]

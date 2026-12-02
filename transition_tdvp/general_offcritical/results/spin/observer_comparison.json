@@ -1,0 +1,57 @@
+[
+  {
+    "tag": "general_n6",
+    "t": 0.01,
+    "primary_lower": 0.0016022811863976904,
+    "primary_upper": 0.0016022811863976904,
+    "upper": 0.06019629865384235,
+    "negative_upper": 0.0015880337418443986,
+    "density_trace_upper": 0.003251306762697751,
+    "window": 5,
+    "factor_bond": 10
+  },
+  {
+    "tag": "general_n8",
+    "t": 0.01,
+    "primary_lower": 0.0025033753292632234,
+    "primary_upper": 0.0025033753292632234,
+    "upper": 0.07869251917997451,
+    "negative_upper": 0.0024775636423151485,
+    "density_trace_upper": 0.005437202963527574,
+    "window": 5,
+    "factor_bond": 10
+  },
+  {
+    "tag": "general_n10",
+    "t": 0.01,
+    "primary_lower": 0.0034242985568402203,
+    "primary_upper": 0.0034242985568402203,
+    "upper": 0.09829326760529514,
+    "negative_upper": 0.0033866805189387565,
+    "density_trace_upper": 0.00837589329810885,
+    "window": 5,
+    "factor_bond": 10
+  },
+  {
+    "tag": "general_n12",
+    "t": 0.01,
+    "primary_lower": 0.004245902033793058,
+    "primary_upper": 0.004245902033793058,
+    "upper": 0.1145766052707146,
+    "negative_upper": 0.004198186334247378,
+    "density_trace_upper": 0.01127424179546151,
+    "window": 5,
+    "factor_bond": 10
+  },
+  {
+    "tag": "general_n16",
+    "t": 0.125,
+    "primary_lower": 0.0005775332540292706,
+    "primary_upper": 2.0000000000000004,
+    "upper": 0.07366411292705322,
+    "negative_upper": 0.007944600859784233,
+    "density_trace_upper": 0.0033379403650327473,
+    "window": 5,
+    "factor_bond": 10
+  }
+]

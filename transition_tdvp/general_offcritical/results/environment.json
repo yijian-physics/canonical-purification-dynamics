@@ -1,0 +1,13 @@
+{
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "python": "3.9.6 (default, Apr  7 2026, 02:38:40) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "base_commit": "5b0dc0156a3c5f56ff350d7cdeaeab1d239fee0b",
+  "threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "timings": "One BLAS thread per process on a shared host. Reference scoring timed separately."
+}

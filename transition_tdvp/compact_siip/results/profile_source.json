@@ -1,0 +1,80 @@
+[
+  {
+    "n": 16,
+    "cap": 6,
+    "dimension": 5376,
+    "snapshot": "cap24_n16_g1_t1.0.npz",
+    "decoded_max_rank": 30,
+    "insertion_max_rank": 18,
+    "dense_rails": {
+      "prepare_s": 0.0027050419999996578,
+      "median_call_s": 0.029211624999999852,
+      "peak_alloc_mib": 2.1246185302734375,
+      "relative_difference": 0.0
+    },
+    "spin_direct": {
+      "prepare_s": 9.589999998560472e-07,
+      "median_call_s": 0.013011167000000157,
+      "peak_alloc_mib": 1.9919042587280273,
+      "relative_difference": 0.0
+    },
+    "factorized": {
+      "prepare_s": 0.001674334000000055,
+      "median_call_s": 0.006108791000000391,
+      "peak_alloc_mib": 0.9129638671875,
+      "relative_difference": 7.284045226670351e-16
+    }
+  },
+  {
+    "n": 16,
+    "cap": 16,
+    "dimension": 34816,
+    "snapshot": "cap24_n16_g1_t1.0.npz",
+    "decoded_max_rank": 80,
+    "insertion_max_rank": 48,
+    "dense_rails": {
+      "prepare_s": 0.0034406670000000084,
+      "median_call_s": 0.20011479099999985,
+      "peak_alloc_mib": 21.710784912109375,
+      "relative_difference": 0.0
+    },
+    "spin_direct": {
+      "prepare_s": 9.58000000217396e-07,
+      "median_call_s": 0.22734604200000064,
+      "peak_alloc_mib": 21.577972412109375,
+      "relative_difference": 0.0
+    },
+    "factorized": {
+      "prepare_s": 0.0010689579999993981,
+      "median_call_s": 0.1802175419999994,
+      "peak_alloc_mib": 14.69594955444336,
+      "relative_difference": 1.4241126394627874e-15
+    }
+  },
+  {
+    "n": 32,
+    "cap": 16,
+    "dimension": 83968,
+    "snapshot": "cap24_n32_g1_t1.0.npz",
+    "decoded_max_rank": 80,
+    "insertion_max_rank": 48,
+    "dense_rails": {
+      "prepare_s": 0.03354783300000008,
+      "median_call_s": 0.4908267500000001,
+      "peak_alloc_mib": 43.61685752868652,
+      "relative_difference": 0.0
+    },
+    "spin_direct": {
+      "prepare_s": 3.4580000001227518e-06,
+      "median_call_s": 0.4431984590000013,
+      "peak_alloc_mib": 43.338226318359375,
+      "relative_difference": 0.0
+    },
+    "factorized": {
+      "prepare_s": 0.007264834000000775,
+      "median_call_s": 0.37537295799999804,
+      "peak_alloc_mib": 27.49038314819336,
+      "relative_difference": 1.6297188659495743e-15
+    }
+  }
+]

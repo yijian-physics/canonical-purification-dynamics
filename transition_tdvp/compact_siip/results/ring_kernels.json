@@ -1,0 +1,65 @@
+[
+  {
+    "n": 10,
+    "t": 0.125,
+    "root_bond": 20,
+    "square_bond": 110,
+    "dimension": 512,
+    "relative_action_difference": 4.233161381814701e-16,
+    "action_seconds": [
+      0.0018444999999999896,
+      0.0011351666666666687
+    ],
+    "charge_setup_seconds": 0.002319000000000071,
+    "square_round_seconds": [
+      0.0027009999999999534,
+      0.0021849999999999925
+    ],
+    "source_project_seconds": [
+      0.0014310000000001821,
+      0.0009799999999999809
+    ]
+  },
+  {
+    "n": 14,
+    "t": 0.125,
+    "root_bond": 20,
+    "square_bond": 110,
+    "dimension": 2080,
+    "relative_action_difference": 5.828534903032779e-16,
+    "action_seconds": [
+      0.008955166666666662,
+      0.002589666666666638
+    ],
+    "charge_setup_seconds": 0.0036369999999998903,
+    "square_round_seconds": [
+      0.010047999999999835,
+      0.009926999999999797
+    ],
+    "source_project_seconds": [
+      0.00525299999999973,
+      0.003217999999999943
+    ]
+  },
+  {
+    "n": 20,
+    "t": 0.125,
+    "root_bond": 20,
+    "square_bond": 110,
+    "dimension": 4480,
+    "relative_action_difference": 9.533743058671677e-16,
+    "action_seconds": [
+      0.014379333333333374,
+      0.005645500000000044
+    ],
+    "charge_setup_seconds": 0.008907000000000664,
+    "square_round_seconds": [
+      0.02383100000000038,
+      0.02415099999999981
+    ],
+    "source_project_seconds": [
+      0.0114510000000001,
+      0.005393999999999899
+    ]
+  }
+]

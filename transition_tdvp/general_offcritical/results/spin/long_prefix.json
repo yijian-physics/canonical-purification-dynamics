@@ -1,0 +1,14 @@
+{
+  "8": {
+    "identical_accepted_times_and_upper_errors": true,
+    "receipts_through_4": 26
+  },
+  "10": {
+    "identical_accepted_times_and_upper_errors": true,
+    "receipts_through_4": 24
+  },
+  "12": {
+    "identical_accepted_times_and_upper_errors": true,
+    "receipts_through_4": 22
+  }
+}

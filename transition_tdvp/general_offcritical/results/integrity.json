@@ -1,0 +1,18 @@
+{
+  "pump_scaling": {
+    "verified_entries": 298,
+    "manifest_sha256": "a8e9f0ff1a5bafb017f69379249e58cf1c7e39fc5775a317cb027f04979036ef"
+  },
+  "unified_siip": {
+    "verified_entries": 454,
+    "manifest_sha256": "8c9e320866508335ec95055e948f2495c219f21b50d5d8ad439266720c91bbe8"
+  },
+  "offcritical_siip": {
+    "verified_entries": 255,
+    "manifest_sha256": "66ae8fa1163a69c2ed007ddb901256c680433fd023ffd8a7c0d89760bf11e0d8"
+  },
+  "scalable_siip": {
+    "verified_entries": 468,
+    "manifest_sha256": "a4c1726d04698fe6ab1eced94a3ef6779bd810829c6425c60febe2b8769b042f"
+  }
+}

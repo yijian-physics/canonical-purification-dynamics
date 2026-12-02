@@ -1,0 +1,38 @@
+[
+  {
+    "input": "cap24_n16_g1_t1.0.npz",
+    "n": 16,
+    "t": 1.0,
+    "radius": 4,
+    "root_bond": 24,
+    "compile_seconds": 0.00726970799999993,
+    "unique_transfers": 718,
+    "compiled_seconds": 0.03977299999999995,
+    "dense_seconds": 0.21026104199999995,
+    "relative_difference": 1.4183713884984446e-15
+  },
+  {
+    "input": "cap24_n32_g1_t1.0.npz",
+    "n": 32,
+    "t": 1.0,
+    "radius": 4,
+    "root_bond": 24,
+    "compile_seconds": 0.01920008400000006,
+    "unique_transfers": 1678,
+    "compiled_seconds": 0.08335199999999987,
+    "dense_seconds": 2.0270481670000002,
+    "relative_difference": 1.5334714981537442e-15
+  },
+  {
+    "input": "pruned_n64_g1_t1.0.npz",
+    "n": 64,
+    "t": 1.0,
+    "radius": 4,
+    "root_bond": 24,
+    "compile_seconds": 0.05624979200000002,
+    "unique_transfers": 3598,
+    "compiled_seconds": 0.2050376250000001,
+    "dense_seconds": null,
+    "relative_difference": null
+  }
+]

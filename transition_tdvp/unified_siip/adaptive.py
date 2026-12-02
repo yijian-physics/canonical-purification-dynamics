@@ -58,9 +58,10 @@ class Config:
             raise ValueError("invalid adaptive integration budgets")
 
 
-def proposal(adapter, x, t, h, cap, c, prior, reuse=False):
+def proposal(adapter, x, t, h, cap, c, prior, reuse=False, *, stages=None):
     """Lawson BS3(2) or Heun/Euler in t, or sqrt(t) after a separate opening."""
-    stages = []
+    if stages is None:
+        stages = []
     cuts = []
     work = max(cap, int(np.ceil(c.work_factor * cap)))
     square_time = c.opening > 0
@@ -211,35 +212,79 @@ def evolve(adapter, T, config=None, checkpoints=(), *, initial=None, start_time=
             )
             return
         start = perf_counter()
-        if t == 0 and opening > 0:
-            y, info = adapter.open(h, cap, max(cap, int(np.ceil(c.work_factor * cap))))
-            _, cut = adapter.retract(y, cap)
-            row = dict(
-                error=0.0,
-                compression=float(info.get("compression", cut)),
-                stages=[],
-                order=2,
-                opening=info,
+        is_opening = t == 0 and opening > 0
+        stages = []
+        try:
+            if is_opening:
+                y, info = adapter.open(
+                    h, cap, max(cap, int(np.ceil(c.work_factor * cap)))
+                )
+                cut = (
+                    info["compression"]
+                    if "compression" in info
+                    else adapter.retract(y, cap)[1]
+                )
+                row = dict(
+                    error=0.0,
+                    compression=float(cut),
+                    stages=stages,
+                    order=2,
+                    opening=info,
+                )
+                candidate_prior = None
+            else:
+                y, candidate_prior, row = proposal(
+                    adapter,
+                    x,
+                    t,
+                    h,
+                    cap,
+                    c,
+                    prior,
+                    reuse=prior_cap == cap,
+                    stages=stages,
+                )
+            error = row["error"]
+            compression = row["compression"]
+            displacement = float(adapter.distance(x, y))
+            negative = 0.0
+            trigger = (
+                displacement > 0.1
+                or any(z.get("negative_curvature", False) for z in row["stages"])
+                or steps % 8 == 0
             )
-            candidate_prior = None
-        else:
-            y, candidate_prior, row = proposal(
-                adapter, x, t, h, cap, c, prior, reuse=prior_cap == cap
+            if c.positivity and trigger:
+                check = adapter.positivity(y)
+                negative = float(check["negative"])
+                positivity_checks += 1
+                row["positivity"] = check
+        except np.linalg.LinAlgError as exc:
+            if not c.adaptive_time:
+                raise
+            elapsed += perf_counter() - start
+            rejections += 1
+            if is_opening:
+                opening = h * 0.5
+            else:
+                width = h * 0.5
+            yield (
+                t,
+                x,
+                dict(
+                    kind="opening" if is_opening else "step",
+                    accepted=False,
+                    reason="factorization failure",
+                    detail=str(exc),
+                    proposed=t + h,
+                    h=h,
+                    cap=cap,
+                    bond=adapter.bond(x),
+                    seconds=elapsed,
+                    stages=stages,
+                    positivity_checks=positivity_checks,
+                ),
             )
-        error = row["error"]
-        compression = row["compression"]
-        displacement = float(adapter.distance(x, y))
-        negative = 0.0
-        trigger = (
-            displacement > 0.1
-            or any(z.get("negative_curvature", False) for z in row["stages"])
-            or steps % 8 == 0
-        )
-        if c.positivity and trigger:
-            check = adapter.positivity(y)
-            negative = float(check["negative"])
-            positivity_checks += 1
-            row["positivity"] = check
+            continue
         elapsed += perf_counter() - start
         finite = np.isfinite([error, compression, displacement, negative]).all()
         time_ok = error <= c.atol or not c.adaptive_time
@@ -248,7 +293,7 @@ def evolve(adapter, T, config=None, checkpoints=(), *, initial=None, start_time=
         sign_ok = negative <= sign_limit
         accepted = finite and time_ok and sign_ok and (bond_ok or not c.adaptive_bond)
         row.update(
-            kind="opening" if t == 0 and opening > 0 else "step",
+            kind="opening" if is_opening else "step",
             accepted=bool(accepted),
             proposed=t + h,
             h=h,
