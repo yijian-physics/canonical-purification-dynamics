@@ -1,0 +1,56 @@
+{
+  "physical_validation": {
+    "rank_profiles": 300,
+    "replayed_rank_profiles": 3,
+    "bulk_values": 270,
+    "gaussian_quadratures": 135,
+    "max_entropy_quadrature_discrepancy": 3.375035451674731e-14,
+    "equal_activity_pairs": 42
+  },
+  "trajectories": {
+    "cases": {
+      "ring": 82,
+      "pump": 36,
+      "spin": 46
+    },
+    "horizons_completed": 151,
+    "threshold_comparisons": 180,
+    "recorded_steps": 7369
+  },
+  "status": "passed",
+  "pump_archive": {
+    "cases": 36,
+    "complete": 29,
+    "gated": 18,
+    "gated_complete": 11,
+    "force_stages": 4658,
+    "rank_scored_noninitial_endpoints": 322,
+    "replayed_roots": 10,
+    "max_signed_replay_difference": 0.0
+  },
+  "ring_archive": {
+    "exact_terminal_replays": 66,
+    "cases": 82,
+    "archived": 29,
+    "accepted_steps": 4185,
+    "stages": 15900,
+    "complete": 81,
+    "outward_endpoints": 467,
+    "new": 53,
+    "spatial_profiles": 1056,
+    "statistical_witnesses": 12,
+    "finite_gaps": 40,
+    "largest_replay_difference": 8.881784197001252e-16,
+    "missing": []
+  },
+  "spin_archive": {
+    "practical_cases": 31,
+    "completed": 28,
+    "every_endpoint_scores": 1402,
+    "replayed_snapshots": 15,
+    "guard_cases": 15,
+    "guard_completed": 13,
+    "guard_accepted_noninitial": 254,
+    "guard_rejected": 16
+  }
+}

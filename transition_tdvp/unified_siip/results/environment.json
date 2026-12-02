@@ -1,0 +1,12 @@
+{
+  "parent_revision": "ee0ab7f29e297a69a1488208cc64f763f2a9b676",
+  "branch": "research/unified-adaptive-siip",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "python": "3.9.6 (default, Apr  7 2026, 02:38:40) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "hardware": "Apple M2 (from parent study environment; sysctl unavailable in current sandbox)",
+  "blas_threads": 1,
+  "measurements": "Shared host with concurrent jobs; evolution and independent scoring accounted separately."
+}

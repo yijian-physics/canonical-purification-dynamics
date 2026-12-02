@@ -1,0 +1,107 @@
+{
+  "model": "pump",
+  "n": 10,
+  "cap": 1024,
+  "mesh": 0.15,
+  "opening": 0.0009765625,
+  "cutoff": 1e-08,
+  "scheme": "guarded",
+  "requested": 8.0,
+  "reached": 0.115,
+  "status": "wall budget",
+  "steps": 36,
+  "evolution_seconds": 200.947352709,
+  "scoring_seconds": 12.712203666000022,
+  "records": [
+    {
+      "t": 0.0,
+      "steps": 0,
+      "signed": 0.0,
+      "negative": 0.0,
+      "norm": 1.0,
+      "bond": 1024,
+      "projected_out": 0.0,
+      "discard": 0.0
+    },
+    {
+      "t": 0.0009765625,
+      "steps": 0,
+      "signed": 3.837794680204057e-16,
+      "negative": 1.5445981108822408e-17,
+      "norm": 1.0,
+      "bond": 1024,
+      "projected_out": 0.0,
+      "discard": 0.0
+    },
+    {
+      "t": 0.002,
+      "steps": 6,
+      "signed": 1.82150658680609e-08,
+      "negative": 1.8825195814568864e-17,
+      "norm": 1.0,
+      "bond": 1024,
+      "projected_out": 0.0,
+      "discard": 0.0
+    },
+    {
+      "t": 0.005,
+      "steps": 13,
+      "signed": 5.287091684437071e-08,
+      "negative": 2.5350967082372806e-17,
+      "norm": 0.9999999999999998,
+      "bond": 1024,
+      "projected_out": 0.0,
+      "discard": 0.0
+    },
+    {
+      "t": 0.01,
+      "steps": 18,
+      "signed": 1.2504017865086258e-07,
+      "negative": 2.911296163994462e-17,
+      "norm": 1.0000000000000007,
+      "bond": 1024,
+      "projected_out": 0.0,
+      "discard": 0.0
+    },
+    {
+      "t": 0.025,
+      "steps": 25,
+      "signed": 3.343737346690457e-07,
+      "negative": 8.738181768006974e-17,
+      "norm": 1.0,
+      "bond": 1024,
+      "projected_out": 0.0,
+      "discard": 0.0
+    },
+    {
+      "t": 0.05,
+      "steps": 30,
+      "signed": 9.90569908538324e-07,
+      "negative": 9.377726594236731e-17,
+      "norm": 1.0000000000000002,
+      "bond": 1024,
+      "projected_out": 0.0,
+      "discard": 0.0
+    },
+    {
+      "t": 0.1,
+      "steps": 35,
+      "signed": 3.114855463062047e-06,
+      "negative": 1.3224654056742662e-16,
+      "norm": 0.9999999999999997,
+      "bond": 1024,
+      "projected_out": 0.0,
+      "discard": 0.0
+    },
+    {
+      "t": 0.115,
+      "steps": 36,
+      "signed": 4.078079934079965e-06,
+      "negative": 1.3580611134093946e-16,
+      "norm": 0.9999999999999997,
+      "bond": 1024,
+      "projected_out": 0.0,
+      "discard": 0.0
+    }
+  ]
+}

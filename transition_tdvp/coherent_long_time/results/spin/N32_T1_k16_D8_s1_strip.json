@@ -1,0 +1,31 @@
+{
+  "n": 32,
+  "t": 1.0,
+  "degree": 16,
+  "cap": 8,
+  "method": "positive Fourier factor",
+  "lower": 0.03530783695930441,
+  "upper": 9.197948146171507,
+  "row_radius": 31.9701355072231,
+  "polynomial_lower": 0.19102063401187583,
+  "uniform_tail": 0.01894701346807418,
+  "rounding": 0.02239583397301046,
+  "normalization": 0.0014468288358695514,
+  "density_rms": 0.0033373778919804408,
+  "residual_bound": 0.0639995955129316,
+  "cp_bound": 0.042789676276954194,
+  "root_bond": 16,
+  "peak_bond": 256,
+  "seconds": 0.9955142090000004,
+  "status": "returned",
+  "case": {
+    "n": 32,
+    "t": 1.0,
+    "degree": 16,
+    "cap": 8,
+    "check_square": true,
+    "spectral": "strip"
+  },
+  "elapsed": 0.9957225410000001,
+  "process_peak_bytes": 450428928
+}

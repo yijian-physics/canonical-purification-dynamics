@@ -1,0 +1,31 @@
+{
+  "n": 16,
+  "t": 0.5,
+  "degree": 16,
+  "cap": 8,
+  "method": "positive Chebyshev",
+  "lower": 0.01846254918792221,
+  "upper": 31.743959869078967,
+  "row_radius": 101.75047807078977,
+  "polynomial_lower": 0.10869178819340189,
+  "uniform_tail": 0.10869178819340189,
+  "rounding": 0.6408680369576115,
+  "normalization": 0.005707073058067946,
+  "density_rms": 0.04340410567659562,
+  "residual_bound": 1.4957796672394115,
+  "cp_bound": 0.7552668982090813,
+  "root_bond": 16,
+  "peak_bond": 256,
+  "seconds": 0.423888625,
+  "status": "returned",
+  "case": {
+    "n": 16,
+    "t": 0.5,
+    "degree": 16,
+    "cap": 8,
+    "check_square": true,
+    "spectral": "strip"
+  },
+  "elapsed": 0.424052541,
+  "process_peak_bytes": 206979072
+}

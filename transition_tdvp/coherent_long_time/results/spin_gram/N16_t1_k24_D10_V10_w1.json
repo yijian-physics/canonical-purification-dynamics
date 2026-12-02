@@ -1,0 +1,21 @@
+{
+  "n": 16,
+  "t": 1.0,
+  "degree": 24,
+  "cap": 10,
+  "work_cap": 10,
+  "root_bond": 100,
+  "factor_bond": 10,
+  "spectral_lower": 0.24013626269204033,
+  "spectral_upper": 2.719366640410582,
+  "proposal_upper": 2.719366640410582,
+  "window": 1.0,
+  "normalization": 0.9999999992326207,
+  "hermitian_root_compression": 7.389609836386813e-07,
+  "proxy_square_residual": 1.3318409310982222e-06,
+  "cp_bound": 4.934720435492325e-06,
+  "negative": 0.0,
+  "seconds": 2.0461121250000005,
+  "method": "Clenshaw Gram with physical residual",
+  "worker_peak_bytes": 58720256
+}

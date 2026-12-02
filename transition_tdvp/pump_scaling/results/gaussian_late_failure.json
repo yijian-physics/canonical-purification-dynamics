@@ -1,0 +1,191 @@
+[
+  {
+    "tag": "new_gaussian_n8_g1_t1.0",
+    "t": 1.0,
+    "cov_min": 0.6321022434212307,
+    "cov_max": 0.9921566801172929,
+    "cross_min": 0.08821357141645401,
+    "cross_gaussian_defect": 1.323490114801617e-06,
+    "negative_root_norm": 0.0,
+    "commutator": 3.3536936320179734e-05,
+    "legacy": {
+      "knorm": 0.9583870434806383,
+      "fnorm": 0.9578491766598657,
+      "cov_defect": 5.996947134957488e-06,
+      "root_radial": -8.326672684688674e-17
+    },
+    "gaussian": {
+      "knorm": 0.9583886168843944,
+      "fnorm": 0.9578507480130233,
+      "cov_defect": 6.707309958550654e-07,
+      "root_radial": -5.551115123125783e-16
+    },
+    "measured": {
+      "knorm": 0.9583901899209043,
+      "fnorm": 0.9578523192364715,
+      "cov_defect": 4.3358092059211985e-15,
+      "root_radial": -2.220446049250313e-16
+    },
+    "hybrid": {
+      "knorm": 0.958387043863801,
+      "fnorm": 0.9578491768056696,
+      "cov_defect": 1.3424466261366338e-06,
+      "root_radial": 1.6653345369377348e-16
+    }
+  },
+  {
+    "tag": "new_gaussian_n8_g1_terminal",
+    "t": 5.9536287842621185,
+    "cov_min": 0.9940222340872793,
+    "cov_max": 0.9999998080743353,
+    "cross_min": -0.07708308780576377,
+    "cross_gaussian_defect": 0.15858499181971522,
+    "negative_root_norm": 0.07948732068039042,
+    "commutator": 0.00023051496796510347,
+    "legacy": {
+      "knorm": 0.1950451663421575,
+      "fnorm": 0.19504403554920302,
+      "cov_defect": 5.1990605433361345e-05,
+      "root_radial": -1.1113072267976424e-17
+    },
+    "gaussian": {
+      "knorm": 0.19505843629153424,
+      "fnorm": 0.19503953427830498,
+      "cov_defect": 0.05802451747808456,
+      "root_radial": 3.63207727782645e-18
+    },
+    "measured": "measured cross moment has a negative branch defect",
+    "hybrid": {
+      "knorm": 0.19504364364493332,
+      "fnorm": 0.19504251758285837,
+      "cov_defect": 0.0001041423443591727,
+      "root_radial": 2.88397777881144e-17
+    }
+  },
+  {
+    "tag": "new_measured_n8_g1_t1.0",
+    "t": 1.0,
+    "cov_min": 0.6321032751828802,
+    "cov_max": 0.992156330957362,
+    "cross_min": 0.08821549447174233,
+    "cross_gaussian_defect": 1.3729387973152276e-06,
+    "negative_root_norm": 0.0,
+    "commutator": 3.4766410679291334e-05,
+    "legacy": {
+      "knorm": 0.9583904227582024,
+      "fnorm": 0.9578210382737218,
+      "cov_defect": 6.36123473851991e-06,
+      "root_radial": 4.1633363423443375e-16
+    },
+    "gaussian": {
+      "knorm": 0.9583920667535322,
+      "fnorm": 0.9578226800494919,
+      "cov_defect": 6.973058150602351e-07,
+      "root_radial": 1.6653345369377348e-16
+    },
+    "measured": {
+      "knorm": 0.958393710389986,
+      "fnorm": 0.9578243217068405,
+      "cov_defect": 6.069121412014734e-15,
+      "root_radial": -1.942890293094024e-16
+    },
+    "hybrid": {
+      "knorm": 0.9583904231340425,
+      "fnorm": 0.9578210384092559,
+      "cov_defect": 1.3952995734887607e-06,
+      "root_radial": 1.665334536937735e-16
+    }
+  },
+  {
+    "tag": "new_measured_n8_g1_terminal",
+    "t": 3.0419064914751353,
+    "cov_min": 0.9522529503240063,
+    "cov_max": 0.9999996243071002,
+    "cross_min": 0.0004449097731985999,
+    "cross_gaussian_defect": 0.0001811837624423926,
+    "negative_root_norm": 0.0002532607910531103,
+    "commutator": 1.6022533538752495e-06,
+    "legacy": {
+      "knorm": 0.1720073945045011,
+      "fnorm": 0.1719652388890459,
+      "cov_defect": 1.4435281267722395e-06,
+      "root_radial": 6.765421556309548e-17
+    },
+    "gaussian": {
+      "knorm": 0.17201612556065926,
+      "fnorm": 0.17197377746023917,
+      "cov_defect": 7.506133494908206e-07,
+      "root_radial": 1.0581813203458523e-16
+    },
+    "measured": {
+      "knorm": 0.17202784583653175,
+      "fnorm": 0.17198525828255387,
+      "cov_defect": 4.079226463827179e-15,
+      "root_radial": 3.469446951953608e-18
+    },
+    "hybrid": {
+      "knorm": 0.17200739456082484,
+      "fnorm": 0.1719652389087841,
+      "cov_defect": 1.4069963606913982e-06,
+      "root_radial": 1.0408340855860829e-17
+    }
+  },
+  {
+    "tag": "num_predict_n8_g1_terminal",
+    "t": 8.0,
+    "cov_min": 0.9996686289408278,
+    "cov_max": 0.9999998855495961,
+    "cross_min": -7.906565501133651e-07,
+    "cross_gaussian_defect": 0.0008273839801369798,
+    "negative_root_norm": 0.0003084792734639697,
+    "commutator": 1.2056191338441073e-07,
+    "legacy": {
+      "knorm": 0.010805153566578289,
+      "fnorm": 0.010804473599334072,
+      "cov_defect": 1.3259726676360012e-06,
+      "root_radial": 2.439454888092385e-19
+    },
+    "gaussian": {
+      "knorm": 0.010934819797034664,
+      "fnorm": 0.01093329156879271,
+      "cov_defect": 1.282966674585894e-06,
+      "root_radial": -2.0328790734103205e-20
+    },
+    "measured": "measured cross moment has a negative branch defect",
+    "hybrid": {
+      "knorm": 0.010805140779635883,
+      "fnorm": 0.010804460904504128,
+      "cov_defect": 1.325113770246468e-06,
+      "root_radial": -3.8624702394796095e-19
+    }
+  },
+  {
+    "tag": "new_hybrid_n8_g1_terminal",
+    "t": 24.0,
+    "cov_min": 0.9999998109570196,
+    "cov_max": 0.9999998984686491,
+    "cross_min": -1.1936874735745048e-06,
+    "cross_gaussian_defect": 0.0010554090485661275,
+    "negative_root_norm": 0.00033021972437951257,
+    "commutator": 1.0932344198774196e-07,
+    "legacy": {
+      "knorm": 5.6925474250277044e-06,
+      "fnorm": 5.692851842796483e-06,
+      "cov_defect": 1.3155824741402474e-06,
+      "root_radial": -2.7464981276175206e-26
+    },
+    "gaussian": {
+      "knorm": 0.0016735570960525685,
+      "fnorm": 0.0016727261853751003,
+      "cov_defect": 1.3159463376380867e-06,
+      "root_radial": 2.5332406259440117e-24
+    },
+    "measured": "measured cross moment has a negative branch defect",
+    "hybrid": {
+      "knorm": 4.059897560351477e-06,
+      "fnorm": 4.0599994996798906e-06,
+      "cov_defect": 1.315589176596943e-06,
+      "root_radial": -3.231174267788203e-27
+    }
+  }
+]

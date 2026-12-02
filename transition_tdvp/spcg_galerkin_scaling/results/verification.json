@@ -1,0 +1,17 @@
+{
+  "indexed": 1151,
+  "tiers": {
+    "general_dense_validation": 231,
+    "ring_explicit_populations": 787,
+    "tensor_network": 52,
+    "ring_independent_reference": 64,
+    "observer_or_aggregate": 17
+  },
+  "general": {
+    "accepted_checkpoints": 10002,
+    "completed": 177,
+    "censored": 54
+  },
+  "verified_figures": 15,
+  "relative_links": 124
+}

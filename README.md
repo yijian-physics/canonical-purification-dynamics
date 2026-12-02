@@ -1,14 +1,52 @@
 # Canonical purification dynamics
 
+[**Fermion pump at fixed global signed-root accuracy**](transition_tdvp/pump_scaling/REPORT.md) extends the original 32-site physical-root trajectory through time 128, separates reference-root rank from numerical overhead, and retains the unresolved 64-site failure.
+
+[**Unified adaptive S-II-P: simpler numerical controls and matched-accuracy benchmarks**](transition_tdvp/unified_siip/REPORT.md) introduces a common projected solver and time/bond controller, faster S120 contractions, conditional sign checks, and explicit accuracy frontiers across critical and off-critical models.
+
+[**Off-critical S-II-P scaling tests**](transition_tdvp/offcritical_siip/REPORT.md) compare two absorbing and one active SWSSB rate, a pump with its dark orbital lifted, and S120 with independent onsite dephasing. They separate the bond required for a global signed-root target from the cost of reaching it along the numerical trajectory.
+
+[**Scalable physical-site S-II-P with signed-root error control**](transition_tdvp/scalable_siip/REPORT.md) measures the bond required by the canonical root separately from error accumulated by the evolution. It includes a guarded command for the SWSSB ring, fermion pump and S120 spin chain, with verified startup intervals at 64 sites and long-time accuracy and failure cases.
+
+[**Optimized S-PCG and S-II-P on all three transition models**](transition_tdvp/optimized_comparison/REPORT.md) compares ambient and tangent-space force solves on connected trajectories, with signed path errors, measured work, rank-opening controls and separate certification results.
+
+The [physical-site TDVP study from the vacuum](transition_tdvp/vacuum_spatial_tdvp/REPORT.md) evolves the fermion pump and the S120 spin chain from time zero, treats the initial rank opening separately, and measures signed-root error through the transient and at long times on chains up to 32 sites.
+
+**[Long-time fermion pump and S120 spin dynamics](transition_tdvp/coherent_long_time/REPORT.md)** includes loadable spatial roots, signed-error bounds on 4,096 sites, and physical-site Galerkin TDVP continuations through time 32. The report gives successful sizes and opening times alongside the early-time cases that exceeded the error target.
+
+[**Root-only TDVP across three transition models**](transition_tdvp/README.md) compares the repository’s preconditioned Method A with Davidson-inspired linear force and witness solves and a tangent-projected Sylvester solver. The [rank-opening derivation](transition_tdvp/rank_opening.md) shows when the witness distinguishes the signs of a newly occupied mode. The experiments measure error in the canonical root, its square and the conditional mutual information.
+
+**[Factor versus positive-witness scaling study](factor_tdvp_accelerated/scaling_report.md)** —
+recovered Actions experiments, repeated comparisons at matched global error,
+separate witness/force/physical-reference costs, and explicit resource limits.
+At three and four spins and global error at most 1e-7, factor MPO-LSQR is
+22.7 and 29.3 times slower than root plus witness in the measured configurations.
+This is an implementation-specific result, not a universal scaling law.
+[Original matrix-free force study](factor_tdvp_accelerated/report.md) ·
+[Reproduce](factor_tdvp_accelerated/README.md) · [Continue this work](HANDOFF.md)
+
+## New: direct factor-TDVP and benchmark comparison (November 2026)
+
+| Research note | Read on GitHub | Typeset PDF |
+|---|---|---|
+| Factor-TDVP mathematics and implementation | [Mathematical note](factor_tdvp/report.md) | [Download PDF](factor_tdvp/factor_tdvp_note.pdf) |
+| Cross-algorithm benchmarks | [Comparison report](factor_tdvp_comparison/report.md) | [Download PDF](factor_tdvp_comparison/comparison_report.pdf) |
+
+- **[Factor-TDVP mathematical note and implementation](factor_tdvp/report.md)** — positive canonical-root factorization $`X=HH^\dagger`$, real-linear MPO tangent dynamics, rank-opening bridges, tests, and limitations.
+- **[Cross-algorithm benchmark report](factor_tdvp_comparison/report.md)** — matched comparisons against root TDVP, positive-witness correction, practical local-unitary fitting, and half-Petz, including measured global errors, failure cases, and scaling bottlenecks.
+- **[Reproduce the new experiments](factor_tdvp_comparison/README.md)** — tests, benchmark commands, tables, and plots. The earlier [overview of the methods](two_ways_to_evolve_canonical_purification.md) remains available.
+
+**Current status:** The factor representation enforces positivity of its reconstructed root, but the finite-size solver has not shown a speed or scalability advantage over existing methods. The comparison retains accuracy failures and distinguishes global errors from local diagnostics and certificate bounds.
+
 Research implementations for evolving the canonical purification of a mixed spin state under local noise.
 
 The current scope assumes a specified path of physical channels whose steps are locally reversible on the states encountered. The two approaches are tensor TDVP with explicit rank-opening treatment and finite local lifts on buffered physical and reference sites. The new half-Petz implementation constructs the latter directly from physical marginals and the channel.
 
-Read [the algorithm note](two_ways_to_evolve_canonical_purification.md) for the assumptions, algorithms and numerical evidence. The note proposes a common-trajectory comparison at matched global CP error. That comparison remains open.
+Read [the original algorithm note](two_ways_to_evolve_canonical_purification.md) for the assumptions, algorithms and earlier evidence. The [new benchmark comparison](factor_tdvp_comparison/report.md) now tests several shared physical examples, though a generic matched-accuracy scaling result remains open.
 
 **Latest comparison.** On a tilted-noise benchmark, fitting a three-site unitary gives about **289 times lower global CP error** than a three-site half-Petz update at tilt 0.1. A five-site active window restores numerical precision for both. The accuracy difference persists through 256 spins. The unitary fit uses five-site physical data, and half-Petz uses its active window. These are single-update results. [Comparison report and figure](tilted_half_petz_comparison/report.md)
 
-**TDVP at 512 spins.** A positive MPO witness and an independent density-residual check bounded the global CP error by $2.97\times10^{-6}$ on a correlated mixed chain under uniform dephasing. On an exactly solvable noncommuting parity ensemble at the same size, the measured CP error was $2.32\times10^{-7}$. The full-rank extension and its scaling limits are described in the [witness study](scalable_cp_witness/report.md).
+**TDVP at 512 spins.** A positive MPO witness and an independent density-residual check bounded the global CP error by $`2.97\times10^{-6}`$ on a correlated mixed chain under uniform dephasing. On an exactly solvable noncommuting parity ensemble at the same size, the measured CP error was $`2.32\times10^{-7}`$. The full-rank extension and its scaling limits are described in the [witness study](scalable_cp_witness/report.md).
 
 ## Implementations
 
@@ -16,6 +54,9 @@ Read [the algorithm note](two_ways_to_evolve_canonical_purification.md) for the 
 |---|---|
 | [cp_tdvp](cp_tdvp/report.md) | MPS tensor TDVP, square-root-time integration, dense and single-excitation force backends |
 | [scalable_cp_witness](scalable_cp_witness/report.md) | Two-site TDVP, positive-factor correction, global CP bounds and a long-range parity benchmark through 512 spins |
+| [factor_tdvp](factor_tdvp/report.md) | Recovered finite-size factor-MPO TDVP implementation with support audits |
+| [factor_tdvp_accelerated](factor_tdvp_accelerated/scaling_report.md) | Matrix-free MPO-LSQR force, repeated four-method scaling comparisons, retained raw measurements and resource failures |
+| [factor_tdvp_comparison](factor_tdvp_comparison/report.md) | Executed comparisons of factor/root TDVP, witness correction, local-unitary fitting and half-Petz, with timings and failure diagnostics |
 | [tilted_half_petz_comparison](tilted_half_petz_comparison/report.md) | Half-Petz versus local-data fitting and the exact-target unitary optimum, through 256 spins |
 | [half_petz_evolution](half_petz_evolution/report.md) | Explicit half-Petz MPS evolution, local Kraus-factor caches and global CP-error benchmarks through 256 spins |
 | [local_cp_large](local_cp_large/report.md) | Finite doubled-site unitary fitting from physical marginals, MPS application and local error checks |

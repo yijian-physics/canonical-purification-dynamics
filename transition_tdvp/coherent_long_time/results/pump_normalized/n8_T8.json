@@ -1,0 +1,22 @@
+{
+  "raw_signed_upper": 6.707069933106755e-05,
+  "hermitian_norm_before": 0.9999999970114263,
+  "weight": 0.5000000014942869,
+  "signed_normalized_upper": 6.707069936878206e-05,
+  "bond": 64,
+  "tensor_bytes": 1198336,
+  "arithmetic": "real-arithmetic signed bound evaluated in binary64",
+  "n": 8,
+  "t": 8.0,
+  "raw_bond": 32,
+  "modal_upper": "3.7665261903505768343955951693574023968698791889240E-16",
+  "raw_archive": "../pump/n8_T8_physical.npz",
+  "raw_archive_sha256": "6e3a3d214b8017ed16cd65a31b858530f13e9e67e21a9be4799ef439d3e87ee4",
+  "normalized_qr_norm": 1.0,
+  "seconds": 0.001537958000000006,
+  "dense_signed_error": 5.41657676439502e-05,
+  "dense_hermiticity": 1.5053769823752514e-16,
+  "dense_trace_square": 1.0,
+  "dense_negative_frobenius": 2.721940218276436e-05,
+  "process_peak_bytes_through_verification": 76660736
+}

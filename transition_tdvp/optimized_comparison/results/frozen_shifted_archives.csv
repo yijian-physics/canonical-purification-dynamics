@@ -1,0 +1,7 @@
+model,arm,file,n,actual_stages,shift_without_range_evidence,warm_at_such_stage,saved_positive_time_points,resolved_absolute_gap_points,minimum_absolute_gap,found_nullity_points,positive_lower_bound_points
+pump,S-PCG,matched_a_n4_c16_w16_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t16_r0.json.gz,4,232,232,232,4,4,9.999995216089515e-09,0,3
+pump,S-II-P,matched_g_n4_c16_w16_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t16_r0.json.gz,4,232,232,232,4,4,9.999994801673112e-09,0,3
+spin,S-II-P,S-II-P_matched_n4_c16_m1_t32_r0_6863ce8a2.json.gz,4,240,79,78,12,12,3.5253373680784994e-05,0,12
+spin,S-PCG,S-PCG_matched_n4_c16_m1_t32_r0_ef1f7dbb0.json.gz,4,240,79,78,12,12,3.5253373680784994e-05,0,12
+spin,S-II-P,S-II-P_matched_n6_c8_m1_t32_r0_4108dd9ab.json.gz,6,468,468,467,4,0,,0,1
+spin,S-PCG,S-PCG_matched_n6_c8_m1_t32_r0_25c172ca4.json.gz,6,36,36,35,1,1,1.2524342121436936e-05,0,1

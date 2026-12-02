@@ -1,0 +1,540 @@
+[
+  {
+    "model": "fermion",
+    "n": 4,
+    "chi": 16,
+    "alpha": 0.44,
+    "arm": "S-II-P",
+    "status": "accepted",
+    "attained": 0.25,
+    "requested": 0.25,
+    "points": 14,
+    "reasons": [],
+    "maximum_cp_excess": -6.745027851250171e-06,
+    "maximum_density_excess": -4.5494564390389894e-11,
+    "endpoint": {
+      "observed_cp": 0.004908098273557745,
+      "observed_density_l1": 0.008171492007100297,
+      "density_bound": 0.049323986870283366,
+      "cp_bound": 0.22209004225827722,
+      "gap_free_bound": 0.22209004225827722,
+      "ratios": {
+        "bernstein_over_integral": 1.0000031103390448,
+        "integral_over_actual_density": 3.9991569223318844,
+        "trace_bound_over_exact_bernstein": 1.5093397742054318,
+        "gap_free_conversion": 18.417786326833415,
+        "total": 45.24971381579332
+      }
+    },
+    "hermite_total": {
+      "rank_fro": 0.06900684722366282,
+      "row_blocks": 0.05349230797252639,
+      "product": 0.049323986977319705,
+      "best": 0.049323986870282034
+    },
+    "max_native_precompression_bond": 256,
+    "evolution_seconds": 6.237632208,
+    "calibration_worker_peak_rss_mib": 49.28125,
+    "native_certificate_seconds": 1.616368915999999
+  },
+  {
+    "model": "fermion",
+    "n": 4,
+    "chi": 16,
+    "alpha": 0.44,
+    "arm": "S-PCG",
+    "status": "accepted",
+    "attained": 0.25,
+    "requested": 0.25,
+    "points": 14,
+    "reasons": [],
+    "maximum_cp_excess": -6.745027851250171e-06,
+    "maximum_density_excess": -4.5494564390389894e-11,
+    "endpoint": {
+      "observed_cp": 0.0047531850205031435,
+      "observed_density_l1": 0.007870820167476797,
+      "density_bound": 0.048739932509733616,
+      "cp_bound": 0.22077122210499694,
+      "gap_free_bound": 0.22077122210499694,
+      "ratios": {
+        "bernstein_over_integral": 1.0000058719369027,
+        "integral_over_actual_density": 4.097342913002086,
+        "trace_bound_over_exact_bernstein": 1.5113326730599643,
+        "gap_free_conversion": 18.664883136178904,
+        "total": 46.44700788054479
+      }
+    },
+    "hermite_total": {
+      "rank_fro": 0.06820182455860743,
+      "row_blocks": 0.052813150894731556,
+      "product": 0.048739932616769954,
+      "best": 0.048739932509732284
+    },
+    "max_native_precompression_bond": 256,
+    "evolution_seconds": 2.2597032500000003,
+    "calibration_worker_peak_rss_mib": 47.25,
+    "native_certificate_seconds": 1.6510506259999982
+  },
+  {
+    "model": "fermion",
+    "n": 4,
+    "chi": 2,
+    "alpha": 0.44,
+    "arm": "S-II-P",
+    "status": "accepted",
+    "attained": 0.25,
+    "requested": 0.25,
+    "points": 14,
+    "reasons": [],
+    "maximum_cp_excess": -0.24273629784053613,
+    "maximum_density_excess": -0.042393130014081806,
+    "endpoint": {
+      "observed_cp": 0.4448721915016095,
+      "observed_density_l1": 0.6252174641179539,
+      "density_bound": 1.393465725197239,
+      "cp_bound": 1.1804514920983578,
+      "gap_free_bound": 1.1804514920983578,
+      "ratios": {
+        "bernstein_over_integral": 1.0000099470377708,
+        "integral_over_actual_density": 1.2912476199127934,
+        "trace_bound_over_exact_bernstein": 1.726041966724241,
+        "gap_free_conversion": 1.777380008392911,
+        "total": 2.6534620833770117
+      }
+    },
+    "hermite_total": {
+      "rank_fro": 1.5536015031482922,
+      "row_blocks": 1.3934657717221413,
+      "product": 3.0305710835610884,
+      "best": 1.3934657717221413
+    },
+    "max_native_precompression_bond": 240,
+    "evolution_seconds": 2.784386583,
+    "calibration_worker_peak_rss_mib": 49.28125,
+    "native_certificate_seconds": 1.4734772059999992
+  },
+  {
+    "model": "fermion",
+    "n": 4,
+    "chi": 2,
+    "alpha": 0.44,
+    "arm": "S-PCG",
+    "status": "accepted",
+    "attained": 0.25,
+    "requested": 0.25,
+    "points": 14,
+    "reasons": [],
+    "maximum_cp_excess": -0.24273629784053613,
+    "maximum_density_excess": -0.042393130014081806,
+    "endpoint": {
+      "observed_cp": 0.44127862325954437,
+      "observed_density_l1": 0.63425791836652,
+      "density_bound": 1.4447697851140815,
+      "cp_bound": 1.2019857674340746,
+      "gap_free_bound": 1.2019857674340746,
+      "ratios": {
+        "bernstein_over_integral": 1.0000111699448149,
+        "integral_over_actual_density": 1.2902308302470271,
+        "trace_bound_over_exact_bernstein": 1.7654706434567389,
+        "gap_free_conversion": 1.8047625037866803,
+        "total": 2.7238703714118264
+      }
+    },
+    "hermite_total": {
+      "rank_fro": 1.6079208140136385,
+      "row_blocks": 1.4447698316389836,
+      "product": 3.165674341877626,
+      "best": 1.4447698316389836
+    },
+    "max_native_precompression_bond": 240,
+    "evolution_seconds": 2.607261833,
+    "calibration_worker_peak_rss_mib": 47.25,
+    "native_certificate_seconds": 1.4723876259999975
+  },
+  {
+    "model": "s120",
+    "n": 4,
+    "chi": 16,
+    "alpha": 0.44,
+    "arm": "S-II-P",
+    "status": "accepted",
+    "attained": 0.25,
+    "requested": 0.25,
+    "points": 14,
+    "reasons": [],
+    "maximum_cp_excess": -3.6869848049271834e-05,
+    "maximum_density_excess": -1.359384658286746e-09,
+    "endpoint": {
+      "observed_cp": 0.005133464162667569,
+      "observed_density_l1": 0.008617644415459045,
+      "density_bound": 0.08001214588743308,
+      "cp_bound": 0.2828641827581447,
+      "gap_free_bound": 0.2828641827581447,
+      "ratios": {
+        "bernstein_over_integral": 1.000048558763971,
+        "integral_over_actual_density": 6.282954400773464,
+        "trace_bound_over_exact_bernstein": 1.4776866575077103,
+        "gap_free_conversion": 18.083552466848907,
+        "total": 55.10200788294902
+      }
+    },
+    "hermite_total": {
+      "rank_fro": 0.10744148732370261,
+      "row_blocks": 0.08563699154516048,
+      "product": 0.08135339561674101,
+      "best": 0.08001214588743175
+    },
+    "max_native_precompression_bond": 256,
+    "evolution_seconds": 2.05327475,
+    "calibration_worker_peak_rss_mib": 47.25,
+    "native_certificate_seconds": 1.4296404569999979
+  },
+  {
+    "model": "s120",
+    "n": 4,
+    "chi": 16,
+    "alpha": 0.44,
+    "arm": "S-PCG",
+    "status": "accepted",
+    "attained": 0.25,
+    "requested": 0.25,
+    "points": 14,
+    "reasons": [],
+    "maximum_cp_excess": -3.6869848049271834e-05,
+    "maximum_density_excess": -1.359384658286746e-09,
+    "endpoint": {
+      "observed_cp": 0.005133460179012857,
+      "observed_density_l1": 0.00861763658903732,
+      "density_bound": 0.08001214724692318,
+      "cp_bound": 0.2828641851612239,
+      "gap_free_bound": 0.2828641851612239,
+      "ratios": {
+        "bernstein_over_integral": 1.0000485525433498,
+        "integral_over_actual_density": 6.28296240792519,
+        "trace_bound_over_exact_bernstein": 1.477686150622429,
+        "gap_free_conversion": 18.08355828838326,
+        "total": 55.10205111118979
+      }
+    },
+    "hermite_total": {
+      "rank_fro": 0.10744146526253193,
+      "row_blocks": 0.08563698417119532,
+      "product": 0.08135342401694451,
+      "best": 0.08001214724692185
+    },
+    "max_native_precompression_bond": 256,
+    "evolution_seconds": 1.2593947909999983,
+    "calibration_worker_peak_rss_mib": 47.25,
+    "native_certificate_seconds": 1.4431692509999898
+  },
+  {
+    "model": "s120",
+    "n": 4,
+    "chi": 2,
+    "alpha": 0.44,
+    "arm": "S-II-P",
+    "status": "accepted",
+    "attained": 0.25,
+    "requested": 0.25,
+    "points": 14,
+    "reasons": [],
+    "maximum_cp_excess": -0.19940290617942266,
+    "maximum_density_excess": -0.026306661337670696,
+    "endpoint": {
+      "observed_cp": 0.09526962543524052,
+      "observed_density_l1": 0.1378670698827682,
+      "density_bound": 0.5877779161131698,
+      "cp_bound": 0.7666667568853952,
+      "gap_free_bound": 0.7666667568853952,
+      "ratios": {
+        "bernstein_over_integral": 1.0000145318912148,
+        "integral_over_actual_density": 2.9736703078485633,
+        "trace_bound_over_exact_bernstein": 1.4352309215715784,
+        "gap_free_conversion": 3.8974074863155486,
+        "total": 8.047336739100928
+      }
+    },
+    "hermite_total": {
+      "rank_fro": 0.6651002619791277,
+      "row_blocks": 0.5884119112318105,
+      "product": 1.078546603673055,
+      "best": 0.5884119112318105
+    },
+    "max_native_precompression_bond": 224,
+    "evolution_seconds": 2.094380375000002,
+    "calibration_worker_peak_rss_mib": 49.28125,
+    "native_certificate_seconds": 1.3216406220000074
+  },
+  {
+    "model": "s120",
+    "n": 4,
+    "chi": 2,
+    "alpha": 0.44,
+    "arm": "S-PCG",
+    "status": "accepted",
+    "attained": 0.25,
+    "requested": 0.25,
+    "points": 14,
+    "reasons": [],
+    "maximum_cp_excess": -0.19940290617942266,
+    "maximum_density_excess": -0.026306661337670696,
+    "endpoint": {
+      "observed_cp": 0.09556532654321342,
+      "observed_density_l1": 0.13886225873920435,
+      "density_bound": 0.6018706290364928,
+      "cp_bound": 0.7758032154074207,
+      "gap_free_bound": 0.7758032154074207,
+      "ratios": {
+        "bernstein_over_integral": 1.000016782276896,
+        "integral_over_actual_density": 2.9930454340290518,
+        "trace_bound_over_exact_bernstein": 1.4500390150185694,
+        "gap_free_conversion": 3.8993459230605922,
+        "total": 8.118040752538132
+      }
+    },
+    "hermite_total": {
+      "rank_fro": 0.6812031467875841,
+      "row_blocks": 0.6026768513266094,
+      "product": 1.1055480330268848,
+      "best": 0.6026768513266094
+    },
+    "max_native_precompression_bond": 224,
+    "evolution_seconds": 2.3838986250000005,
+    "calibration_worker_peak_rss_mib": 47.25,
+    "native_certificate_seconds": 1.4183076660000022
+  },
+  {
+    "model": "swssb",
+    "n": 6,
+    "chi": 4,
+    "alpha": 0.15,
+    "arm": "S-II-P",
+    "status": "accepted",
+    "attained": 2.0,
+    "requested": 2.0,
+    "points": 21,
+    "reasons": [],
+    "maximum_cp_excess": -0.0019102573301094912,
+    "maximum_density_excess": -8.74059641284736e-05,
+    "endpoint": {
+      "observed_cp": 0.016106850062888565,
+      "observed_density_l1": 0.014528915226296667,
+      "density_bound": 0.11322289994245248,
+      "cp_bound": 0.3364861066113317,
+      "gap_free_bound": 0.3364861066113317,
+      "ratios": {
+        "bernstein_over_integral": 1.0000446967448136,
+        "integral_over_actual_density": 6.491370039011228,
+        "trace_bound_over_exact_bernstein": 1.2004534016687318,
+        "gap_free_conversion": 7.483520953045621,
+        "total": 20.89086974160279
+      }
+    },
+    "hermite_total": {
+      "rank_fro": 0.11891919308663951,
+      "row_blocks": 0.11322823904162475,
+      "product": 0.14594770025734874,
+      "markov": 0.14849034991458726,
+      "best": 0.11322289994241129
+    },
+    "max_native_precompression_bond": 112,
+    "evolution_seconds": 7.106946874999998,
+    "calibration_worker_peak_rss_mib": 47.25,
+    "native_certificate_seconds": 3.2347373330000195
+  },
+  {
+    "model": "swssb",
+    "n": 6,
+    "chi": 4,
+    "alpha": 0.15,
+    "arm": "S-PCG",
+    "status": "accepted",
+    "attained": 2.0,
+    "requested": 2.0,
+    "points": 21,
+    "reasons": [],
+    "maximum_cp_excess": -0.001910257338840941,
+    "maximum_density_excess": -8.740596752524192e-05,
+    "endpoint": {
+      "observed_cp": 0.01610685006360616,
+      "observed_density_l1": 0.01452891522279045,
+      "density_bound": 0.1132229000766053,
+      "cp_bound": 0.3364861068106755,
+      "gap_free_bound": 0.3364861068106755,
+      "ratios": {
+        "bernstein_over_integral": 1.0000446967406207,
+        "integral_over_actual_density": 6.4913700443248326,
+        "trace_bound_over_exact_bernstein": 1.20045340240325,
+        "gap_free_conversion": 7.483520951809226,
+        "total": 20.89086975304839
+      }
+    },
+    "hermite_total": {
+      "rank_fro": 0.11891919321596466,
+      "row_blocks": 0.11322823917675459,
+      "product": 0.14594770036673935,
+      "markov": 0.1484903500205599,
+      "best": 0.11322290007657053
+    },
+    "max_native_precompression_bond": 112,
+    "evolution_seconds": 4.725309041999999,
+    "calibration_worker_peak_rss_mib": 49.28125,
+    "native_certificate_seconds": 2.1237376229999967
+  },
+  {
+    "model": "swssb",
+    "n": 6,
+    "chi": 4,
+    "alpha": 0.44,
+    "arm": "S-II-P",
+    "status": "accepted",
+    "attained": 2.0,
+    "requested": 2.0,
+    "points": 21,
+    "reasons": [],
+    "maximum_cp_excess": -0.0007856185776296836,
+    "maximum_density_excess": -6.547276623248595e-05,
+    "endpoint": {
+      "observed_cp": 0.031787339144981754,
+      "observed_density_l1": 0.0386746423304901,
+      "density_bound": 0.23232586727399915,
+      "cp_bound": 0.48200193700233107,
+      "gap_free_bound": 0.48200193700233107,
+      "ratios": {
+        "bernstein_over_integral": 1.0001649325164748,
+        "integral_over_actual_density": 4.345954801308813,
+        "trace_bound_over_exact_bernstein": 1.382194173490504,
+        "gap_free_conversion": 6.186698865607873,
+        "total": 15.163330746368068
+      }
+    },
+    "hermite_total": {
+      "rank_fro": 0.23454454778758804,
+      "row_blocks": 0.23235509100990423,
+      "product": 0.26590807639157943,
+      "markov": 0.26675217394164913,
+      "best": 0.23235509100990423
+    },
+    "max_native_precompression_bond": 112,
+    "evolution_seconds": 7.6656467500000005,
+    "calibration_worker_peak_rss_mib": 47.25,
+    "native_certificate_seconds": 1.5188180829999993
+  },
+  {
+    "model": "swssb",
+    "n": 6,
+    "chi": 4,
+    "alpha": 0.44,
+    "arm": "S-PCG",
+    "status": "accepted",
+    "attained": 2.0,
+    "requested": 2.0,
+    "points": 21,
+    "reasons": [],
+    "maximum_cp_excess": -0.0007856185791972846,
+    "maximum_density_excess": -6.547276626500377e-05,
+    "endpoint": {
+      "observed_cp": 0.031787339144967966,
+      "observed_density_l1": 0.0386746423303945,
+      "density_bound": 0.2323258672753098,
+      "cp_bound": 0.48200193700369065,
+      "gap_free_bound": 0.48200193700369065,
+      "ratios": {
+        "bernstein_over_integral": 1.0001649325165407,
+        "integral_over_actual_density": 4.345954801373062,
+        "trace_bound_over_exact_bernstein": 1.3821941734812018,
+        "gap_free_conversion": 6.186698865602911,
+        "total": 15.163330746417415
+      }
+    },
+    "hermite_total": {
+      "rank_fro": 0.23454454778876735,
+      "row_blocks": 0.23235509101121643,
+      "product": 0.2659080763927182,
+      "markov": 0.26675217394279316,
+      "best": 0.23235509101121643
+    },
+    "max_native_precompression_bond": 112,
+    "evolution_seconds": 6.108029457999997,
+    "calibration_worker_peak_rss_mib": 49.28125,
+    "native_certificate_seconds": 3.0001157930000275
+  },
+  {
+    "model": "swssb",
+    "n": 6,
+    "chi": 4,
+    "alpha": 0.8,
+    "arm": "S-II-P",
+    "status": "accepted",
+    "attained": 2.0,
+    "requested": 2.0,
+    "points": 21,
+    "reasons": [],
+    "maximum_cp_excess": -0.0004527896806310627,
+    "maximum_density_excess": -6.276350949934703e-05,
+    "endpoint": {
+      "observed_cp": 0.01869863675859125,
+      "observed_density_l1": 0.027934432691489555,
+      "density_bound": 0.18468985149581904,
+      "cp_bound": 0.4297555718031112,
+      "gap_free_bound": 0.4297555718031112,
+      "ratios": {
+        "bernstein_over_integral": 1.000169892892125,
+        "integral_over_actual_density": 4.481766630938063,
+        "trace_bound_over_exact_bernstein": 1.4764365271967879,
+        "gap_free_conversion": 8.938404057304869,
+        "total": 22.98325687329352
+      }
+    },
+    "hermite_total": {
+      "rank_fro": 0.18504598090320185,
+      "row_blocks": 0.18487477269988087,
+      "product": 0.1882500458200057,
+      "markov": 0.18872424192517545,
+      "best": 0.18487477269988087
+    },
+    "max_native_precompression_bond": 112,
+    "evolution_seconds": 6.701069249999996,
+    "calibration_worker_peak_rss_mib": 47.25,
+    "native_certificate_seconds": 1.111475664000011
+  },
+  {
+    "model": "swssb",
+    "n": 6,
+    "chi": 4,
+    "alpha": 0.8,
+    "arm": "S-PCG",
+    "status": "accepted",
+    "attained": 2.0,
+    "requested": 2.0,
+    "points": 21,
+    "reasons": [],
+    "maximum_cp_excess": -0.0004527896806449467,
+    "maximum_density_excess": -6.276350950176128e-05,
+    "endpoint": {
+      "observed_cp": 0.01869863675859083,
+      "observed_density_l1": 0.027934432691487446,
+      "density_bound": 0.18468985149582998,
+      "cp_bound": 0.4297555718031239,
+      "gap_free_bound": 0.4297555718031239,
+      "ratios": {
+        "bernstein_over_integral": 1.0001698928921252,
+        "integral_over_actual_density": 4.4817666309386635,
+        "trace_bound_over_exact_bernstein": 1.4764365271967947,
+        "gap_free_conversion": 8.938404057304734,
+        "total": 22.983256873294714
+      }
+    },
+    "hermite_total": {
+      "rank_fro": 0.18504598090321372,
+      "row_blocks": 0.18487477269989255,
+      "product": 0.18825004582001773,
+      "markov": 0.18872424192518764,
+      "best": 0.18487477269989255
+    },
+    "max_native_precompression_bond": 112,
+    "evolution_seconds": 5.842395750000001,
+    "calibration_worker_peak_rss_mib": 49.28125,
+    "native_certificate_seconds": 1.6202760820000037
+  }
+]

@@ -1,0 +1,190 @@
+{
+  "baseline": "long_n32_g0_complete",
+  "ablation": "relaxed_dt_n32_g0",
+  "change": "max_dt: 1 -> 8 only, plus bounded run budget 600s and requested T128",
+  "target": 0.01,
+  "baseline_summary": {
+    "case": "long_n32_g0_complete",
+    "n": 32,
+    "gamma": 0.0,
+    "T": 128.0,
+    "target": 0.01,
+    "reached": 128.0,
+    "complete": true,
+    "peak_lower": 0.008348890612055631,
+    "peak_upper": 0.009634838101359509,
+    "terminal_upper": 0.006863506240866683,
+    "steps": 230,
+    "rejected": 0,
+    "peak_bond": 44,
+    "force_calls": 690,
+    "matvecs": 0,
+    "evolution_seconds": 793.3074556989997,
+    "scoring_seconds": 117.30166832399993,
+    "issue": null
+  },
+  "relaxed_summary": {
+    "case": "relaxed_dt_n32_g0",
+    "n": 32,
+    "gamma": 0.0,
+    "T": 128.0,
+    "target": 0.01,
+    "reached": 65.91461789740426,
+    "complete": false,
+    "peak_lower": 0.008348890612055631,
+    "peak_upper": 0.009634838101359509,
+    "terminal_upper": 0.006931119603389256,
+    "steps": 152,
+    "rejected": 28,
+    "peak_bond": 44,
+    "force_calls": 538,
+    "matvecs": 0,
+    "evolution_seconds": 601.0622824599999,
+    "scoring_seconds": 88.86429871100013,
+    "issue": "budget"
+  },
+  "baseline_post24": {
+    "reached": 128.0,
+    "accepted_steps": 104,
+    "rejections": 0,
+    "fresh_forces": 314,
+    "seconds": 371.18721811299974,
+    "h_min": 1.0,
+    "h_max": 1.0,
+    "h_median": 1.0,
+    "terminal_upper": 0.006863506240866683
+  },
+  "baseline_24_to65": {
+    "reached": 65.0,
+    "accepted_steps": 41,
+    "rejections": 0,
+    "fresh_forces": 124,
+    "seconds": 137.25154974099974,
+    "h_min": 1.0,
+    "h_max": 1.0,
+    "h_median": 1.0,
+    "terminal_upper": 0.006960061931232172
+  },
+  "baseline_24_to66": {
+    "reached": 66.0,
+    "accepted_steps": 42,
+    "rejections": 0,
+    "fresh_forces": 127,
+    "seconds": 140.92910961599978,
+    "h_min": 1.0,
+    "h_max": 1.0,
+    "h_median": 1.0,
+    "terminal_upper": 0.006948749688044266
+  },
+  "relaxed_post24": {
+    "reached": 65.91461789740426,
+    "accepted_steps": 29,
+    "rejections": 27,
+    "fresh_forces": 168,
+    "seconds": 175.2735033299998,
+    "h_min": 1.0782637747252792,
+    "h_max": 2.1565275494505585,
+    "h_median": 1.4001461289097166,
+    "terminal_upper": 0.006931119603389256
+  },
+  "t24_root_distance": 0.00010938331909153467,
+  "rejection_reason": [
+    "time error before bond growth"
+  ],
+  "late_rejected_h_range": [
+    1.7730400307643177,
+    3.1306300572573402
+  ],
+  "late_rejected_error_range": [
+    0.00010544927974124471,
+    0.0003153069168787372
+  ],
+  "conclusion": "Raising the ceiling alone did not improve throughput: repeated accepted/rejected oscillation at h~1.4/1.77 caused budget exhaustion at T65.91. All accepted-endpoint upper errors remain below .01, but this is not a complete T128 success.",
+  "timing_note": "Post24 seconds use each accepted-row cumulative evolution receipt; observer costs excluded. Baseline T65/T66 bracket the ablation terminal, so those endpoints are not identical. Baseline has two cold restarts after T24; ablation has none.",
+  "last_twelve_attempts": [
+    {
+      "t": 57.574889625717695,
+      "proposed": 59.34944639218241,
+      "h": 1.7745567664647128,
+      "accepted": false,
+      "error": 0.00010562736539515856
+    },
+    {
+      "t": 58.96886275126587,
+      "proposed": 58.96886275126587,
+      "h": 1.393973125548174,
+      "accepted": true,
+      "error": 3.525204449527083e-05
+    },
+    {
+      "t": 58.96886275126587,
+      "proposed": 60.74483213230735,
+      "h": 1.7759693810414838,
+      "accepted": false,
+      "error": 0.00010751245560754469
+    },
+    {
+      "t": 60.35574375783876,
+      "proposed": 60.35574375783876,
+      "h": 1.3868810065728943,
+      "accepted": true,
+      "error": 3.4849990740915466e-05
+    },
+    {
+      "t": 60.35574375783876,
+      "proposed": 62.129446432537335,
+      "h": 1.7737026746985778,
+      "accepted": false,
+      "error": 0.00010552174674191964
+    },
+    {
+      "t": 61.74951067158668,
+      "proposed": 61.74951067158668,
+      "h": 1.3937669137479163,
+      "accepted": true,
+      "error": 3.526890674223711e-05
+    },
+    {
+      "t": 61.74951067158668,
+      "proposed": 63.52493429512162,
+      "h": 1.775423623534942,
+      "accepted": false,
+      "error": 0.0001075875865459094
+    },
+    {
+      "t": 63.135642681501594,
+      "proposed": 63.135642681501594,
+      "h": 1.3861320099149155,
+      "accepted": true,
+      "error": 3.48325832494517e-05
+    },
+    {
+      "t": 63.135642681501594,
+      "proposed": 64.90868271226591,
+      "h": 1.7730400307643177,
+      "accepted": false,
+      "error": 0.00010544927974124471
+    },
+    {
+      "t": 64.52920797599407,
+      "proposed": 64.52920797599407,
+      "h": 1.3935652944924697,
+      "accepted": true,
+      "error": 3.528097222699418e-05
+    },
+    {
+      "t": 64.52920797599407,
+      "proposed": 66.30417238875977,
+      "h": 1.7749644127657027,
+      "accepted": false,
+      "error": 0.00010767231008487204
+    },
+    {
+      "t": 65.91461789740426,
+      "proposed": 65.91461789740426,
+      "h": 1.3854099214101891,
+      "accepted": true,
+      "error": 3.481585316894024e-05
+    }
+  ]
+}

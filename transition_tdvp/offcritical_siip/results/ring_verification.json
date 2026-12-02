@@ -1,0 +1,15 @@
+{
+  "exact_terminal_replays": 66,
+  "cases": 82,
+  "archived": 29,
+  "accepted_steps": 4185,
+  "stages": 15900,
+  "complete": 81,
+  "outward_endpoints": 467,
+  "new": 53,
+  "spatial_profiles": 1056,
+  "statistical_witnesses": 12,
+  "finite_gaps": 40,
+  "largest_replay_difference": 8.881784197001252e-16,
+  "missing": []
+}

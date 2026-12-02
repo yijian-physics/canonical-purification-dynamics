@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "cases": 69,
+    "completed": 41,
+    "censored": 28,
+    "smooth_steps": 4429,
+    "dense_root_comparisons": 2818,
+    "s125_density_comparisons": 68,
+    "saved_terminal_roots": 20,
+    "damped_root_comparisons": 5
+  },
+  "max_positive_excess": {
+    "dense_root": 0.0,
+    "s125_density": 2.1643385868241882e-16,
+    "damped_root": 0.0
+  },
+  "comparison_tolerance": 1e-09,
+  "passed": true
+}

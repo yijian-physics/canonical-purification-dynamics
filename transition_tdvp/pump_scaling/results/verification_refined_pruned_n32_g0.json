@@ -1,0 +1,33 @@
+{
+  "case": "pruned_n32_g0",
+  "time": 9.272192082868624,
+  "old_interval": {
+    "lower": 0.009177509831671486,
+    "upper": 0.011042713205471413,
+    "reference_radius": 0.000932601686899963,
+    "reference_bond": 64,
+    "reference_seconds": 0.6884354999999687,
+    "resolved": true,
+    "target": 0.01
+  },
+  "refined": {
+    "lower": 0.010133064784934523,
+    "upper": 0.010143285585573076,
+    "reference_radius": 5.110400319277016e-06,
+    "reference_bond": 256,
+    "reference_seconds": 3.532165584,
+    "resolved": true,
+    "target": 0.01
+  },
+  "scope": "One stored worst endpoint only; does not replace whole-path classification or modify journal.",
+  "refined_128": {
+    "lower": 0.010059792157893311,
+    "upper": 0.010215783889990785,
+    "reference_radius": 7.799586604873627e-05,
+    "reference_bond": 128,
+    "reference_seconds": 1.085841875,
+    "resolved": true,
+    "target": 0.01
+  },
+  "requested_reference_radius": 1e-05
+}

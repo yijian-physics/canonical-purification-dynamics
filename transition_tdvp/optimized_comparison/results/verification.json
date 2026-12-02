@@ -1,0 +1,77 @@
+{
+  "branch_replays": [
+    {
+      "arm": "S-PCG",
+      "t": 0.02,
+      "h": 0.01,
+      "branch": {
+        "ok": true,
+        "lower": 0.0002864689579011662,
+        "eta": 0.053574981338141675,
+        "leak": 0.0,
+        "updates": 0,
+        "negative_upper": 0.0
+      },
+      "incoming_rank": 8,
+      "new_rank": 16,
+      "signed_error": 0.0005616996207218585,
+      "negative_branch_error": 0.19950181510730203,
+      "squared_branch_difference": 6.054843514166778e-16
+    },
+    {
+      "arm": "S-II-P",
+      "t": 0.02,
+      "h": 0.01,
+      "branch": {
+        "ok": true,
+        "lower": 0.0002864689530928129,
+        "eta": 0.053574966222729344,
+        "leak": 0.0,
+        "updates": 0,
+        "negative_upper": 0.0
+      },
+      "incoming_rank": 8,
+      "new_rank": 16,
+      "signed_error": 0.000561699609727988,
+      "negative_branch_error": 0.1995018151072718,
+      "squared_branch_difference": 8.078839807720575e-16
+    }
+  ],
+  "cases": 438,
+  "status": {
+    "complete": 336,
+    "wall_budget": 21,
+    "occupied_range_sign_unresolved": 8,
+    "TimeoutError: trajectory wall budget": 24,
+    "wall budget": 42,
+    "numerical limit": 1,
+    "certificate ceiling": 2,
+    "certificate retry limit": 4
+  },
+  "by_model": {
+    "ring": 160,
+    "pump": 136,
+    "S120": 142
+  },
+  "ring": {
+    "saved_roots": 7038,
+    "runs": 160,
+    "complete": 131,
+    "accepted_steps": 8955,
+    "verified_continuations": 3,
+    "wall_budget": 21,
+    "rescored_terminal": 8,
+    "occupied_range_sign_unresolved": 8,
+    "rational_checkpoints": 1072,
+    "rational_paths": 18,
+    "max_direct_replay_delta": 2.0470641952116457e-16
+  },
+  "exact_diagonal_controls": 150,
+  "matched_physical_settings": 163,
+  "accuracy_rows": 1344,
+  "budget_rows": 3150,
+  "validation_rows": 202,
+  "frozen_comparisons": 146,
+  "frozen_ring_comparisons": 165,
+  "passed": true
+}

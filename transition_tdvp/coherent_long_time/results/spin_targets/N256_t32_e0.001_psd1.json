@@ -1,0 +1,14 @@
+{
+  "cp_bound": 2.683205197240994e-51,
+  "n": 256,
+  "t": 32.0,
+  "method": "dyadic stationary identity",
+  "arithmetic": "outward rational bound",
+  "root_bond": 1,
+  "target": 0.001,
+  "status": "pass",
+  "proposals": [],
+  "wall": 0.1814638329999525,
+  "require_positive": true,
+  "worker_peak_bytes": 1628454912
+}

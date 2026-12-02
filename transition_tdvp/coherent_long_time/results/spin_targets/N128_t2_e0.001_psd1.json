@@ -1,0 +1,27 @@
+{
+  "n": 128,
+  "t": 2.0,
+  "degree": 6,
+  "factor_bond": 6,
+  "root_bond": 36,
+  "normalization": 0.9997844439923625,
+  "comparison_cp": 0.0005375082421275232,
+  "root_shift": 8.830197313599242e-06,
+  "cp_bound": 0.0005463384394411224,
+  "negative": 0.0,
+  "seconds": 1.4840608750000115,
+  "method": "normalized PSD Gram MPO",
+  "target": 0.001,
+  "status": "pass",
+  "proposals": [
+    {
+      "degree": 6,
+      "cap": 6,
+      "cp_bound": 0.0005463384394411224,
+      "seconds": 1.4840608750000115
+    }
+  ],
+  "wall": 1.4880739170000084,
+  "require_positive": true,
+  "worker_peak_bytes": 355041280
+}

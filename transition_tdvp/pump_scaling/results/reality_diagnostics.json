@@ -1,0 +1,77 @@
+[
+  {
+    "case": "root_predict_n16_g1",
+    "n": 16,
+    "t": 1.7880814886448975,
+    "imaginary_norm": 1.991358975509826e-09,
+    "symmetry_projection": 1.9913589755352373e-09,
+    "before": {
+      "lower": 0.0011861390681544523,
+      "upper": 0.001339865178416957,
+      "reference_radius": 7.686305513125247e-05,
+      "reference_bond": 16,
+      "reference_seconds": 0.05872491599999996,
+      "resolved": true,
+      "target": 0.001
+    },
+    "after": {
+      "lower": 0.001186139068152993,
+      "upper": 0.001339865178415498,
+      "reference_radius": 7.686305513125247e-05,
+      "reference_bond": 16,
+      "reference_seconds": 0.0033584999999999865,
+      "resolved": true,
+      "target": 0.001
+    }
+  },
+  {
+    "case": "range3_n32_g1",
+    "n": 32,
+    "t": 1.3731526912965462,
+    "imaginary_norm": 4.578000952135087e-05,
+    "symmetry_projection": 4.580934826205876e-05,
+    "before": {
+      "lower": 0.0017229393001890565,
+      "upper": 0.001997280354200867,
+      "reference_radius": 0.00013717052700590543,
+      "reference_bond": 16,
+      "reference_seconds": 0.15483241600000003,
+      "resolved": true,
+      "target": 0.001
+    },
+    "after": {
+      "lower": 0.0017224181629112165,
+      "upper": 0.0019967592169230276,
+      "reference_radius": 0.00013717052700590543,
+      "reference_bond": 16,
+      "reference_seconds": 0.007975500000000024,
+      "resolved": true,
+      "target": 0.001
+    }
+  },
+  {
+    "case": "root_predict_n8_g0",
+    "n": 8,
+    "t": 2.74028564900836,
+    "imaginary_norm": 4.743762631431306e-06,
+    "symmetry_projection": 4.7437889387162465e-06,
+    "before": {
+      "lower": 0.0008810546249100005,
+      "upper": 0.0008911910002666963,
+      "reference_radius": 5.068187678347871e-06,
+      "reference_bond": 64,
+      "reference_seconds": 0.05965033399999997,
+      "resolved": true,
+      "target": 0.001
+    },
+    "after": {
+      "lower": 0.0008810417993454533,
+      "upper": 0.0008911781747021491,
+      "reference_radius": 5.068187678347871e-06,
+      "reference_bond": 64,
+      "reference_seconds": 0.011956375000000019,
+      "resolved": true,
+      "target": 0.001
+    }
+  }
+]

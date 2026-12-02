@@ -1,0 +1,10 @@
+{
+  "practical_cases": 31,
+  "completed": 28,
+  "every_endpoint_scores": 1402,
+  "replayed_snapshots": 15,
+  "guard_cases": 15,
+  "guard_completed": 13,
+  "guard_accepted_noninitial": 254,
+  "guard_rejected": 16
+}

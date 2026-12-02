@@ -1,0 +1,45 @@
+Reproduction environment: macOS 26.5.1 arm64, Python 3.9.6, NumPy 2.0.2 (Accelerate), SciPy 1.13.1, Matplotlib 3.9.4, pytest 8.4.2. VECLIB_MAXIMUM_THREADS, OPENBLAS_NUM_THREADS and OMP_NUM_THREADS were all 1.
+
+Direct comparison with the previous 88-test protocol, including new regressions
+python3 -m pytest -q transition_tdvp galerkin_sylvester_tdvp/tests/test_frame.py galerkin_sylvester_tdvp/tests/test_solver.py
+112 passed in 14.56s
+
+All repository test collections and standalone small-chain benchmark checks
+python3 -m transition_tdvp.adaptive_stabilized.regression
+.github/scripts
+....                                                                     [100%]
+4 passed in 3.55s
+
+automatic_rank_opening
+test_automatic_rank_opening.py  executable benchmark passed
+test_rank_opening_mps.py --n 4 executable benchmark passed
+factor_tdvp
+.....................                                                    [100%]
+21 passed in 0.65s
+
+factor_tdvp_accelerated
+.......................................                                  [100%]
+39 passed in 1.54s
+
+factor_tdvp_comparison
+..........                                                               [100%]
+10 passed in 0.40s
+
+galerkin_sylvester_tdvp
+........................................................................ [ 98%]
+.                                                                        [100%]
+73 passed in 3.56s
+
+half_petz_evolution
+test_half_petz_evolution.py --n 4 --steps 2 --time .1 executable benchmark passed
+kraus_tdvp_handoff
+test_automatic_rank_opening.py  executable benchmark passed
+transition_tdvp
+........................................................................ [ 73%]
+..........................                                               [100%]
+98 passed in 4.28s
+
+
+245 pytest tests passed, plus four executable historical benchmarks. The 112-test targeted count overlaps this total. A single importlib-mode pytest invocation cannot collect the standalone scripts because their imports refer to different directories using identical module names. The reproducible command above runs each suite or driver in its own process and directs benchmark output to scratch space.
+
+Release verification from a clean Git clone: all 245 repository tests and all four executable benchmark checks passed. In a metadata-free git archive, three historical Galerkin tests that call git rev-parse HEAD failed. The same tests passed in the clean clone. From the clean archive, independent re-execution of the fixed SWSSB odd-support case, the adaptive S120 and fermion primary cases, and the censored restricted-dark case reproduced all accepted times, CP errors, density errors and witness distances to absolute tolerance 1e-11 (relative 2e-9). All 113 relative report and data links resolved.

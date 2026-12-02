@@ -1,0 +1,146 @@
+[
+  {
+    "path": "exact_calibration",
+    "steps": 5,
+    "h": 0.12,
+    "final_cp": 0.0,
+    "peak_cp": 0.0,
+    "integrals": {
+      "root": 0.014401760525983132,
+      "density": 0.01786705921067656,
+      "hermite": 7.1451090344483675e-06
+    }
+  },
+  {
+    "path": "exact_calibration",
+    "steps": 10,
+    "h": 0.06,
+    "final_cp": 0.0,
+    "peak_cp": 0.0,
+    "integrals": {
+      "root": 0.007157517916359413,
+      "density": 0.00893352960533828,
+      "hermite": 8.932993639474833e-07
+    }
+  },
+  {
+    "path": "exact_calibration",
+    "steps": 20,
+    "h": 0.03,
+    "final_cp": 0.0,
+    "peak_cp": 0.0,
+    "integrals": {
+      "root": 0.003567445793279865,
+      "density": 0.00446676480266914,
+      "hermite": 1.1166744506369824e-07
+    }
+  },
+  {
+    "path": "exact_calibration",
+    "steps": 40,
+    "h": 0.015,
+    "final_cp": 0.0,
+    "peak_cp": 0.0,
+    "integrals": {
+      "root": 0.001780835950161899,
+      "density": 0.00223338240133457,
+      "hermite": 1.3958587663652018e-08
+    }
+  },
+  {
+    "path": "exact_calibration",
+    "steps": 80,
+    "h": 0.0075,
+    "final_cp": 0.0,
+    "peak_cp": 0.0,
+    "integrals": {
+      "root": 0.0008896889704942635,
+      "density": 0.001116691200667285,
+      "hermite": 1.7448283650382767e-09
+    }
+  },
+  {
+    "path": "exact_calibration",
+    "steps": 160,
+    "h": 0.00375,
+    "final_cp": 0.0,
+    "peak_cp": 0.0,
+    "integrals": {
+      "root": 0.0004446613308320709,
+      "density": 0.0005583456003336424,
+      "hermite": 2.1810369904854775e-10
+    }
+  },
+  {
+    "path": "root_midpoint",
+    "steps": 5,
+    "h": 0.12,
+    "final_cp": 0.0006767548074552748,
+    "peak_cp": 0.0006767548074552748,
+    "integrals": {
+      "root": 0.014934770351834674,
+      "density": 0.017791383223016058,
+      "hermite": 0.0018118842801320663
+    }
+  },
+  {
+    "path": "root_midpoint",
+    "steps": 10,
+    "h": 0.06,
+    "final_cp": 0.00015818908212921116,
+    "peak_cp": 0.00015824559991889858,
+    "integrals": {
+      "root": 0.007290707694754632,
+      "density": 0.00892468332072304,
+      "hermite": 0.0004243659168816731
+    }
+  },
+  {
+    "path": "root_midpoint",
+    "steps": 20,
+    "h": 0.03,
+    "final_cp": 3.822810465395119e-05,
+    "peak_cp": 3.825887687497397e-05,
+    "integrals": {
+      "root": 0.003600635588686555,
+      "density": 0.004465695852586234,
+      "hermite": 0.00010255641438512947
+    }
+  },
+  {
+    "path": "root_midpoint",
+    "steps": 40,
+    "h": 0.015,
+    "final_cp": 9.395926999463704e-06,
+    "peak_cp": 9.40238809891876e-06,
+    "integrals": {
+      "root": 0.0017891143520497197,
+      "density": 0.0022332510334629515,
+      "hermite": 2.520159719519236e-05
+    }
+  },
+  {
+    "path": "root_midpoint",
+    "steps": 80,
+    "h": 0.0075,
+    "final_cp": 2.329090024081295e-06,
+    "peak_cp": 2.330549933892225e-06,
+    "integrals": {
+      "root": 0.0008917558624559764,
+      "density": 0.0011166749186953438,
+      "hermite": 6.2460401042612705e-06
+    }
+  },
+  {
+    "path": "root_midpoint",
+    "steps": 160,
+    "h": 0.00375,
+    "final_cp": 5.798016308401343e-07,
+    "peak_cp": 5.801553792770082e-07,
+    "integrals": {
+      "root": 0.000445177695479308,
+      "density": 0.000558343573722347,
+      "hermite": 1.5547373681599824e-06
+    }
+  }
+]

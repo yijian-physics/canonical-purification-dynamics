@@ -1,0 +1,6 @@
+{"n": 8, "chi": 4, "arm": "A-PCG", "T": 8.0, "alpha": 0.44, "attained": 8.0, "attempts": 71, "wall_s": 11.602676875, "process_peak_MiB": 34.765625, "platform": "macOS-26.5.1-arm64-arm-64bit", "python": "3.9.6"}
+{"n": 8, "chi": 4, "arm": "G-P", "T": 8.0, "alpha": 0.44, "attained": 8.0, "attempts": 80, "wall_s": 12.151105875, "process_peak_MiB": 34.546875, "platform": "macOS-26.5.1-arm64-arm-64bit", "python": "3.9.6"}
+{"n": 14, "chi": 4, "arm": "A-PCG", "T": 0.2, "alpha": 0.44, "attained": 0.2, "attempts": 9, "wall_s": 5.221764374999999, "process_peak_MiB": 58.765625, "platform": "macOS-26.5.1-arm64-arm-64bit", "python": "3.9.6"}
+{"n": 14, "chi": 4, "arm": "G-P", "T": 0.2, "alpha": 0.44, "attained": 0.2, "attempts": 9, "wall_s": 6.5670787090000005, "process_peak_MiB": 61.21875, "platform": "macOS-26.5.1-arm64-arm-64bit", "python": "3.9.6"}
+{"n": 14, "chi": 24, "arm": "A-PCG", "T": 0.2, "alpha": 0.44, "attained": 0.2, "attempts": 8, "wall_s": 6.783700290999999, "process_peak_MiB": 64.609375, "platform": "macOS-26.5.1-arm64-arm-64bit", "python": "3.9.6"}
+{"n": 14, "chi": 24, "arm": "G-P", "T": 0.2, "alpha": 0.44, "attained": 0.2, "attempts": 8, "wall_s": 6.174393958, "process_peak_MiB": 69.171875, "platform": "macOS-26.5.1-arm64-arm-64bit", "python": "3.9.6"}

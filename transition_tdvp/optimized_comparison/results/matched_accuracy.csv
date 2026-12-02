@@ -1,0 +1,1345 @@
+model,n,rate,horizon,mode,scope,arm,predictor,stat,epsilon,trials,successes,case,rss_scope,seconds,rss_mib,realized_bond,work_cap,min_observed_bond,min_observed_work_cap,min_observed_rss
+ring,6,0.44,8.0,strict,accepted steps,S-PCG,unassisted,path,0.01,3,3,certfine_6_0.44_8_A_8_0.12_8_cross_rk4_1_0_1e-05_0,process high water,15.558451625,47.21875,8,8,8,8,47.21875
+ring,6,0.44,8.0,strict,accepted steps,S-PCG,unassisted,path,0.001,3,3,certfine_6_0.44_8_A_8_0.12_8_cross_rk4_1_0_1e-05_0,process high water,15.558451625,47.21875,8,8,8,8,47.21875
+ring,6,0.44,8.0,strict,accepted steps,S-PCG,unassisted,path,0.0001,3,3,certfine_6_0.44_8_A_8_0.12_8_cross_rk4_1_0_1e-05_0,process high water,15.558451625,47.21875,8,8,8,8,47.21875
+ring,6,0.44,8.0,strict,accepted steps,S-PCG,unassisted,path,1e-05,3,2,certfine_6_0.44_8_A_8_0.12_8_cross_rk4_1_0_1e-05_0,process high water,15.558451625,47.21875,8,8,8,8,47.21875
+ring,6,0.44,8.0,strict,accepted steps,S-PCG,unassisted,endpoint,0.01,3,3,certfine_6_0.44_8_A_8_0.12_8_cross_rk4_1_0_1e-05_0,process high water,15.558451625,47.21875,8,8,8,8,47.21875
+ring,6,0.44,8.0,strict,accepted steps,S-PCG,unassisted,endpoint,0.001,3,3,certfine_6_0.44_8_A_8_0.12_8_cross_rk4_1_0_1e-05_0,process high water,15.558451625,47.21875,8,8,8,8,47.21875
+ring,6,0.44,8.0,strict,accepted steps,S-PCG,unassisted,endpoint,0.0001,3,3,certfine_6_0.44_8_A_8_0.12_8_cross_rk4_1_0_1e-05_0,process high water,15.558451625,47.21875,8,8,8,8,47.21875
+ring,6,0.44,8.0,strict,accepted steps,S-PCG,unassisted,endpoint,1e-05,3,3,certfine_6_0.44_8_A_8_0.12_8_cross_rk4_1_0_1e-05_0,process high water,15.558451625,47.21875,8,8,8,8,47.21875
+ring,6,0.44,8.0,strict,accepted steps,S-II-P,unassisted,path,0.01,3,3,certfine_6_0.44_8_G_8_0.12_8_product_rk4_1_0_1e-05_0,process high water,11.376925041,41.328125,8,8,8,8,41.328125
+ring,6,0.44,8.0,strict,accepted steps,S-II-P,unassisted,path,0.001,3,3,certfine_6_0.44_8_G_8_0.12_8_product_rk4_1_0_1e-05_0,process high water,11.376925041,41.328125,8,8,8,8,41.328125
+ring,6,0.44,8.0,strict,accepted steps,S-II-P,unassisted,path,0.0001,3,3,certfine_6_0.44_8_G_8_0.12_8_product_rk4_1_0_1e-05_0,process high water,11.376925041,41.328125,8,8,8,8,41.328125
+ring,6,0.44,8.0,strict,accepted steps,S-II-P,unassisted,path,1e-05,3,2,certfine_6_0.44_8_G_8_0.12_8_product_rk4_1_0_1e-05_0,process high water,11.376925041,41.328125,8,8,8,8,41.328125
+ring,6,0.44,8.0,strict,accepted steps,S-II-P,unassisted,endpoint,0.01,3,3,certfine_6_0.44_8_G_8_0.12_8_product_rk4_1_0_1e-05_0,process high water,11.376925041,41.328125,8,8,8,8,41.328125
+ring,6,0.44,8.0,strict,accepted steps,S-II-P,unassisted,endpoint,0.001,3,3,certfine_6_0.44_8_G_8_0.12_8_product_rk4_1_0_1e-05_0,process high water,11.376925041,41.328125,8,8,8,8,41.328125
+ring,6,0.44,8.0,strict,accepted steps,S-II-P,unassisted,endpoint,0.0001,3,3,certfine_6_0.44_8_G_8_0.12_8_product_rk4_1_0_1e-05_0,process high water,11.376925041,41.328125,8,8,8,8,41.328125
+ring,6,0.44,8.0,strict,accepted steps,S-II-P,unassisted,endpoint,1e-05,3,3,certfine_6_0.44_8_G_8_0.12_8_product_rk4_1_0_1e-05_0,process high water,11.376925041,41.328125,8,8,8,8,41.328125
+ring,8,0.44,0.5,strict,accepted steps,S-PCG,unassisted,path,0.01,1,1,certfine_8_0.44_16_A_0.5_0.15_16_cross_rk4_1_0_0.0001_0,process high water,7.949497167,46.875,16,16,16,16,46.875
+ring,8,0.44,0.5,strict,accepted steps,S-PCG,unassisted,path,0.001,1,1,certfine_8_0.44_16_A_0.5_0.15_16_cross_rk4_1_0_0.0001_0,process high water,7.949497167,46.875,16,16,16,16,46.875
+ring,8,0.44,0.5,strict,accepted steps,S-PCG,unassisted,path,0.0001,1,1,certfine_8_0.44_16_A_0.5_0.15_16_cross_rk4_1_0_0.0001_0,process high water,7.949497167,46.875,16,16,16,16,46.875
+ring,8,0.44,0.5,strict,accepted steps,S-PCG,unassisted,path,1e-05,1,1,certfine_8_0.44_16_A_0.5_0.15_16_cross_rk4_1_0_0.0001_0,process high water,7.949497167,46.875,16,16,16,16,46.875
+ring,8,0.44,0.5,strict,accepted steps,S-PCG,unassisted,endpoint,0.01,1,1,certfine_8_0.44_16_A_0.5_0.15_16_cross_rk4_1_0_0.0001_0,process high water,7.949497167,46.875,16,16,16,16,46.875
+ring,8,0.44,0.5,strict,accepted steps,S-PCG,unassisted,endpoint,0.001,1,1,certfine_8_0.44_16_A_0.5_0.15_16_cross_rk4_1_0_0.0001_0,process high water,7.949497167,46.875,16,16,16,16,46.875
+ring,8,0.44,0.5,strict,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,1,certfine_8_0.44_16_A_0.5_0.15_16_cross_rk4_1_0_0.0001_0,process high water,7.949497167,46.875,16,16,16,16,46.875
+ring,8,0.44,0.5,strict,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,1,certfine_8_0.44_16_A_0.5_0.15_16_cross_rk4_1_0_0.0001_0,process high water,7.949497167,46.875,16,16,16,16,46.875
+ring,8,0.44,8.0,strict,accepted steps,S-PCG,unassisted,path,0.01,1,1,certfine_8_0.44_16_A_8_0.15_16_cross_rk4_1_0_0.0001_0,process high water,24.412537833000002,51.75,16,16,16,16,51.75
+ring,8,0.44,8.0,strict,accepted steps,S-PCG,unassisted,path,0.001,1,1,certfine_8_0.44_16_A_8_0.15_16_cross_rk4_1_0_0.0001_0,process high water,24.412537833000002,51.75,16,16,16,16,51.75
+ring,8,0.44,8.0,strict,accepted steps,S-PCG,unassisted,path,0.0001,1,1,certfine_8_0.44_16_A_8_0.15_16_cross_rk4_1_0_0.0001_0,process high water,24.412537833000002,51.75,16,16,16,16,51.75
+ring,8,0.44,8.0,strict,accepted steps,S-PCG,unassisted,path,1e-05,1,1,certfine_8_0.44_16_A_8_0.15_16_cross_rk4_1_0_0.0001_0,process high water,24.412537833000002,51.75,16,16,16,16,51.75
+ring,8,0.44,8.0,strict,accepted steps,S-PCG,unassisted,endpoint,0.01,1,1,certfine_8_0.44_16_A_8_0.15_16_cross_rk4_1_0_0.0001_0,process high water,24.412537833000002,51.75,16,16,16,16,51.75
+ring,8,0.44,8.0,strict,accepted steps,S-PCG,unassisted,endpoint,0.001,1,1,certfine_8_0.44_16_A_8_0.15_16_cross_rk4_1_0_0.0001_0,process high water,24.412537833000002,51.75,16,16,16,16,51.75
+ring,8,0.44,8.0,strict,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,1,certfine_8_0.44_16_A_8_0.15_16_cross_rk4_1_0_0.0001_0,process high water,24.412537833000002,51.75,16,16,16,16,51.75
+ring,8,0.44,8.0,strict,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,1,certfine_8_0.44_16_A_8_0.15_16_cross_rk4_1_0_0.0001_0,process high water,24.412537833000002,51.75,16,16,16,16,51.75
+ring,8,0.44,0.5,strict,accepted steps,S-II-P,unassisted,path,0.01,1,1,certfine_8_0.44_16_G_0.5_0.15_16_product_rk4_1_0_0.0001_0,process high water,5.687182958,43.5625,16,16,16,16,43.5625
+ring,8,0.44,0.5,strict,accepted steps,S-II-P,unassisted,path,0.001,1,1,certfine_8_0.44_16_G_0.5_0.15_16_product_rk4_1_0_0.0001_0,process high water,5.687182958,43.5625,16,16,16,16,43.5625
+ring,8,0.44,0.5,strict,accepted steps,S-II-P,unassisted,path,0.0001,1,1,certfine_8_0.44_16_G_0.5_0.15_16_product_rk4_1_0_0.0001_0,process high water,5.687182958,43.5625,16,16,16,16,43.5625
+ring,8,0.44,0.5,strict,accepted steps,S-II-P,unassisted,path,1e-05,1,1,certfine_8_0.44_16_G_0.5_0.15_16_product_rk4_1_0_0.0001_0,process high water,5.687182958,43.5625,16,16,16,16,43.5625
+ring,8,0.44,0.5,strict,accepted steps,S-II-P,unassisted,endpoint,0.01,1,1,certfine_8_0.44_16_G_0.5_0.15_16_product_rk4_1_0_0.0001_0,process high water,5.687182958,43.5625,16,16,16,16,43.5625
+ring,8,0.44,0.5,strict,accepted steps,S-II-P,unassisted,endpoint,0.001,1,1,certfine_8_0.44_16_G_0.5_0.15_16_product_rk4_1_0_0.0001_0,process high water,5.687182958,43.5625,16,16,16,16,43.5625
+ring,8,0.44,0.5,strict,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,1,certfine_8_0.44_16_G_0.5_0.15_16_product_rk4_1_0_0.0001_0,process high water,5.687182958,43.5625,16,16,16,16,43.5625
+ring,8,0.44,0.5,strict,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,1,certfine_8_0.44_16_G_0.5_0.15_16_product_rk4_1_0_0.0001_0,process high water,5.687182958,43.5625,16,16,16,16,43.5625
+ring,8,0.44,8.0,strict,accepted steps,S-II-P,unassisted,path,0.01,1,1,certfine_8_0.44_16_G_8_0.15_16_product_rk4_1_0_0.0001_0,process high water,17.291797499999998,48.828125,16,16,16,16,48.828125
+ring,8,0.44,8.0,strict,accepted steps,S-II-P,unassisted,path,0.001,1,1,certfine_8_0.44_16_G_8_0.15_16_product_rk4_1_0_0.0001_0,process high water,17.291797499999998,48.828125,16,16,16,16,48.828125
+ring,8,0.44,8.0,strict,accepted steps,S-II-P,unassisted,path,0.0001,1,1,certfine_8_0.44_16_G_8_0.15_16_product_rk4_1_0_0.0001_0,process high water,17.291797499999998,48.828125,16,16,16,16,48.828125
+ring,8,0.44,8.0,strict,accepted steps,S-II-P,unassisted,path,1e-05,1,1,certfine_8_0.44_16_G_8_0.15_16_product_rk4_1_0_0.0001_0,process high water,17.291797499999998,48.828125,16,16,16,16,48.828125
+ring,8,0.44,8.0,strict,accepted steps,S-II-P,unassisted,endpoint,0.01,1,1,certfine_8_0.44_16_G_8_0.15_16_product_rk4_1_0_0.0001_0,process high water,17.291797499999998,48.828125,16,16,16,16,48.828125
+ring,8,0.44,8.0,strict,accepted steps,S-II-P,unassisted,endpoint,0.001,1,1,certfine_8_0.44_16_G_8_0.15_16_product_rk4_1_0_0.0001_0,process high water,17.291797499999998,48.828125,16,16,16,16,48.828125
+ring,8,0.44,8.0,strict,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,1,certfine_8_0.44_16_G_8_0.15_16_product_rk4_1_0_0.0001_0,process high water,17.291797499999998,48.828125,16,16,16,16,48.828125
+ring,8,0.44,8.0,strict,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,1,certfine_8_0.44_16_G_8_0.15_16_product_rk4_1_0_0.0001_0,process high water,17.291797499999998,48.828125,16,16,16,16,48.828125
+ring,14,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.01,7,2,continued_14_0.44_32_A_8_0.22_48_cross_rk4_1_0_0_0,process high water,446.18777562500003,180.375,32,48,32,48,180.375
+ring,14,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.001,7,2,continued_14_0.44_32_A_8_0.22_48_cross_rk4_1_0_0_0,process high water,446.18777562500003,180.375,32,48,32,48,180.375
+ring,14,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,7,0,,,,,,,,,
+ring,14,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,7,0,,,,,,,,,
+ring,14,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,7,2,continued_14_0.44_32_A_8_0.22_48_cross_rk4_1_0_0_0,process high water,446.18777562500003,180.375,32,48,32,48,180.375
+ring,14,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,7,2,continued_14_0.44_32_A_8_0.22_48_cross_rk4_1_0_0_0,process high water,446.18777562500003,180.375,32,48,32,48,180.375
+ring,14,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,7,0,,,,,,,,,
+ring,14,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,7,0,,,,,,,,,
+ring,10,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.01,6,6,cross_10_0.44_24_A_8_0.15_48_cross_rk4_1_0_0_0,process high water,27.568878041,66.53125,24,48,20,32,53.34375
+ring,10,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.001,6,5,cross_10_0.44_24_A_8_0.15_48_cross_rk4_1_0_0_0,process high water,27.568878041,66.53125,24,48,20,32,53.34375
+ring,10,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,6,2,frontier_10_0.44_32_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,35.504946333,53.34375,32,32,32,32,53.34375
+ring,10,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,6,1,frontier_10_0.44_32_A_8_0.075_32_cross_rk4_1_0_0_0,process high water,47.156916042,71.296875,32,32,32,32,71.296875
+ring,10,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,6,6,cross_10_0.44_24_A_8_0.15_48_cross_rk4_1_0_0_0,process high water,27.568878041,66.53125,24,48,20,32,53.34375
+ring,10,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,6,6,cross_10_0.44_24_A_8_0.15_48_cross_rk4_1_0_0_0,process high water,27.568878041,66.53125,24,48,20,32,53.34375
+ring,10,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,6,2,frontier_10_0.44_32_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,35.504946333,53.34375,32,32,32,32,53.34375
+ring,10,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,6,2,frontier_10_0.44_32_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,35.504946333,53.34375,32,32,32,32,53.34375
+ring,10,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.01,6,6,train_10_0.44_20_G_8_0.3_40_product_rk4_1_0_0_0,process high water,13.017713833,73.078125,20,40,20,32,53.234375
+ring,10,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.001,6,5,train_10_0.44_20_G_8_0.15_40_product_rk4_1_0_0_0,process high water,22.76127175,70.75,20,40,20,32,53.234375
+ring,10,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,6,2,frontier_10_0.44_32_G_8_0.15_32_product_rk4_1_0_0_0,process high water,31.770292208,53.234375,32,32,32,32,53.234375
+ring,10,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,6,1,frontier_10_0.44_32_G_8_0.075_32_product_rk4_1_0_0_0,process high water,37.63265525,70.625,32,32,32,32,70.625
+ring,10,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,6,6,train_10_0.44_20_G_8_0.3_40_product_rk4_1_0_0_0,process high water,13.017713833,73.078125,20,40,20,32,53.234375
+ring,10,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,6,6,train_10_0.44_20_G_8_0.3_40_product_rk4_1_0_0_0,process high water,13.017713833,73.078125,20,40,20,32,53.234375
+ring,10,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,6,2,frontier_10_0.44_32_G_8_0.15_32_product_rk4_1_0_0_0,process high water,31.770292208,53.234375,32,32,32,32,53.234375
+ring,10,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,6,2,frontier_10_0.44_32_G_8_0.15_32_product_rk4_1_0_0_0,process high water,31.770292208,53.234375,32,32,32,32,53.234375
+ring,12,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.01,5,1,rescue_12_0.44_32_A_8_0.22_64_cross_rk4_1_0_0_0,process high water,107.88456925,165.015625,32,64,32,64,165.015625
+ring,12,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.001,5,1,rescue_12_0.44_32_A_8_0.22_64_cross_rk4_1_0_0_0,process high water,107.88456925,165.015625,32,64,32,64,165.015625
+ring,12,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,5,0,,,,,,,,,
+ring,12,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,5,0,,,,,,,,,
+ring,12,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,5,1,rescue_12_0.44_32_A_8_0.22_64_cross_rk4_1_0_0_0,process high water,107.88456925,165.015625,32,64,32,64,165.015625
+ring,12,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,5,1,rescue_12_0.44_32_A_8_0.22_64_cross_rk4_1_0_0_0,process high water,107.88456925,165.015625,32,64,32,64,165.015625
+ring,12,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,5,0,,,,,,,,,
+ring,12,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,5,0,,,,,,,,,
+ring,12,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.01,5,3,cross_12_0.44_24_G_8_0.15_48_cross_rk4_1_0_0_0,process high water,56.897903125,126.3125,24,48,24,48,118.5
+ring,12,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.001,5,3,cross_12_0.44_24_G_8_0.15_48_cross_rk4_1_0_0_0,process high water,56.897903125,126.3125,24,48,24,48,118.5
+ring,12,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,5,0,,,,,,,,,
+ring,12,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,5,0,,,,,,,,,
+ring,12,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,5,3,cross_12_0.44_24_G_8_0.15_48_cross_rk4_1_0_0_0,process high water,56.897903125,126.3125,24,48,24,48,118.5
+ring,12,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,5,3,cross_12_0.44_24_G_8_0.15_48_cross_rk4_1_0_0_0,process high water,56.897903125,126.3125,24,48,24,48,118.5
+ring,12,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,5,0,,,,,,,,,
+ring,12,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,5,0,,,,,,,,,
+ring,6,0.44,2.0,fast,accepted steps,S-PCG,unassisted,path,0.01,9,6,train_6_0.44_8_A_2_0.15_16_product_midpoint_0_0_0_0,process high water,2.197790417,49.734375,8,16,8,16,48.9375
+ring,6,0.44,2.0,fast,accepted steps,S-PCG,unassisted,path,0.001,9,4,train_6_0.44_8_A_2_0.15_16_product_rk4_0_0_0_0,process high water,4.995111083,49.515625,8,16,8,16,48.9375
+ring,6,0.44,2.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,9,4,train_6_0.44_8_A_2_0.15_16_product_rk4_0_0_0_0,process high water,4.995111083,49.515625,8,16,8,16,48.9375
+ring,6,0.44,2.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,9,0,,,,,,,,,
+ring,6,0.44,2.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,9,6,train_6_0.44_8_A_2_0.15_16_product_midpoint_0_0_0_0,process high water,2.197790417,49.734375,8,16,8,16,48.9375
+ring,6,0.44,2.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,9,6,train_6_0.44_8_A_2_0.15_16_product_midpoint_0_0_0_0,process high water,2.197790417,49.734375,8,16,8,16,48.9375
+ring,6,0.44,2.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,9,4,train_6_0.44_8_A_2_0.15_16_product_rk4_0_0_0_0,process high water,4.995111083,49.515625,8,16,8,16,48.9375
+ring,6,0.44,2.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,9,4,train_6_0.44_8_A_2_0.15_16_product_rk4_0_0_0_0,process high water,4.995111083,49.515625,8,16,8,16,48.9375
+ring,6,0.44,2.0,fast,accepted steps,S-II-P,unassisted,path,0.01,10,7,train_6_0.44_8_G_2_0.15_16_product_midpoint_1_0_0_0,process high water,1.6407427079999999,49.40625,8,16,8,16,43.15625
+ring,6,0.44,2.0,fast,accepted steps,S-II-P,unassisted,path,0.001,10,5,train_6_0.44_8_G_2_0.15_16_identity_rk4_1_0_0_0,process high water,1.725916042,49.78125,8,16,8,16,43.15625
+ring,6,0.44,2.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,10,5,train_6_0.44_8_G_2_0.15_16_identity_rk4_1_0_0_0,process high water,1.725916042,49.78125,8,16,8,16,43.15625
+ring,6,0.44,2.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,10,0,,,,,,,,,
+ring,6,0.44,2.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,10,7,train_6_0.44_8_G_2_0.15_16_product_midpoint_1_0_0_0,process high water,1.6407427079999999,49.40625,8,16,8,16,43.15625
+ring,6,0.44,2.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,10,7,train_6_0.44_8_G_2_0.15_16_product_midpoint_1_0_0_0,process high water,1.6407427079999999,49.40625,8,16,8,16,43.15625
+ring,6,0.44,2.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,10,5,train_6_0.44_8_G_2_0.15_16_identity_rk4_1_0_0_0,process high water,1.725916042,49.78125,8,16,8,16,43.15625
+ring,6,0.44,2.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,10,5,train_6_0.44_8_G_2_0.15_16_identity_rk4_1_0_0_0,process high water,1.725916042,49.78125,8,16,8,16,43.15625
+ring,6,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.01,14,12,train_6_0.44_8_A_8_0.3_16_pair_rk4_1_0_0_0,process high water,2.688730167,49.65625,8,16,8,16,43.5
+ring,6,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.001,14,12,train_6_0.44_8_A_8_0.3_16_pair_rk4_1_0_0_0,process high water,2.688730167,49.65625,8,16,8,16,43.5
+ring,6,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,14,10,timing_6_0.44_8_A_8_0.15_16_cross_rk4_1_0_0_2,process high water,7.818768292,47.484375,8,16,8,16,43.5
+ring,6,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,14,4,train_6_0.44_8_A_8_0.075_16_product_rk4_1_0_0_0,process high water,17.208094541,49.96875,8,16,8,16,47.90625
+ring,6,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,14,12,train_6_0.44_8_A_8_0.3_16_pair_rk4_1_0_0_0,process high water,2.688730167,49.65625,8,16,8,16,43.5
+ring,6,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,14,12,train_6_0.44_8_A_8_0.3_16_pair_rk4_1_0_0_0,process high water,2.688730167,49.65625,8,16,8,16,43.5
+ring,6,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,14,12,train_6_0.44_8_A_8_0.3_16_pair_rk4_1_0_0_0,process high water,2.688730167,49.65625,8,16,8,16,43.5
+ring,6,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,14,12,train_6_0.44_8_A_8_0.3_16_pair_rk4_1_0_0_0,process high water,2.688730167,49.65625,8,16,8,16,43.5
+ring,6,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.01,14,12,train_6_0.44_8_G_8_0.3_16_product_rk4_1_0_0_0,process high water,1.003555875,49.21875,8,16,8,16,37.59375
+ring,6,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.001,14,12,train_6_0.44_8_G_8_0.3_16_product_rk4_1_0_0_0,process high water,1.003555875,49.21875,8,16,8,16,37.59375
+ring,6,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,14,10,train_6_0.44_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,3.372530125,49.46875,8,16,8,16,37.59375
+ring,6,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,14,4,train_6_0.44_8_G_8_0.075_16_product_rk4_1_0_0_0,process high water,5.854676041,50.375,8,16,8,16,37.59375
+ring,6,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,14,12,train_6_0.44_8_G_8_0.3_16_product_rk4_1_0_0_0,process high water,1.003555875,49.21875,8,16,8,16,37.59375
+ring,6,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,14,12,train_6_0.44_8_G_8_0.3_16_product_rk4_1_0_0_0,process high water,1.003555875,49.21875,8,16,8,16,37.59375
+ring,6,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,14,12,train_6_0.44_8_G_8_0.3_16_product_rk4_1_0_0_0,process high water,1.003555875,49.21875,8,16,8,16,37.59375
+ring,6,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,14,12,train_6_0.44_8_G_8_0.3_16_product_rk4_1_0_0_0,process high water,1.003555875,49.21875,8,16,8,16,37.59375
+ring,8,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.01,8,5,train_8_0.44_8_A_8_0.3_16_product_rk4_1_0_0_0,process high water,16.441001375000003,53.640625,8,16,8,16,53.640625
+ring,8,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.001,8,3,cross_8_0.44_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,16.494673875,54.796875,16,32,16,32,53.671875
+ring,8,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,8,3,cross_8_0.44_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,16.494673875,54.796875,16,32,16,32,53.671875
+ring,8,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,8,1,cross_8_0.44_16_A_8_0.075_32_cross_rk4_1_0_0_0,process high water,30.681712792,54.90625,16,32,16,32,54.90625
+ring,8,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,8,6,train_8_0.44_8_A_8_0.3_16_product_rk4_1_0_0_0,process high water,16.441001375000003,53.640625,8,16,8,16,53.421875
+ring,8,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,8,4,cross_8_0.44_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,16.494673875,54.796875,16,32,16,32,53.671875
+ring,8,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,8,4,cross_8_0.44_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,16.494673875,54.796875,16,32,16,32,53.671875
+ring,8,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,8,4,cross_8_0.44_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,16.494673875,54.796875,16,32,16,32,53.671875
+ring,8,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.01,8,5,train_8_0.44_8_G_8_0.3_16_product_rk4_1_0_0_0,process high water,5.445456333999999,54.125,8,16,8,16,53.796875
+ring,8,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.001,8,3,train_8_0.44_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,10.726536208,53.796875,16,32,16,32,53.796875
+ring,8,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,8,3,train_8_0.44_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,10.726536208,53.796875,16,32,16,32,53.796875
+ring,8,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,8,1,cross_8_0.44_16_G_8_0.075_32_cross_rk4_1_0_0_0,process high water,27.610831041,54.96875,16,32,16,32,54.96875
+ring,8,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,8,6,train_8_0.44_8_G_8_0.3_16_product_rk4_1_0_0_0,process high water,5.445456333999999,54.125,8,16,8,16,53.640625
+ring,8,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,8,4,train_8_0.44_16_G_8_0.3_32_product_rk4_1_0_0_0,process high water,5.8983532080000005,53.9375,16,32,16,32,53.796875
+ring,8,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,8,4,train_8_0.44_16_G_8_0.3_32_product_rk4_1_0_0_0,process high water,5.8983532080000005,53.9375,16,32,16,32,53.796875
+ring,8,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,8,4,train_8_0.44_16_G_8_0.3_32_product_rk4_1_0_0_0,process high water,5.8983532080000005,53.9375,16,32,16,32,53.796875
+ring,14,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.01,4,2,rescue_14_0.44_32_G_8_0.14_48_product_rk4_1_0_0_0,process high water,88.59128291600001,242.890625,32,48,32,48,176.296875
+ring,14,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.001,4,2,rescue_14_0.44_32_G_8_0.14_48_product_rk4_1_0_0_0,process high water,88.59128291600001,242.890625,32,48,32,48,176.296875
+ring,14,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,4,0,,,,,,,,,
+ring,14,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,4,0,,,,,,,,,
+ring,14,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,4,2,rescue_14_0.44_32_G_8_0.14_48_product_rk4_1_0_0_0,process high water,88.59128291600001,242.890625,32,48,32,48,176.296875
+ring,14,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,4,2,rescue_14_0.44_32_G_8_0.14_48_product_rk4_1_0_0_0,process high water,88.59128291600001,242.890625,32,48,32,48,176.296875
+ring,14,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,4,0,,,,,,,,,
+ring,14,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,4,0,,,,,,,,,
+ring,16,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.01,1,0,,,,,,,,,
+ring,16,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.001,1,0,,,,,,,,,
+ring,16,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,16,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,16,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,0,,,,,,,,,
+ring,16,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,0,,,,,,,,,
+ring,16,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,16,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,16,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.01,1,0,,,,,,,,,
+ring,16,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.001,1,0,,,,,,,,,
+ring,16,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,16,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,16,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,0,,,,,,,,,
+ring,16,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,0,,,,,,,,,
+ring,16,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,16,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,20,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.01,1,0,,,,,,,,,
+ring,20,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.001,1,0,,,,,,,,,
+ring,20,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,20,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,20,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,0,,,,,,,,,
+ring,20,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,0,,,,,,,,,
+ring,20,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,20,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,20,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.01,1,0,,,,,,,,,
+ring,20,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.001,1,0,,,,,,,,,
+ring,20,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,20,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,20,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,0,,,,,,,,,
+ring,20,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,0,,,,,,,,,
+ring,20,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,20,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,24,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.01,1,0,,,,,,,,,
+ring,24,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.001,1,0,,,,,,,,,
+ring,24,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,24,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,24,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,0,,,,,,,,,
+ring,24,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,0,,,,,,,,,
+ring,24,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,24,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,24,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.01,1,0,,,,,,,,,
+ring,24,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.001,1,0,,,,,,,,,
+ring,24,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,24,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,24,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,0,,,,,,,,,
+ring,24,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,0,,,,,,,,,
+ring,24,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,24,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,32,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.01,1,0,,,,,,,,,
+ring,32,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.001,1,0,,,,,,,,,
+ring,32,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,32,0.44,8.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,32,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,0,,,,,,,,,
+ring,32,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,0,,,,,,,,,
+ring,32,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,32,0.44,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,32,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.01,1,0,,,,,,,,,
+ring,32,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.001,1,0,,,,,,,,,
+ring,32,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,32,0.44,8.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,32,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,0,,,,,,,,,
+ring,32,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,0,,,,,,,,,
+ring,32,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,32,0.44,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,10,0.44,16.0,fast,accepted steps,S-PCG,unassisted,path,0.01,1,1,long_10_0.44_24_A_16_0.2_32_cross_rk4_1_0_0_0,process high water,10.858931625,68.4375,24,32,24,32,68.4375
+ring,10,0.44,16.0,fast,accepted steps,S-PCG,unassisted,path,0.001,1,1,long_10_0.44_24_A_16_0.2_32_cross_rk4_1_0_0_0,process high water,10.858931625,68.4375,24,32,24,32,68.4375
+ring,10,0.44,16.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,10,0.44,16.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,10,0.44,16.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,1,long_10_0.44_24_A_16_0.2_32_cross_rk4_1_0_0_0,process high water,10.858931625,68.4375,24,32,24,32,68.4375
+ring,10,0.44,16.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,1,long_10_0.44_24_A_16_0.2_32_cross_rk4_1_0_0_0,process high water,10.858931625,68.4375,24,32,24,32,68.4375
+ring,10,0.44,16.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,10,0.44,16.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,10,0.44,16.0,fast,accepted steps,S-II-P,unassisted,path,0.01,1,1,long_10_0.44_24_G_16_0.2_32_product_rk4_1_0_0_0,process high water,9.797149667000001,66.953125,24,32,24,32,66.953125
+ring,10,0.44,16.0,fast,accepted steps,S-II-P,unassisted,path,0.001,1,1,long_10_0.44_24_G_16_0.2_32_product_rk4_1_0_0_0,process high water,9.797149667000001,66.953125,24,32,24,32,66.953125
+ring,10,0.44,16.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,10,0.44,16.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,10,0.44,16.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,1,long_10_0.44_24_G_16_0.2_32_product_rk4_1_0_0_0,process high water,9.797149667000001,66.953125,24,32,24,32,66.953125
+ring,10,0.44,16.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,1,long_10_0.44_24_G_16_0.2_32_product_rk4_1_0_0_0,process high water,9.797149667000001,66.953125,24,32,24,32,66.953125
+ring,10,0.44,16.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,10,0.44,16.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,6,0.44,32.0,fast,accepted steps,S-PCG,unassisted,path,0.01,1,1,long_6_0.44_8_A_32_0.2_16_cross_rk4_1_0_0_0,process high water,6.260059249999999,51.265625,8,16,8,16,51.265625
+ring,6,0.44,32.0,fast,accepted steps,S-PCG,unassisted,path,0.001,1,1,long_6_0.44_8_A_32_0.2_16_cross_rk4_1_0_0_0,process high water,6.260059249999999,51.265625,8,16,8,16,51.265625
+ring,6,0.44,32.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,1,long_6_0.44_8_A_32_0.2_16_cross_rk4_1_0_0_0,process high water,6.260059249999999,51.265625,8,16,8,16,51.265625
+ring,6,0.44,32.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,6,0.44,32.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,1,long_6_0.44_8_A_32_0.2_16_cross_rk4_1_0_0_0,process high water,6.260059249999999,51.265625,8,16,8,16,51.265625
+ring,6,0.44,32.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,1,long_6_0.44_8_A_32_0.2_16_cross_rk4_1_0_0_0,process high water,6.260059249999999,51.265625,8,16,8,16,51.265625
+ring,6,0.44,32.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,1,long_6_0.44_8_A_32_0.2_16_cross_rk4_1_0_0_0,process high water,6.260059249999999,51.265625,8,16,8,16,51.265625
+ring,6,0.44,32.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,1,long_6_0.44_8_A_32_0.2_16_cross_rk4_1_0_0_0,process high water,6.260059249999999,51.265625,8,16,8,16,51.265625
+ring,6,0.44,32.0,fast,accepted steps,S-II-P,unassisted,path,0.01,1,1,long_6_0.44_8_G_32_0.2_16_product_rk4_1_0_0_0,process high water,4.252111083,50.71875,8,16,8,16,50.71875
+ring,6,0.44,32.0,fast,accepted steps,S-II-P,unassisted,path,0.001,1,1,long_6_0.44_8_G_32_0.2_16_product_rk4_1_0_0_0,process high water,4.252111083,50.71875,8,16,8,16,50.71875
+ring,6,0.44,32.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,1,long_6_0.44_8_G_32_0.2_16_product_rk4_1_0_0_0,process high water,4.252111083,50.71875,8,16,8,16,50.71875
+ring,6,0.44,32.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,6,0.44,32.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,1,long_6_0.44_8_G_32_0.2_16_product_rk4_1_0_0_0,process high water,4.252111083,50.71875,8,16,8,16,50.71875
+ring,6,0.44,32.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,1,long_6_0.44_8_G_32_0.2_16_product_rk4_1_0_0_0,process high water,4.252111083,50.71875,8,16,8,16,50.71875
+ring,6,0.44,32.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,1,long_6_0.44_8_G_32_0.2_16_product_rk4_1_0_0_0,process high water,4.252111083,50.71875,8,16,8,16,50.71875
+ring,6,0.44,32.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,1,long_6_0.44_8_G_32_0.2_16_product_rk4_1_0_0_0,process high water,4.252111083,50.71875,8,16,8,16,50.71875
+ring,8,0.44,32.0,fast,accepted steps,S-PCG,unassisted,path,0.01,1,1,long_8_0.44_16_A_32_0.2_32_cross_rk4_1_0_0_0,process high water,10.409460832999999,56.609375,16,32,16,32,56.609375
+ring,8,0.44,32.0,fast,accepted steps,S-PCG,unassisted,path,0.001,1,1,long_8_0.44_16_A_32_0.2_32_cross_rk4_1_0_0_0,process high water,10.409460832999999,56.609375,16,32,16,32,56.609375
+ring,8,0.44,32.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,8,0.44,32.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,8,0.44,32.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,1,long_8_0.44_16_A_32_0.2_32_cross_rk4_1_0_0_0,process high water,10.409460832999999,56.609375,16,32,16,32,56.609375
+ring,8,0.44,32.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,1,long_8_0.44_16_A_32_0.2_32_cross_rk4_1_0_0_0,process high water,10.409460832999999,56.609375,16,32,16,32,56.609375
+ring,8,0.44,32.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,1,long_8_0.44_16_A_32_0.2_32_cross_rk4_1_0_0_0,process high water,10.409460832999999,56.609375,16,32,16,32,56.609375
+ring,8,0.44,32.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,1,long_8_0.44_16_A_32_0.2_32_cross_rk4_1_0_0_0,process high water,10.409460832999999,56.609375,16,32,16,32,56.609375
+ring,8,0.44,32.0,fast,accepted steps,S-II-P,unassisted,path,0.01,1,1,long_8_0.44_16_G_32_0.2_32_product_rk4_1_0_0_0,process high water,7.915760375,55.640625,16,32,16,32,55.640625
+ring,8,0.44,32.0,fast,accepted steps,S-II-P,unassisted,path,0.001,1,1,long_8_0.44_16_G_32_0.2_32_product_rk4_1_0_0_0,process high water,7.915760375,55.640625,16,32,16,32,55.640625
+ring,8,0.44,32.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,8,0.44,32.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,8,0.44,32.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,1,long_8_0.44_16_G_32_0.2_32_product_rk4_1_0_0_0,process high water,7.915760375,55.640625,16,32,16,32,55.640625
+ring,8,0.44,32.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,1,long_8_0.44_16_G_32_0.2_32_product_rk4_1_0_0_0,process high water,7.915760375,55.640625,16,32,16,32,55.640625
+ring,8,0.44,32.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,1,long_8_0.44_16_G_32_0.2_32_product_rk4_1_0_0_0,process high water,7.915760375,55.640625,16,32,16,32,55.640625
+ring,8,0.44,32.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,1,long_8_0.44_16_G_32_0.2_32_product_rk4_1_0_0_0,process high water,7.915760375,55.640625,16,32,16,32,55.640625
+ring,10,0.15,8.0,fast,accepted steps,S-PCG,unassisted,path,0.01,1,1,selected_10_0.15_24_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,28.722466208,71.140625,24,32,24,32,71.140625
+ring,10,0.15,8.0,fast,accepted steps,S-PCG,unassisted,path,0.001,1,1,selected_10_0.15_24_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,28.722466208,71.140625,24,32,24,32,71.140625
+ring,10,0.15,8.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,10,0.15,8.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,10,0.15,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,1,selected_10_0.15_24_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,28.722466208,71.140625,24,32,24,32,71.140625
+ring,10,0.15,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,1,selected_10_0.15_24_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,28.722466208,71.140625,24,32,24,32,71.140625
+ring,10,0.15,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,10,0.15,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,10,0.15,8.0,fast,accepted steps,S-II-P,unassisted,path,0.01,1,1,selected_10_0.15_24_G_8_0.15_32_product_rk4_1_0_0_0,process high water,21.254108292,70.75,24,32,24,32,70.75
+ring,10,0.15,8.0,fast,accepted steps,S-II-P,unassisted,path,0.001,1,1,selected_10_0.15_24_G_8_0.15_32_product_rk4_1_0_0_0,process high water,21.254108292,70.75,24,32,24,32,70.75
+ring,10,0.15,8.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,10,0.15,8.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,10,0.15,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,1,selected_10_0.15_24_G_8_0.15_32_product_rk4_1_0_0_0,process high water,21.254108292,70.75,24,32,24,32,70.75
+ring,10,0.15,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,1,selected_10_0.15_24_G_8_0.15_32_product_rk4_1_0_0_0,process high water,21.254108292,70.75,24,32,24,32,70.75
+ring,10,0.15,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,10,0.15,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,10,0.46,8.0,fast,accepted steps,S-PCG,unassisted,path,0.01,1,1,selected_10_0.46_24_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,28.320862375,70.5625,24,32,24,32,70.5625
+ring,10,0.46,8.0,fast,accepted steps,S-PCG,unassisted,path,0.001,1,1,selected_10_0.46_24_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,28.320862375,70.5625,24,32,24,32,70.5625
+ring,10,0.46,8.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,10,0.46,8.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,10,0.46,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,1,selected_10_0.46_24_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,28.320862375,70.5625,24,32,24,32,70.5625
+ring,10,0.46,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,1,selected_10_0.46_24_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,28.320862375,70.5625,24,32,24,32,70.5625
+ring,10,0.46,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,10,0.46,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,10,0.46,8.0,fast,accepted steps,S-II-P,unassisted,path,0.01,1,1,selected_10_0.46_24_G_8_0.15_32_product_rk4_1_0_0_0,process high water,21.964490249999997,69.625,24,32,24,32,69.625
+ring,10,0.46,8.0,fast,accepted steps,S-II-P,unassisted,path,0.001,1,1,selected_10_0.46_24_G_8_0.15_32_product_rk4_1_0_0_0,process high water,21.964490249999997,69.625,24,32,24,32,69.625
+ring,10,0.46,8.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,10,0.46,8.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,10,0.46,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,1,selected_10_0.46_24_G_8_0.15_32_product_rk4_1_0_0_0,process high water,21.964490249999997,69.625,24,32,24,32,69.625
+ring,10,0.46,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,1,selected_10_0.46_24_G_8_0.15_32_product_rk4_1_0_0_0,process high water,21.964490249999997,69.625,24,32,24,32,69.625
+ring,10,0.46,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,10,0.46,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,10,0.8,8.0,fast,accepted steps,S-PCG,unassisted,path,0.01,1,1,selected_10_0.8_24_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,30.850665709,71.046875,24,32,24,32,71.046875
+ring,10,0.8,8.0,fast,accepted steps,S-PCG,unassisted,path,0.001,1,1,selected_10_0.8_24_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,30.850665709,71.046875,24,32,24,32,71.046875
+ring,10,0.8,8.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,10,0.8,8.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,10,0.8,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,1,selected_10_0.8_24_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,30.850665709,71.046875,24,32,24,32,71.046875
+ring,10,0.8,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,1,selected_10_0.8_24_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,30.850665709,71.046875,24,32,24,32,71.046875
+ring,10,0.8,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,10,0.8,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,10,0.8,8.0,fast,accepted steps,S-II-P,unassisted,path,0.01,1,1,selected_10_0.8_24_G_8_0.15_32_product_rk4_1_0_0_0,process high water,23.269993,70.84375,24,32,24,32,70.84375
+ring,10,0.8,8.0,fast,accepted steps,S-II-P,unassisted,path,0.001,1,1,selected_10_0.8_24_G_8_0.15_32_product_rk4_1_0_0_0,process high water,23.269993,70.84375,24,32,24,32,70.84375
+ring,10,0.8,8.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,10,0.8,8.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,10,0.8,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,1,selected_10_0.8_24_G_8_0.15_32_product_rk4_1_0_0_0,process high water,23.269993,70.84375,24,32,24,32,70.84375
+ring,10,0.8,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,1,selected_10_0.8_24_G_8_0.15_32_product_rk4_1_0_0_0,process high water,23.269993,70.84375,24,32,24,32,70.84375
+ring,10,0.8,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,10,0.8,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,12,0.15,8.0,fast,accepted steps,S-PCG,unassisted,path,0.01,1,0,,,,,,,,,
+ring,12,0.15,8.0,fast,accepted steps,S-PCG,unassisted,path,0.001,1,0,,,,,,,,,
+ring,12,0.15,8.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,12,0.15,8.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,12,0.15,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,0,,,,,,,,,
+ring,12,0.15,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,0,,,,,,,,,
+ring,12,0.15,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,12,0.15,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,12,0.15,8.0,fast,accepted steps,S-II-P,unassisted,path,0.01,1,0,,,,,,,,,
+ring,12,0.15,8.0,fast,accepted steps,S-II-P,unassisted,path,0.001,1,0,,,,,,,,,
+ring,12,0.15,8.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,12,0.15,8.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,12,0.15,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,0,,,,,,,,,
+ring,12,0.15,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,0,,,,,,,,,
+ring,12,0.15,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,12,0.15,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,12,0.8,8.0,fast,accepted steps,S-PCG,unassisted,path,0.01,1,0,,,,,,,,,
+ring,12,0.8,8.0,fast,accepted steps,S-PCG,unassisted,path,0.001,1,0,,,,,,,,,
+ring,12,0.8,8.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,12,0.8,8.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,12,0.8,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,0,,,,,,,,,
+ring,12,0.8,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,0,,,,,,,,,
+ring,12,0.8,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,12,0.8,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,12,0.8,8.0,fast,accepted steps,S-II-P,unassisted,path,0.01,1,0,,,,,,,,,
+ring,12,0.8,8.0,fast,accepted steps,S-II-P,unassisted,path,0.001,1,0,,,,,,,,,
+ring,12,0.8,8.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,12,0.8,8.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,12,0.8,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,0,,,,,,,,,
+ring,12,0.8,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,0,,,,,,,,,
+ring,12,0.8,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,12,0.8,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,14,0.15,8.0,fast,accepted steps,S-PCG,unassisted,path,0.01,1,0,,,,,,,,,
+ring,14,0.15,8.0,fast,accepted steps,S-PCG,unassisted,path,0.001,1,0,,,,,,,,,
+ring,14,0.15,8.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,14,0.15,8.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,14,0.15,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,0,,,,,,,,,
+ring,14,0.15,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,0,,,,,,,,,
+ring,14,0.15,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,14,0.15,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,14,0.15,8.0,fast,accepted steps,S-II-P,unassisted,path,0.01,1,0,,,,,,,,,
+ring,14,0.15,8.0,fast,accepted steps,S-II-P,unassisted,path,0.001,1,0,,,,,,,,,
+ring,14,0.15,8.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,14,0.15,8.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,14,0.15,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,0,,,,,,,,,
+ring,14,0.15,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,0,,,,,,,,,
+ring,14,0.15,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,14,0.15,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,14,0.8,8.0,fast,accepted steps,S-PCG,unassisted,path,0.01,1,0,,,,,,,,,
+ring,14,0.8,8.0,fast,accepted steps,S-PCG,unassisted,path,0.001,1,0,,,,,,,,,
+ring,14,0.8,8.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,14,0.8,8.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,14,0.8,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,0,,,,,,,,,
+ring,14,0.8,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,0,,,,,,,,,
+ring,14,0.8,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,14,0.8,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,14,0.8,8.0,fast,accepted steps,S-II-P,unassisted,path,0.01,1,0,,,,,,,,,
+ring,14,0.8,8.0,fast,accepted steps,S-II-P,unassisted,path,0.001,1,0,,,,,,,,,
+ring,14,0.8,8.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+ring,14,0.8,8.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,14,0.8,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,0,,,,,,,,,
+ring,14,0.8,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,0,,,,,,,,,
+ring,14,0.8,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+ring,14,0.8,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+ring,6,0.15,8.0,fast,accepted steps,S-PCG,unassisted,path,0.01,1,1,selected_6_0.15_8_A_8_0.15_16_cross_rk4_1_0_0_0,process high water,21.977129167,35.203125,8,16,8,16,35.203125
+ring,6,0.15,8.0,fast,accepted steps,S-PCG,unassisted,path,0.001,1,1,selected_6_0.15_8_A_8_0.15_16_cross_rk4_1_0_0_0,process high water,21.977129167,35.203125,8,16,8,16,35.203125
+ring,6,0.15,8.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,1,selected_6_0.15_8_A_8_0.15_16_cross_rk4_1_0_0_0,process high water,21.977129167,35.203125,8,16,8,16,35.203125
+ring,6,0.15,8.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,6,0.15,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,1,selected_6_0.15_8_A_8_0.15_16_cross_rk4_1_0_0_0,process high water,21.977129167,35.203125,8,16,8,16,35.203125
+ring,6,0.15,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,1,selected_6_0.15_8_A_8_0.15_16_cross_rk4_1_0_0_0,process high water,21.977129167,35.203125,8,16,8,16,35.203125
+ring,6,0.15,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,1,selected_6_0.15_8_A_8_0.15_16_cross_rk4_1_0_0_0,process high water,21.977129167,35.203125,8,16,8,16,35.203125
+ring,6,0.15,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,1,selected_6_0.15_8_A_8_0.15_16_cross_rk4_1_0_0_0,process high water,21.977129167,35.203125,8,16,8,16,35.203125
+ring,6,0.15,8.0,fast,accepted steps,S-II-P,unassisted,path,0.01,1,1,selected_6_0.15_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,16.314512,39.03125,8,16,8,16,39.03125
+ring,6,0.15,8.0,fast,accepted steps,S-II-P,unassisted,path,0.001,1,1,selected_6_0.15_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,16.314512,39.03125,8,16,8,16,39.03125
+ring,6,0.15,8.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,1,selected_6_0.15_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,16.314512,39.03125,8,16,8,16,39.03125
+ring,6,0.15,8.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,6,0.15,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,1,selected_6_0.15_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,16.314512,39.03125,8,16,8,16,39.03125
+ring,6,0.15,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,1,selected_6_0.15_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,16.314512,39.03125,8,16,8,16,39.03125
+ring,6,0.15,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,1,selected_6_0.15_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,16.314512,39.03125,8,16,8,16,39.03125
+ring,6,0.15,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,1,selected_6_0.15_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,16.314512,39.03125,8,16,8,16,39.03125
+ring,6,0.46,8.0,fast,accepted steps,S-PCG,unassisted,path,0.01,2,2,selected_6_0.46_8_A_8_0.15_16_cross_rk4_1_0_0_0,process high water,21.701981375000003,37.84375,8,16,8,16,37.84375
+ring,6,0.46,8.0,fast,accepted steps,S-PCG,unassisted,path,0.001,2,2,selected_6_0.46_8_A_8_0.15_16_cross_rk4_1_0_0_0,process high water,21.701981375000003,37.84375,8,16,8,16,37.84375
+ring,6,0.46,8.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,2,2,selected_6_0.46_8_A_8_0.15_16_cross_rk4_1_0_0_0,process high water,21.701981375000003,37.84375,8,16,8,16,37.84375
+ring,6,0.46,8.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,2,1,selected_6_0.46_8_A_8_0.075_16_cross_rk4_1_0_0_0,process high water,35.841661957999996,38.21875,8,16,8,16,38.21875
+ring,6,0.46,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,2,2,selected_6_0.46_8_A_8_0.15_16_cross_rk4_1_0_0_0,process high water,21.701981375000003,37.84375,8,16,8,16,37.84375
+ring,6,0.46,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,2,2,selected_6_0.46_8_A_8_0.15_16_cross_rk4_1_0_0_0,process high water,21.701981375000003,37.84375,8,16,8,16,37.84375
+ring,6,0.46,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,2,2,selected_6_0.46_8_A_8_0.15_16_cross_rk4_1_0_0_0,process high water,21.701981375000003,37.84375,8,16,8,16,37.84375
+ring,6,0.46,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,2,2,selected_6_0.46_8_A_8_0.15_16_cross_rk4_1_0_0_0,process high water,21.701981375000003,37.84375,8,16,8,16,37.84375
+ring,6,0.46,8.0,fast,accepted steps,S-II-P,unassisted,path,0.01,2,2,selected_6_0.46_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,12.764883249999999,49.96875,8,16,8,16,46.796875
+ring,6,0.46,8.0,fast,accepted steps,S-II-P,unassisted,path,0.001,2,2,selected_6_0.46_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,12.764883249999999,49.96875,8,16,8,16,46.796875
+ring,6,0.46,8.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,2,2,selected_6_0.46_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,12.764883249999999,49.96875,8,16,8,16,46.796875
+ring,6,0.46,8.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,2,1,selected_6_0.46_8_G_8_0.075_16_product_rk4_1_0_0_0,process high water,18.606015042000003,46.796875,8,16,8,16,46.796875
+ring,6,0.46,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,2,2,selected_6_0.46_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,12.764883249999999,49.96875,8,16,8,16,46.796875
+ring,6,0.46,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,2,2,selected_6_0.46_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,12.764883249999999,49.96875,8,16,8,16,46.796875
+ring,6,0.46,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,2,2,selected_6_0.46_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,12.764883249999999,49.96875,8,16,8,16,46.796875
+ring,6,0.46,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,2,2,selected_6_0.46_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,12.764883249999999,49.96875,8,16,8,16,46.796875
+ring,6,0.8,8.0,fast,accepted steps,S-PCG,unassisted,path,0.01,1,1,selected_6_0.8_8_A_8_0.15_16_cross_rk4_1_0_0_0,process high water,14.808135333000001,49.390625,8,16,8,16,49.390625
+ring,6,0.8,8.0,fast,accepted steps,S-PCG,unassisted,path,0.001,1,1,selected_6_0.8_8_A_8_0.15_16_cross_rk4_1_0_0_0,process high water,14.808135333000001,49.390625,8,16,8,16,49.390625
+ring,6,0.8,8.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,1,selected_6_0.8_8_A_8_0.15_16_cross_rk4_1_0_0_0,process high water,14.808135333000001,49.390625,8,16,8,16,49.390625
+ring,6,0.8,8.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,1,selected_6_0.8_8_A_8_0.15_16_cross_rk4_1_0_0_0,process high water,14.808135333000001,49.390625,8,16,8,16,49.390625
+ring,6,0.8,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,1,selected_6_0.8_8_A_8_0.15_16_cross_rk4_1_0_0_0,process high water,14.808135333000001,49.390625,8,16,8,16,49.390625
+ring,6,0.8,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,1,selected_6_0.8_8_A_8_0.15_16_cross_rk4_1_0_0_0,process high water,14.808135333000001,49.390625,8,16,8,16,49.390625
+ring,6,0.8,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,1,selected_6_0.8_8_A_8_0.15_16_cross_rk4_1_0_0_0,process high water,14.808135333000001,49.390625,8,16,8,16,49.390625
+ring,6,0.8,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,1,selected_6_0.8_8_A_8_0.15_16_cross_rk4_1_0_0_0,process high water,14.808135333000001,49.390625,8,16,8,16,49.390625
+ring,6,0.8,8.0,fast,accepted steps,S-II-P,unassisted,path,0.01,1,1,selected_6_0.8_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,9.180164042,50.15625,8,16,8,16,50.15625
+ring,6,0.8,8.0,fast,accepted steps,S-II-P,unassisted,path,0.001,1,1,selected_6_0.8_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,9.180164042,50.15625,8,16,8,16,50.15625
+ring,6,0.8,8.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,1,selected_6_0.8_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,9.180164042,50.15625,8,16,8,16,50.15625
+ring,6,0.8,8.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,1,selected_6_0.8_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,9.180164042,50.15625,8,16,8,16,50.15625
+ring,6,0.8,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,1,selected_6_0.8_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,9.180164042,50.15625,8,16,8,16,50.15625
+ring,6,0.8,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,1,selected_6_0.8_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,9.180164042,50.15625,8,16,8,16,50.15625
+ring,6,0.8,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,1,selected_6_0.8_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,9.180164042,50.15625,8,16,8,16,50.15625
+ring,6,0.8,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,1,selected_6_0.8_8_G_8_0.15_16_product_rk4_1_0_0_0,process high water,9.180164042,50.15625,8,16,8,16,50.15625
+ring,8,0.15,8.0,fast,accepted steps,S-PCG,unassisted,path,0.01,1,1,selected_8_0.15_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,17.2667725,54.875,16,32,16,32,54.875
+ring,8,0.15,8.0,fast,accepted steps,S-PCG,unassisted,path,0.001,1,1,selected_8_0.15_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,17.2667725,54.875,16,32,16,32,54.875
+ring,8,0.15,8.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,1,selected_8_0.15_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,17.2667725,54.875,16,32,16,32,54.875
+ring,8,0.15,8.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,8,0.15,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,1,selected_8_0.15_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,17.2667725,54.875,16,32,16,32,54.875
+ring,8,0.15,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,1,selected_8_0.15_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,17.2667725,54.875,16,32,16,32,54.875
+ring,8,0.15,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,1,selected_8_0.15_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,17.2667725,54.875,16,32,16,32,54.875
+ring,8,0.15,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,1,selected_8_0.15_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,17.2667725,54.875,16,32,16,32,54.875
+ring,8,0.15,8.0,fast,accepted steps,S-II-P,unassisted,path,0.01,1,1,selected_8_0.15_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,12.195617458000001,54.109375,16,32,16,32,54.109375
+ring,8,0.15,8.0,fast,accepted steps,S-II-P,unassisted,path,0.001,1,1,selected_8_0.15_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,12.195617458000001,54.109375,16,32,16,32,54.109375
+ring,8,0.15,8.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,1,selected_8_0.15_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,12.195617458000001,54.109375,16,32,16,32,54.109375
+ring,8,0.15,8.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,8,0.15,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,1,selected_8_0.15_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,12.195617458000001,54.109375,16,32,16,32,54.109375
+ring,8,0.15,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,1,selected_8_0.15_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,12.195617458000001,54.109375,16,32,16,32,54.109375
+ring,8,0.15,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,1,selected_8_0.15_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,12.195617458000001,54.109375,16,32,16,32,54.109375
+ring,8,0.15,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,1,selected_8_0.15_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,12.195617458000001,54.109375,16,32,16,32,54.109375
+ring,8,0.46,8.0,fast,accepted steps,S-PCG,unassisted,path,0.01,2,2,selected_8_0.46_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,16.748399375,54.859375,16,32,16,32,54.828125
+ring,8,0.46,8.0,fast,accepted steps,S-PCG,unassisted,path,0.001,2,2,selected_8_0.46_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,16.748399375,54.859375,16,32,16,32,54.828125
+ring,8,0.46,8.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,2,2,selected_8_0.46_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,16.748399375,54.859375,16,32,16,32,54.828125
+ring,8,0.46,8.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,2,1,selected_8_0.46_16_A_8_0.075_32_cross_rk4_1_0_0_0,process high water,30.733155333,54.828125,16,32,16,32,54.828125
+ring,8,0.46,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,2,2,selected_8_0.46_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,16.748399375,54.859375,16,32,16,32,54.828125
+ring,8,0.46,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,2,2,selected_8_0.46_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,16.748399375,54.859375,16,32,16,32,54.828125
+ring,8,0.46,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,2,2,selected_8_0.46_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,16.748399375,54.859375,16,32,16,32,54.828125
+ring,8,0.46,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,2,2,selected_8_0.46_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,16.748399375,54.859375,16,32,16,32,54.828125
+ring,8,0.46,8.0,fast,accepted steps,S-II-P,unassisted,path,0.01,2,2,selected_8_0.46_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,11.657323541,54.15625,16,32,16,32,54.15625
+ring,8,0.46,8.0,fast,accepted steps,S-II-P,unassisted,path,0.001,2,2,selected_8_0.46_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,11.657323541,54.15625,16,32,16,32,54.15625
+ring,8,0.46,8.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,2,2,selected_8_0.46_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,11.657323541,54.15625,16,32,16,32,54.15625
+ring,8,0.46,8.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,2,1,selected_8_0.46_16_G_8_0.075_32_product_rk4_1_0_0_0,process high water,22.435175166,54.3125,16,32,16,32,54.3125
+ring,8,0.46,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,2,2,selected_8_0.46_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,11.657323541,54.15625,16,32,16,32,54.15625
+ring,8,0.46,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,2,2,selected_8_0.46_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,11.657323541,54.15625,16,32,16,32,54.15625
+ring,8,0.46,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,2,2,selected_8_0.46_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,11.657323541,54.15625,16,32,16,32,54.15625
+ring,8,0.46,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,2,2,selected_8_0.46_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,11.657323541,54.15625,16,32,16,32,54.15625
+ring,8,0.8,8.0,fast,accepted steps,S-PCG,unassisted,path,0.01,1,1,selected_8_0.8_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,16.342920167000003,55.125,16,32,16,32,55.125
+ring,8,0.8,8.0,fast,accepted steps,S-PCG,unassisted,path,0.001,1,1,selected_8_0.8_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,16.342920167000003,55.125,16,32,16,32,55.125
+ring,8,0.8,8.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,1,selected_8_0.8_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,16.342920167000003,55.125,16,32,16,32,55.125
+ring,8,0.8,8.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,8,0.8,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,1,selected_8_0.8_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,16.342920167000003,55.125,16,32,16,32,55.125
+ring,8,0.8,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,1,selected_8_0.8_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,16.342920167000003,55.125,16,32,16,32,55.125
+ring,8,0.8,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,1,selected_8_0.8_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,16.342920167000003,55.125,16,32,16,32,55.125
+ring,8,0.8,8.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,1,selected_8_0.8_16_A_8_0.15_32_cross_rk4_1_0_0_0,process high water,16.342920167000003,55.125,16,32,16,32,55.125
+ring,8,0.8,8.0,fast,accepted steps,S-II-P,unassisted,path,0.01,1,1,selected_8_0.8_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,11.328773125000001,52.96875,16,32,16,32,52.96875
+ring,8,0.8,8.0,fast,accepted steps,S-II-P,unassisted,path,0.001,1,1,selected_8_0.8_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,11.328773125000001,52.96875,16,32,16,32,52.96875
+ring,8,0.8,8.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,1,selected_8_0.8_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,11.328773125000001,52.96875,16,32,16,32,52.96875
+ring,8,0.8,8.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+ring,8,0.8,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,1,selected_8_0.8_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,11.328773125000001,52.96875,16,32,16,32,52.96875
+ring,8,0.8,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,1,selected_8_0.8_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,11.328773125000001,52.96875,16,32,16,32,52.96875
+ring,8,0.8,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,1,selected_8_0.8_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,11.328773125000001,52.96875,16,32,16,32,52.96875
+ring,8,0.8,8.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,1,selected_8_0.8_16_G_8_0.15_32_product_rk4_1_0_0_0,process high water,11.328773125000001,52.96875,16,32,16,32,52.96875
+ring,6,0.44,0.5,strict,accepted steps,S-PCG,unassisted,path,0.01,2,2,strict_6_0.44_8_A_0.5_0.25_16_product_rk4_1_0_0.001_0,process high water,9.642980416999999,49.703125,8,16,8,16,42.71875
+ring,6,0.44,0.5,strict,accepted steps,S-PCG,unassisted,path,0.001,2,2,strict_6_0.44_8_A_0.5_0.25_16_product_rk4_1_0_0.001_0,process high water,9.642980416999999,49.703125,8,16,8,16,42.71875
+ring,6,0.44,0.5,strict,accepted steps,S-PCG,unassisted,path,0.0001,2,2,strict_6_0.44_8_A_0.5_0.25_16_product_rk4_1_0_0.001_0,process high water,9.642980416999999,49.703125,8,16,8,16,42.71875
+ring,6,0.44,0.5,strict,accepted steps,S-PCG,unassisted,path,1e-05,2,2,strict_6_0.44_8_A_0.5_0.25_16_product_rk4_1_0_0.001_0,process high water,9.642980416999999,49.703125,8,16,8,16,42.71875
+ring,6,0.44,0.5,strict,accepted steps,S-PCG,unassisted,endpoint,0.01,2,2,strict_6_0.44_8_A_0.5_0.25_16_product_rk4_1_0_0.001_0,process high water,9.642980416999999,49.703125,8,16,8,16,42.71875
+ring,6,0.44,0.5,strict,accepted steps,S-PCG,unassisted,endpoint,0.001,2,2,strict_6_0.44_8_A_0.5_0.25_16_product_rk4_1_0_0.001_0,process high water,9.642980416999999,49.703125,8,16,8,16,42.71875
+ring,6,0.44,0.5,strict,accepted steps,S-PCG,unassisted,endpoint,0.0001,2,2,strict_6_0.44_8_A_0.5_0.25_16_product_rk4_1_0_0.001_0,process high water,9.642980416999999,49.703125,8,16,8,16,42.71875
+ring,6,0.44,0.5,strict,accepted steps,S-PCG,unassisted,endpoint,1e-05,2,2,strict_6_0.44_8_A_0.5_0.25_16_product_rk4_1_0_0.001_0,process high water,9.642980416999999,49.703125,8,16,8,16,42.71875
+ring,6,0.44,0.5,strict,accepted steps,S-II-P,unassisted,path,0.01,2,2,strict_6_0.44_8_G_0.5_0.25_16_product_rk4_1_0_0.0001_0,process high water,5.1177800829999995,45.71875,8,16,8,16,45.71875
+ring,6,0.44,0.5,strict,accepted steps,S-II-P,unassisted,path,0.001,2,2,strict_6_0.44_8_G_0.5_0.25_16_product_rk4_1_0_0.0001_0,process high water,5.1177800829999995,45.71875,8,16,8,16,45.71875
+ring,6,0.44,0.5,strict,accepted steps,S-II-P,unassisted,path,0.0001,2,2,strict_6_0.44_8_G_0.5_0.25_16_product_rk4_1_0_0.0001_0,process high water,5.1177800829999995,45.71875,8,16,8,16,45.71875
+ring,6,0.44,0.5,strict,accepted steps,S-II-P,unassisted,path,1e-05,2,2,strict_6_0.44_8_G_0.5_0.25_16_product_rk4_1_0_0.0001_0,process high water,5.1177800829999995,45.71875,8,16,8,16,45.71875
+ring,6,0.44,0.5,strict,accepted steps,S-II-P,unassisted,endpoint,0.01,2,2,strict_6_0.44_8_G_0.5_0.25_16_product_rk4_1_0_0.0001_0,process high water,5.1177800829999995,45.71875,8,16,8,16,45.71875
+ring,6,0.44,0.5,strict,accepted steps,S-II-P,unassisted,endpoint,0.001,2,2,strict_6_0.44_8_G_0.5_0.25_16_product_rk4_1_0_0.0001_0,process high water,5.1177800829999995,45.71875,8,16,8,16,45.71875
+ring,6,0.44,0.5,strict,accepted steps,S-II-P,unassisted,endpoint,0.0001,2,2,strict_6_0.44_8_G_0.5_0.25_16_product_rk4_1_0_0.0001_0,process high water,5.1177800829999995,45.71875,8,16,8,16,45.71875
+ring,6,0.44,0.5,strict,accepted steps,S-II-P,unassisted,endpoint,1e-05,2,2,strict_6_0.44_8_G_0.5_0.25_16_product_rk4_1_0_0.0001_0,process high water,5.1177800829999995,45.71875,8,16,8,16,45.71875
+ring,8,0.44,2.0,fast,accepted steps,S-PCG,unassisted,path,0.01,3,0,,,,,,,,,
+ring,8,0.44,2.0,fast,accepted steps,S-PCG,unassisted,path,0.001,3,0,,,,,,,,,
+ring,8,0.44,2.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,3,0,,,,,,,,,
+ring,8,0.44,2.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,3,0,,,,,,,,,
+ring,8,0.44,2.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,3,0,,,,,,,,,
+ring,8,0.44,2.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,3,0,,,,,,,,,
+ring,8,0.44,2.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,3,0,,,,,,,,,
+ring,8,0.44,2.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,3,0,,,,,,,,,
+ring,8,0.44,2.0,fast,accepted steps,S-II-P,unassisted,path,0.01,3,0,,,,,,,,,
+ring,8,0.44,2.0,fast,accepted steps,S-II-P,unassisted,path,0.001,3,0,,,,,,,,,
+ring,8,0.44,2.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,3,0,,,,,,,,,
+ring,8,0.44,2.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,3,0,,,,,,,,,
+ring,8,0.44,2.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,3,0,,,,,,,,,
+ring,8,0.44,2.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,3,0,,,,,,,,,
+ring,8,0.44,2.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,3,0,,,,,,,,,
+ring,8,0.44,2.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,3,0,,,,,,,,,
+pump,6,,2.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.01,2,2,adapt4_a_n6_c24_w32_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t2_r0,evolution high water,50.248812582999996,69.21875,24,32,24,32,69.21875
+pump,6,,2.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.001,2,1,adapt0_a_n6_c24_w32_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t2_r0,evolution high water,51.365762167,81.140625,24,32,24,32,81.140625
+pump,6,,2.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.0001,2,0,,,,,,,,,
+pump,6,,2.0,fast,accepted steps,S-PCG,Gaussian assisted,path,1e-05,2,0,,,,,,,,,
+pump,6,,2.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.01,2,2,adapt4_a_n6_c24_w32_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t2_r0,evolution high water,50.248812582999996,69.21875,24,32,24,32,69.21875
+pump,6,,2.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.001,2,2,adapt4_a_n6_c24_w32_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t2_r0,evolution high water,50.248812582999996,69.21875,24,32,24,32,69.21875
+pump,6,,2.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.0001,2,0,,,,,,,,,
+pump,6,,2.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,1e-05,2,0,,,,,,,,,
+pump,6,,2.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.01,2,2,adapt4_g_n6_c24_w32_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t2_r0,evolution high water,25.074198875,82.5,24,32,24,32,80.140625
+pump,6,,2.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.001,2,1,adapt0_g_n6_c24_w32_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t2_r0,evolution high water,33.012359875,80.140625,24,32,24,32,80.140625
+pump,6,,2.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.0001,2,0,,,,,,,,,
+pump,6,,2.0,fast,accepted steps,S-II-P,Gaussian assisted,path,1e-05,2,0,,,,,,,,,
+pump,6,,2.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.01,2,2,adapt4_g_n6_c24_w32_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t2_r0,evolution high water,25.074198875,82.5,24,32,24,32,80.140625
+pump,6,,2.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.001,2,2,adapt4_g_n6_c24_w32_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t2_r0,evolution high water,25.074198875,82.5,24,32,24,32,80.140625
+pump,6,,2.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.0001,2,0,,,,,,,,,
+pump,6,,2.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,1e-05,2,0,,,,,,,,,
+pump,4,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.01,16,15,matched_a_n4_c16_w16_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t16_r0,process including observer,4.70990975,52.625,16,16,16,16,40.328125
+pump,4,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.001,16,15,matched_a_n4_c16_w16_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t16_r0,process including observer,4.70990975,52.625,16,16,16,16,40.328125
+pump,4,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.0001,16,10,positive_full_a_n4_c16_w16_m0.055_i6_tol0.0001_product_h0.001_s1e-07_p1_d1_o4_t16_r0_fs,evolution high water,5.3259384999999995,53.0625,16,16,16,16,42.96875
+pump,4,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,path,1e-05,16,4,strictfast_a_n4_c16_w16_m0.02_i4_tol1.2e-05_product_h0.001_s1e-08_p1_d1_o4_t16_r0_fs_split_rel0.12,evolution high water,7.6625260829999995,56.21875,16,16,16,16,52.578125
+pump,4,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.01,16,16,matched_a_n4_c16_w16_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t16_r0,process including observer,4.70990975,52.625,16,16,8,16,40.328125
+pump,4,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.001,16,15,matched_a_n4_c16_w16_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t16_r0,process including observer,4.70990975,52.625,16,16,16,16,40.328125
+pump,4,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.0001,16,14,matched_a_n4_c16_w16_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t16_r0,process including observer,4.70990975,52.625,16,16,16,16,40.328125
+pump,4,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,1e-05,16,6,positive_full_a_n4_c16_w16_m0.055_i6_tol0.0001_product_h0.001_s1e-07_p1_d1_o4_t16_r0_fs,evolution high water,5.3259384999999995,53.0625,16,16,16,16,42.96875
+pump,4,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.01,16,15,matched_g_n4_c16_w16_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t16_r0,process including observer,3.64564625,52.609375,16,16,16,16,39.65625
+pump,4,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.001,16,15,matched_g_n4_c16_w16_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t16_r0,process including observer,3.64564625,52.609375,16,16,16,16,39.65625
+pump,4,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.0001,16,10,positive_full_g_n4_c16_w16_m0.055_i6_tol0.0001_product_h0.001_s1e-07_p1_d1_o4_t16_r0_fs,evolution high water,3.742995875,53.328125,16,16,16,16,42.0
+pump,4,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,path,1e-05,16,4,strictfast_g_n4_c16_w16_m0.02_i4_tol1.2e-05_product_h0.001_s1e-08_p1_d1_o4_t16_r0_fs_split_rel0.12,evolution high water,7.687612082999999,56.375,16,16,16,16,52.953125
+pump,4,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.01,16,16,matched_g_n4_c16_w16_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t16_r0,process including observer,3.64564625,52.609375,16,16,8,16,39.65625
+pump,4,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.001,16,15,matched_g_n4_c16_w16_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t16_r0,process including observer,3.64564625,52.609375,16,16,16,16,39.65625
+pump,4,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.0001,16,14,matched_g_n4_c16_w16_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t16_r0,process including observer,3.64564625,52.609375,16,16,16,16,39.65625
+pump,4,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,1e-05,16,10,positive_full_g_n4_c16_w16_m0.055_i6_tol0.0001_product_h0.001_s1e-07_p1_d1_o4_t16_r0_fs,evolution high water,3.742995875,53.328125,16,16,16,16,42.0
+pump,5,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.01,1,1,chosen_a_n5_c16_w16_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t16_r0,evolution high water,12.057863667,65.578125,16,16,16,16,65.578125
+pump,5,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.001,1,1,chosen_a_n5_c16_w16_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t16_r0,evolution high water,12.057863667,65.578125,16,16,16,16,65.578125
+pump,5,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.0001,1,0,,,,,,,,,
+pump,5,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,path,1e-05,1,0,,,,,,,,,
+pump,5,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.01,1,1,chosen_a_n5_c16_w16_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t16_r0,evolution high water,12.057863667,65.578125,16,16,16,16,65.578125
+pump,5,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.001,1,1,chosen_a_n5_c16_w16_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t16_r0,evolution high water,12.057863667,65.578125,16,16,16,16,65.578125
+pump,5,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.0001,1,1,chosen_a_n5_c16_w16_m0.1_i3_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t16_r0,evolution high water,12.057863667,65.578125,16,16,16,16,65.578125
+pump,5,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,1e-05,1,0,,,,,,,,,
+pump,5,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.01,1,1,chosen_g_n5_c16_w16_m0.1_i3_tol0.0003_identity_h0.001_s1e-08_p1_d1_o4_t16_r0,evolution high water,5.864558708,65.75,16,16,16,16,65.75
+pump,5,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.001,1,1,chosen_g_n5_c16_w16_m0.1_i3_tol0.0003_identity_h0.001_s1e-08_p1_d1_o4_t16_r0,evolution high water,5.864558708,65.75,16,16,16,16,65.75
+pump,5,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.0001,1,0,,,,,,,,,
+pump,5,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,path,1e-05,1,0,,,,,,,,,
+pump,5,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.01,1,1,chosen_g_n5_c16_w16_m0.1_i3_tol0.0003_identity_h0.001_s1e-08_p1_d1_o4_t16_r0,evolution high water,5.864558708,65.75,16,16,16,16,65.75
+pump,5,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.001,1,1,chosen_g_n5_c16_w16_m0.1_i3_tol0.0003_identity_h0.001_s1e-08_p1_d1_o4_t16_r0,evolution high water,5.864558708,65.75,16,16,16,16,65.75
+pump,5,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.0001,1,1,chosen_g_n5_c16_w16_m0.1_i3_tol0.0003_identity_h0.001_s1e-08_p1_d1_o4_t16_r0,evolution high water,5.864558708,65.75,16,16,16,16,65.75
+pump,5,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,1e-05,1,0,,,,,,,,,
+pump,16,,256.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.01,3,0,,,,,,,,,
+pump,16,,256.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.001,3,0,,,,,,,,,
+pump,16,,256.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.0001,3,0,,,,,,,,,
+pump,16,,256.0,fast,checkpoints,S-PCG,Gaussian assisted,path,1e-05,3,0,,,,,,,,,
+pump,16,,256.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.01,3,0,,,,,,,,,
+pump,16,,256.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.001,3,0,,,,,,,,,
+pump,16,,256.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.0001,3,0,,,,,,,,,
+pump,16,,256.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,1e-05,3,0,,,,,,,,,
+pump,16,,256.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.01,3,0,,,,,,,,,
+pump,16,,256.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.001,3,0,,,,,,,,,
+pump,16,,256.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.0001,3,0,,,,,,,,,
+pump,16,,256.0,fast,checkpoints,S-II-P,Gaussian assisted,path,1e-05,3,0,,,,,,,,,
+pump,16,,256.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.01,3,0,,,,,,,,,
+pump,16,,256.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.001,3,0,,,,,,,,,
+pump,16,,256.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.0001,3,0,,,,,,,,,
+pump,16,,256.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,1e-05,3,0,,,,,,,,,
+pump,6,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.01,5,4,pilot_a_n6_c24_w32_m0.12_i2_tol0.002_product_h0.001_s1e-08_p1_d1_o4_t16_r0,process including observer,23.784631625000003,90.125,24,32,24,32,90.125
+pump,6,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.001,5,4,pilot_a_n6_c24_w32_m0.12_i2_tol0.002_product_h0.001_s1e-08_p1_d1_o4_t16_r0,process including observer,23.784631625000003,90.125,24,32,24,32,90.125
+pump,6,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.0001,5,2,hold_a_n6_c36_w64_m0.039_i4_tol0.0001_product_h0.001_s1e-08_p1_d1_o4_t16_r0_fs_chart_rel0.14,evolution high water,43.354685792000005,123.859375,36,64,36,64,96.859375
+pump,6,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,path,1e-05,5,0,,,,,,,,,
+pump,6,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.01,5,4,pilot_a_n6_c24_w32_m0.12_i2_tol0.002_product_h0.001_s1e-08_p1_d1_o4_t16_r0,process including observer,23.784631625000003,90.125,24,32,24,32,90.125
+pump,6,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.001,5,4,pilot_a_n6_c24_w32_m0.12_i2_tol0.002_product_h0.001_s1e-08_p1_d1_o4_t16_r0,process including observer,23.784631625000003,90.125,24,32,24,32,90.125
+pump,6,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.0001,5,2,hold_a_n6_c36_w64_m0.039_i4_tol0.0001_product_h0.001_s1e-08_p1_d1_o4_t16_r0_fs_chart_rel0.14,evolution high water,43.354685792000005,123.859375,36,64,36,64,96.859375
+pump,6,,16.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,1e-05,5,0,,,,,,,,,
+pump,6,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.01,5,4,pilot_g_n6_c24_w32_m0.12_i2_tol0.002_product_h0.001_s1e-08_p1_d1_o4_t16_r0,process including observer,16.350530042000003,90.421875,24,32,24,32,90.421875
+pump,6,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.001,5,4,pilot_g_n6_c24_w32_m0.12_i2_tol0.002_product_h0.001_s1e-08_p1_d1_o4_t16_r0,process including observer,16.350530042000003,90.421875,24,32,24,32,90.421875
+pump,6,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.0001,5,2,hold_g_n6_c36_w64_m0.039_i4_tol0.0001_product_h0.001_s1e-08_p1_d1_o4_t16_r0_fs_chart_rel0.14,evolution high water,43.336582,123.46875,36,64,36,64,103.21875
+pump,6,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,path,1e-05,5,0,,,,,,,,,
+pump,6,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.01,5,4,pilot_g_n6_c24_w32_m0.12_i2_tol0.002_product_h0.001_s1e-08_p1_d1_o4_t16_r0,process including observer,16.350530042000003,90.421875,24,32,24,32,90.421875
+pump,6,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.001,5,4,pilot_g_n6_c24_w32_m0.12_i2_tol0.002_product_h0.001_s1e-08_p1_d1_o4_t16_r0,process including observer,16.350530042000003,90.421875,24,32,24,32,90.421875
+pump,6,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.0001,5,2,hold_g_n6_c36_w64_m0.039_i4_tol0.0001_product_h0.001_s1e-08_p1_d1_o4_t16_r0_fs_chart_rel0.14,evolution high water,43.336582,123.46875,36,64,36,64,103.21875
+pump,6,,16.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,1e-05,5,0,,,,,,,,,
+pump,24,,576.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.01,1,0,,,,,,,,,
+pump,24,,576.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.001,1,0,,,,,,,,,
+pump,24,,576.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.0001,1,0,,,,,,,,,
+pump,24,,576.0,fast,checkpoints,S-PCG,Gaussian assisted,path,1e-05,1,0,,,,,,,,,
+pump,24,,576.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.01,1,0,,,,,,,,,
+pump,24,,576.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.001,1,0,,,,,,,,,
+pump,24,,576.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.0001,1,0,,,,,,,,,
+pump,24,,576.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,1e-05,1,0,,,,,,,,,
+pump,32,,1024.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.01,1,0,,,,,,,,,
+pump,32,,1024.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.001,1,0,,,,,,,,,
+pump,32,,1024.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.0001,1,0,,,,,,,,,
+pump,32,,1024.0,fast,checkpoints,S-PCG,Gaussian assisted,path,1e-05,1,0,,,,,,,,,
+pump,32,,1024.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.01,1,0,,,,,,,,,
+pump,32,,1024.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.001,1,0,,,,,,,,,
+pump,32,,1024.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.0001,1,0,,,,,,,,,
+pump,32,,1024.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,1e-05,1,0,,,,,,,,,
+pump,6,,36.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.01,4,3,refine_a_n6_c36_w64_m0.045_i4_tol8e-05_product_h0.001_s1e-08_p1_d1_o4_t36_r0_fs_split_rel0.13,evolution high water,38.939025834,131.609375,36,64,24,32,89.0625
+pump,6,,36.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.001,4,2,refine_a_n6_c36_w64_m0.045_i4_tol8e-05_product_h0.001_s1e-08_p1_d1_o4_t36_r0_fs_split_rel0.13,evolution high water,38.939025834,131.609375,36,64,36,64,89.0625
+pump,6,,36.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.0001,4,2,refine_a_n6_c36_w64_m0.045_i4_tol8e-05_product_h0.001_s1e-08_p1_d1_o4_t36_r0_fs_split_rel0.13,evolution high water,38.939025834,131.609375,36,64,36,64,89.0625
+pump,6,,36.0,fast,accepted steps,S-PCG,Gaussian assisted,path,1e-05,4,0,,,,,,,,,
+pump,6,,36.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.01,4,3,refine_a_n6_c36_w64_m0.045_i4_tol8e-05_product_h0.001_s1e-08_p1_d1_o4_t36_r0_fs_split_rel0.13,evolution high water,38.939025834,131.609375,36,64,24,32,89.0625
+pump,6,,36.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.001,4,2,refine_a_n6_c36_w64_m0.045_i4_tol8e-05_product_h0.001_s1e-08_p1_d1_o4_t36_r0_fs_split_rel0.13,evolution high water,38.939025834,131.609375,36,64,36,64,89.0625
+pump,6,,36.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.0001,4,2,refine_a_n6_c36_w64_m0.045_i4_tol8e-05_product_h0.001_s1e-08_p1_d1_o4_t36_r0_fs_split_rel0.13,evolution high water,38.939025834,131.609375,36,64,36,64,89.0625
+pump,6,,36.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,1e-05,4,0,,,,,,,,,
+pump,8,,64.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.01,2,0,,,,,,,,,
+pump,8,,64.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.001,2,0,,,,,,,,,
+pump,8,,64.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.0001,2,0,,,,,,,,,
+pump,8,,64.0,fast,checkpoints,S-PCG,Gaussian assisted,path,1e-05,2,0,,,,,,,,,
+pump,8,,64.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.01,2,0,,,,,,,,,
+pump,8,,64.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.001,2,0,,,,,,,,,
+pump,8,,64.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.0001,2,0,,,,,,,,,
+pump,8,,64.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,1e-05,2,0,,,,,,,,,
+pump,24,,576.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.01,1,0,,,,,,,,,
+pump,24,,576.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.001,1,0,,,,,,,,,
+pump,24,,576.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.0001,1,0,,,,,,,,,
+pump,24,,576.0,fast,checkpoints,S-II-P,Gaussian assisted,path,1e-05,1,0,,,,,,,,,
+pump,24,,576.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.01,1,0,,,,,,,,,
+pump,24,,576.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.001,1,0,,,,,,,,,
+pump,24,,576.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.0001,1,0,,,,,,,,,
+pump,24,,576.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,1e-05,1,0,,,,,,,,,
+pump,32,,1024.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.01,1,0,,,,,,,,,
+pump,32,,1024.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.001,1,0,,,,,,,,,
+pump,32,,1024.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.0001,1,0,,,,,,,,,
+pump,32,,1024.0,fast,checkpoints,S-II-P,Gaussian assisted,path,1e-05,1,0,,,,,,,,,
+pump,32,,1024.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.01,1,0,,,,,,,,,
+pump,32,,1024.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.001,1,0,,,,,,,,,
+pump,32,,1024.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.0001,1,0,,,,,,,,,
+pump,32,,1024.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,1e-05,1,0,,,,,,,,,
+pump,6,,36.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.01,3,3,refine_g_n6_c36_w64_m0.045_i4_tol8e-05_product_h0.001_s1e-08_p1_d1_o4_t36_r0_fs_split_rel0.13,evolution high water,38.983985792,131.484375,36,64,24,32,86.953125
+pump,6,,36.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.001,3,2,refine_g_n6_c36_w64_m0.045_i4_tol8e-05_product_h0.001_s1e-08_p1_d1_o4_t36_r0_fs_split_rel0.13,evolution high water,38.983985792,131.484375,36,64,36,64,86.953125
+pump,6,,36.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.0001,3,2,refine_g_n6_c36_w64_m0.045_i4_tol8e-05_product_h0.001_s1e-08_p1_d1_o4_t36_r0_fs_split_rel0.13,evolution high water,38.983985792,131.484375,36,64,36,64,86.953125
+pump,6,,36.0,fast,accepted steps,S-II-P,Gaussian assisted,path,1e-05,3,0,,,,,,,,,
+pump,6,,36.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.01,3,3,refine_g_n6_c36_w64_m0.045_i4_tol8e-05_product_h0.001_s1e-08_p1_d1_o4_t36_r0_fs_split_rel0.13,evolution high water,38.983985792,131.484375,36,64,24,32,86.953125
+pump,6,,36.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.001,3,3,refine_g_n6_c36_w64_m0.045_i4_tol8e-05_product_h0.001_s1e-08_p1_d1_o4_t36_r0_fs_split_rel0.13,evolution high water,38.983985792,131.484375,36,64,24,32,86.953125
+pump,6,,36.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.0001,3,2,refine_g_n6_c36_w64_m0.045_i4_tol8e-05_product_h0.001_s1e-08_p1_d1_o4_t36_r0_fs_split_rel0.13,evolution high water,38.983985792,131.484375,36,64,36,64,86.953125
+pump,6,,36.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,1e-05,3,0,,,,,,,,,
+pump,8,,64.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.01,2,0,,,,,,,,,
+pump,8,,64.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.001,2,0,,,,,,,,,
+pump,8,,64.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.0001,2,0,,,,,,,,,
+pump,8,,64.0,fast,checkpoints,S-II-P,Gaussian assisted,path,1e-05,2,0,,,,,,,,,
+pump,8,,64.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.01,2,0,,,,,,,,,
+pump,8,,64.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.001,2,0,,,,,,,,,
+pump,8,,64.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.0001,2,0,,,,,,,,,
+pump,8,,64.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,1e-05,2,0,,,,,,,,,
+pump,8,,0.125,fast,checkpoints,S-PCG,Gaussian assisted,path,0.01,2,1,earlyfinish_a_n8_c20_w28_m0.07_i2_tol0.0005_product_h0.001_s1e-08_p1_d1_o4_t0.125_r0_rel0.17,evolution high water,140.065990584,139.171875,20,28,20,28,139.171875
+pump,8,,0.125,fast,checkpoints,S-PCG,Gaussian assisted,path,0.001,2,1,earlyfinish_a_n8_c20_w28_m0.07_i2_tol0.0005_product_h0.001_s1e-08_p1_d1_o4_t0.125_r0_rel0.17,evolution high water,140.065990584,139.171875,20,28,20,28,139.171875
+pump,8,,0.125,fast,checkpoints,S-PCG,Gaussian assisted,path,0.0001,2,0,,,,,,,,,
+pump,8,,0.125,fast,checkpoints,S-PCG,Gaussian assisted,path,1e-05,2,0,,,,,,,,,
+pump,8,,0.125,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.01,2,1,earlyfinish_a_n8_c20_w28_m0.07_i2_tol0.0005_product_h0.001_s1e-08_p1_d1_o4_t0.125_r0_rel0.17,evolution high water,140.065990584,139.171875,20,28,20,28,139.171875
+pump,8,,0.125,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.001,2,1,earlyfinish_a_n8_c20_w28_m0.07_i2_tol0.0005_product_h0.001_s1e-08_p1_d1_o4_t0.125_r0_rel0.17,evolution high water,140.065990584,139.171875,20,28,20,28,139.171875
+pump,8,,0.125,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.0001,2,0,,,,,,,,,
+pump,8,,0.125,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,1e-05,2,0,,,,,,,,,
+pump,8,,0.125,fast,checkpoints,S-II-P,Gaussian assisted,path,0.01,1,1,early_g_n8_c20_w28_m0.07_i2_tol0.0005_product_h0.001_s1e-08_p1_d1_o4_t0.125_r0_rel0.17,evolution high water,90.752984708,139.0625,20,28,20,28,139.0625
+pump,8,,0.125,fast,checkpoints,S-II-P,Gaussian assisted,path,0.001,1,1,early_g_n8_c20_w28_m0.07_i2_tol0.0005_product_h0.001_s1e-08_p1_d1_o4_t0.125_r0_rel0.17,evolution high water,90.752984708,139.0625,20,28,20,28,139.0625
+pump,8,,0.125,fast,checkpoints,S-II-P,Gaussian assisted,path,0.0001,1,0,,,,,,,,,
+pump,8,,0.125,fast,checkpoints,S-II-P,Gaussian assisted,path,1e-05,1,0,,,,,,,,,
+pump,8,,0.125,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.01,1,1,early_g_n8_c20_w28_m0.07_i2_tol0.0005_product_h0.001_s1e-08_p1_d1_o4_t0.125_r0_rel0.17,evolution high water,90.752984708,139.0625,20,28,20,28,139.0625
+pump,8,,0.125,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.001,1,1,early_g_n8_c20_w28_m0.07_i2_tol0.0005_product_h0.001_s1e-08_p1_d1_o4_t0.125_r0_rel0.17,evolution high water,90.752984708,139.0625,20,28,20,28,139.0625
+pump,8,,0.125,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.0001,1,0,,,,,,,,,
+pump,8,,0.125,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,1e-05,1,0,,,,,,,,,
+pump,4,,16.0,fast,accepted steps,S-PCG,unassisted,path,0.01,2,2,localmetric_a_n4_c16_w16_m0.055_i20_tol1e-06_local-spectrum_h0.001_s1e-06_p0_d1_o4_t16_r0_fs_split,evolution high water,5.157829874999999,47.90625,16,16,16,16,47.90625
+pump,4,,16.0,fast,accepted steps,S-PCG,unassisted,path,0.001,2,2,localmetric_a_n4_c16_w16_m0.055_i20_tol1e-06_local-spectrum_h0.001_s1e-06_p0_d1_o4_t16_r0_fs_split,evolution high water,5.157829874999999,47.90625,16,16,16,16,47.90625
+pump,4,,16.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,2,1,generic_a_n4_c16_w16_m0.055_i64_tol1e-06_product_h0.001_s1e-07_p0_d1_o4_t16_r0_fs_chart_rel0.14,process including observer,15.591281708,51.890625,16,16,16,16,51.890625
+pump,4,,16.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,2,0,,,,,,,,,
+pump,4,,16.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,2,2,localmetric_a_n4_c16_w16_m0.055_i20_tol1e-06_local-spectrum_h0.001_s1e-06_p0_d1_o4_t16_r0_fs_split,evolution high water,5.157829874999999,47.90625,16,16,16,16,47.90625
+pump,4,,16.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,2,2,localmetric_a_n4_c16_w16_m0.055_i20_tol1e-06_local-spectrum_h0.001_s1e-06_p0_d1_o4_t16_r0_fs_split,evolution high water,5.157829874999999,47.90625,16,16,16,16,47.90625
+pump,4,,16.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,2,2,localmetric_a_n4_c16_w16_m0.055_i20_tol1e-06_local-spectrum_h0.001_s1e-06_p0_d1_o4_t16_r0_fs_split,evolution high water,5.157829874999999,47.90625,16,16,16,16,47.90625
+pump,4,,16.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,2,2,localmetric_a_n4_c16_w16_m0.055_i20_tol1e-06_local-spectrum_h0.001_s1e-06_p0_d1_o4_t16_r0_fs_split,evolution high water,5.157829874999999,47.90625,16,16,16,16,47.90625
+pump,4,,16.0,fast,accepted steps,S-II-P,unassisted,path,0.01,2,2,localmetric_g_n4_c16_w16_m0.055_i20_tol1e-06_local-spectrum_h0.001_s1e-06_p0_d1_o4_t16_r0_fs_split,evolution high water,4.97217625,47.234375,16,16,16,16,47.234375
+pump,4,,16.0,fast,accepted steps,S-II-P,unassisted,path,0.001,2,2,localmetric_g_n4_c16_w16_m0.055_i20_tol1e-06_local-spectrum_h0.001_s1e-06_p0_d1_o4_t16_r0_fs_split,evolution high water,4.97217625,47.234375,16,16,16,16,47.234375
+pump,4,,16.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,2,1,generic_g_n4_c16_w16_m0.055_i64_tol1e-06_product_h0.001_s1e-07_p0_d1_o4_t16_r0_fs_chart_rel0.14,process including observer,15.445540625,51.921875,16,16,16,16,51.921875
+pump,4,,16.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,2,0,,,,,,,,,
+pump,4,,16.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,2,2,localmetric_g_n4_c16_w16_m0.055_i20_tol1e-06_local-spectrum_h0.001_s1e-06_p0_d1_o4_t16_r0_fs_split,evolution high water,4.97217625,47.234375,16,16,16,16,47.234375
+pump,4,,16.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,2,2,localmetric_g_n4_c16_w16_m0.055_i20_tol1e-06_local-spectrum_h0.001_s1e-06_p0_d1_o4_t16_r0_fs_split,evolution high water,4.97217625,47.234375,16,16,16,16,47.234375
+pump,4,,16.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,2,2,localmetric_g_n4_c16_w16_m0.055_i20_tol1e-06_local-spectrum_h0.001_s1e-06_p0_d1_o4_t16_r0_fs_split,evolution high water,4.97217625,47.234375,16,16,16,16,47.234375
+pump,4,,16.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,2,2,localmetric_g_n4_c16_w16_m0.055_i20_tol1e-06_local-spectrum_h0.001_s1e-06_p0_d1_o4_t16_r0_fs_split,evolution high water,4.97217625,47.234375,16,16,16,16,47.234375
+pump,4,,1.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.01,3,3,opening_a_n4_c12_w16_m0.1_i3_tol0.0003_product_h0.003_s1e-08_p1_d1_o4_t1_r0,process including observer,5.5481745,52.171875,12,16,12,16,48.78125
+pump,4,,1.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.001,3,0,,,,,,,,,
+pump,4,,1.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.0001,3,0,,,,,,,,,
+pump,4,,1.0,fast,accepted steps,S-PCG,Gaussian assisted,path,1e-05,3,0,,,,,,,,,
+pump,4,,1.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.01,3,3,opening_a_n4_c12_w16_m0.1_i3_tol0.0003_product_h0.003_s1e-08_p1_d1_o4_t1_r0,process including observer,5.5481745,52.171875,12,16,12,16,48.78125
+pump,4,,1.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.001,3,3,opening_a_n4_c12_w16_m0.1_i3_tol0.0003_product_h0.003_s1e-08_p1_d1_o4_t1_r0,process including observer,5.5481745,52.171875,12,16,12,16,48.78125
+pump,4,,1.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.0001,3,0,,,,,,,,,
+pump,4,,1.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,1e-05,3,0,,,,,,,,,
+pump,4,,1.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.01,3,3,opening_g_n4_c12_w16_m0.1_i3_tol0.0003_product_h0.003_s1e-08_p1_d1_o4_t1_r0,process including observer,3.3369744169999995,52.609375,12,16,12,16,52.140625
+pump,4,,1.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.001,3,0,,,,,,,,,
+pump,4,,1.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.0001,3,0,,,,,,,,,
+pump,4,,1.0,fast,accepted steps,S-II-P,Gaussian assisted,path,1e-05,3,0,,,,,,,,,
+pump,4,,1.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.01,3,3,opening_g_n4_c12_w16_m0.1_i3_tol0.0003_product_h0.003_s1e-08_p1_d1_o4_t1_r0,process including observer,3.3369744169999995,52.609375,12,16,12,16,52.140625
+pump,4,,1.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.001,3,3,opening_g_n4_c12_w16_m0.1_i3_tol0.0003_product_h0.003_s1e-08_p1_d1_o4_t1_r0,process including observer,3.3369744169999995,52.609375,12,16,12,16,52.140625
+pump,4,,1.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.0001,3,0,,,,,,,,,
+pump,4,,1.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,1e-05,3,0,,,,,,,,,
+pump,4,,2.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.01,6,2,training_gate0_a_n4_c16_w16_m0.1_i6_tol0.0003_product_h0.001_s1e-08_p1_d1_o2_t2_r0,process including observer,5.046438875,52.140625,16,16,16,16,52.140625
+pump,4,,2.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.001,6,1,training_gate1_a_n4_c16_w16_m0.1_i6_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t2_r0,process including observer,7.479761582999999,52.53125,16,16,16,16,52.53125
+pump,4,,2.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.0001,6,0,,,,,,,,,
+pump,4,,2.0,fast,accepted steps,S-PCG,Gaussian assisted,path,1e-05,6,0,,,,,,,,,
+pump,4,,2.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.01,6,6,positive_cap_a_n4_c8_w16_m0.055_i6_tol0.0001_product_h0.001_s1e-07_p1_d1_o4_t2_r0_fs,evolution high water,3.9306919999999996,51.625,8,16,8,16,49.09375
+pump,4,,2.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.001,6,1,training_gate1_a_n4_c16_w16_m0.1_i6_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t2_r0,process including observer,7.479761582999999,52.53125,16,16,16,16,52.53125
+pump,4,,2.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.0001,6,1,training_gate1_a_n4_c16_w16_m0.1_i6_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t2_r0,process including observer,7.479761582999999,52.53125,16,16,16,16,52.53125
+pump,4,,2.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,1e-05,6,0,,,,,,,,,
+pump,4,,2.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.01,6,2,training_gate0_g_n4_c16_w16_m0.1_i6_tol0.0003_product_h0.001_s1e-08_p1_d1_o2_t2_r0,process including observer,3.15113625,50.9375,16,16,16,16,50.9375
+pump,4,,2.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.001,6,1,training_gate1_g_n4_c16_w16_m0.1_i6_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t2_r0,process including observer,4.857703583,52.75,16,16,16,16,52.75
+pump,4,,2.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.0001,6,0,,,,,,,,,
+pump,4,,2.0,fast,accepted steps,S-II-P,Gaussian assisted,path,1e-05,6,0,,,,,,,,,
+pump,4,,2.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.01,6,6,positive_cap_g_n4_c8_w16_m0.055_i6_tol0.0001_product_h0.001_s1e-07_p1_d1_o4_t2_r0_fs,evolution high water,1.909442625,51.59375,8,16,8,16,48.625
+pump,4,,2.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.001,6,1,training_gate1_g_n4_c16_w16_m0.1_i6_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t2_r0,process including observer,4.857703583,52.75,16,16,16,16,52.75
+pump,4,,2.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.0001,6,1,training_gate1_g_n4_c16_w16_m0.1_i6_tol0.0003_product_h0.001_s1e-08_p1_d1_o4_t2_r0,process including observer,4.857703583,52.75,16,16,16,16,52.75
+pump,4,,2.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,1e-05,6,0,,,,,,,,,
+pump,12,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.01,1,0,,,,,,,,,
+pump,12,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.001,1,0,,,,,,,,,
+pump,12,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.0001,1,0,,,,,,,,,
+pump,12,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,path,1e-05,1,0,,,,,,,,,
+pump,12,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.01,1,0,,,,,,,,,
+pump,12,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.001,1,0,,,,,,,,,
+pump,12,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.0001,1,0,,,,,,,,,
+pump,12,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,1e-05,1,0,,,,,,,,,
+pump,16,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.01,1,0,,,,,,,,,
+pump,16,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.001,1,0,,,,,,,,,
+pump,16,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.0001,1,0,,,,,,,,,
+pump,16,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,path,1e-05,1,0,,,,,,,,,
+pump,16,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.01,1,0,,,,,,,,,
+pump,16,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.001,1,0,,,,,,,,,
+pump,16,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.0001,1,0,,,,,,,,,
+pump,16,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,1e-05,1,0,,,,,,,,,
+pump,24,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.01,1,0,,,,,,,,,
+pump,24,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.001,1,0,,,,,,,,,
+pump,24,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.0001,1,0,,,,,,,,,
+pump,24,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,path,1e-05,1,0,,,,,,,,,
+pump,24,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.01,1,0,,,,,,,,,
+pump,24,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.001,1,0,,,,,,,,,
+pump,24,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.0001,1,0,,,,,,,,,
+pump,24,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,1e-05,1,0,,,,,,,,,
+pump,32,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.01,1,0,,,,,,,,,
+pump,32,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.001,1,0,,,,,,,,,
+pump,32,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.0001,1,0,,,,,,,,,
+pump,32,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,path,1e-05,1,0,,,,,,,,,
+pump,32,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.01,1,0,,,,,,,,,
+pump,32,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.001,1,0,,,,,,,,,
+pump,32,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.0001,1,0,,,,,,,,,
+pump,32,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,1e-05,1,0,,,,,,,,,
+pump,8,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.01,1,0,,,,,,,,,
+pump,8,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.001,1,0,,,,,,,,,
+pump,8,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,path,0.0001,1,0,,,,,,,,,
+pump,8,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,path,1e-05,1,0,,,,,,,,,
+pump,8,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.01,1,0,,,,,,,,,
+pump,8,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.001,1,0,,,,,,,,,
+pump,8,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,0.0001,1,0,,,,,,,,,
+pump,8,,16.0,fast,checkpoints,S-PCG,Gaussian assisted,endpoint,1e-05,1,0,,,,,,,,,
+pump,12,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.01,1,0,,,,,,,,,
+pump,12,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.001,1,0,,,,,,,,,
+pump,12,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.0001,1,0,,,,,,,,,
+pump,12,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,path,1e-05,1,0,,,,,,,,,
+pump,12,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.01,1,0,,,,,,,,,
+pump,12,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.001,1,0,,,,,,,,,
+pump,12,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.0001,1,0,,,,,,,,,
+pump,12,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,1e-05,1,0,,,,,,,,,
+pump,16,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.01,1,0,,,,,,,,,
+pump,16,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.001,1,0,,,,,,,,,
+pump,16,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.0001,1,0,,,,,,,,,
+pump,16,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,path,1e-05,1,0,,,,,,,,,
+pump,16,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.01,1,0,,,,,,,,,
+pump,16,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.001,1,0,,,,,,,,,
+pump,16,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.0001,1,0,,,,,,,,,
+pump,16,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,1e-05,1,0,,,,,,,,,
+pump,24,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.01,1,0,,,,,,,,,
+pump,24,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.001,1,0,,,,,,,,,
+pump,24,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.0001,1,0,,,,,,,,,
+pump,24,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,path,1e-05,1,0,,,,,,,,,
+pump,24,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.01,1,0,,,,,,,,,
+pump,24,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.001,1,0,,,,,,,,,
+pump,24,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.0001,1,0,,,,,,,,,
+pump,24,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,1e-05,1,0,,,,,,,,,
+pump,32,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.01,1,0,,,,,,,,,
+pump,32,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.001,1,0,,,,,,,,,
+pump,32,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.0001,1,0,,,,,,,,,
+pump,32,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,path,1e-05,1,0,,,,,,,,,
+pump,32,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.01,1,0,,,,,,,,,
+pump,32,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.001,1,0,,,,,,,,,
+pump,32,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.0001,1,0,,,,,,,,,
+pump,32,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,1e-05,1,0,,,,,,,,,
+pump,8,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.01,1,0,,,,,,,,,
+pump,8,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.001,1,0,,,,,,,,,
+pump,8,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,path,0.0001,1,0,,,,,,,,,
+pump,8,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,path,1e-05,1,0,,,,,,,,,
+pump,8,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.01,1,0,,,,,,,,,
+pump,8,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.001,1,0,,,,,,,,,
+pump,8,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,0.0001,1,0,,,,,,,,,
+pump,8,,16.0,fast,checkpoints,S-II-P,Gaussian assisted,endpoint,1e-05,1,0,,,,,,,,,
+pump,5,,25.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.01,1,1,sizehold_a_n5_c16_w16_m0.055_i4_tol0.0001_product_h0.001_s1e-08_p1_d1_o4_t25_r0_fs_split,process including observer,27.331892250000003,45.296875,16,16,16,16,45.296875
+pump,5,,25.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.001,1,1,sizehold_a_n5_c16_w16_m0.055_i4_tol0.0001_product_h0.001_s1e-08_p1_d1_o4_t25_r0_fs_split,process including observer,27.331892250000003,45.296875,16,16,16,16,45.296875
+pump,5,,25.0,fast,accepted steps,S-PCG,Gaussian assisted,path,0.0001,1,1,sizehold_a_n5_c16_w16_m0.055_i4_tol0.0001_product_h0.001_s1e-08_p1_d1_o4_t25_r0_fs_split,process including observer,27.331892250000003,45.296875,16,16,16,16,45.296875
+pump,5,,25.0,fast,accepted steps,S-PCG,Gaussian assisted,path,1e-05,1,0,,,,,,,,,
+pump,5,,25.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.01,1,1,sizehold_a_n5_c16_w16_m0.055_i4_tol0.0001_product_h0.001_s1e-08_p1_d1_o4_t25_r0_fs_split,process including observer,27.331892250000003,45.296875,16,16,16,16,45.296875
+pump,5,,25.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.001,1,1,sizehold_a_n5_c16_w16_m0.055_i4_tol0.0001_product_h0.001_s1e-08_p1_d1_o4_t25_r0_fs_split,process including observer,27.331892250000003,45.296875,16,16,16,16,45.296875
+pump,5,,25.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,0.0001,1,1,sizehold_a_n5_c16_w16_m0.055_i4_tol0.0001_product_h0.001_s1e-08_p1_d1_o4_t25_r0_fs_split,process including observer,27.331892250000003,45.296875,16,16,16,16,45.296875
+pump,5,,25.0,fast,accepted steps,S-PCG,Gaussian assisted,endpoint,1e-05,1,1,sizehold_a_n5_c16_w16_m0.055_i4_tol0.0001_product_h0.001_s1e-08_p1_d1_o4_t25_r0_fs_split,process including observer,27.331892250000003,45.296875,16,16,16,16,45.296875
+pump,5,,25.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.01,1,1,sizehold_g_n5_c16_w16_m0.055_i4_tol0.0001_product_h0.001_s1e-08_p1_d1_o4_t25_r0_fs_split,process including observer,27.116319084,47.90625,16,16,16,16,47.90625
+pump,5,,25.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.001,1,1,sizehold_g_n5_c16_w16_m0.055_i4_tol0.0001_product_h0.001_s1e-08_p1_d1_o4_t25_r0_fs_split,process including observer,27.116319084,47.90625,16,16,16,16,47.90625
+pump,5,,25.0,fast,accepted steps,S-II-P,Gaussian assisted,path,0.0001,1,1,sizehold_g_n5_c16_w16_m0.055_i4_tol0.0001_product_h0.001_s1e-08_p1_d1_o4_t25_r0_fs_split,process including observer,27.116319084,47.90625,16,16,16,16,47.90625
+pump,5,,25.0,fast,accepted steps,S-II-P,Gaussian assisted,path,1e-05,1,0,,,,,,,,,
+pump,5,,25.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.01,1,1,sizehold_g_n5_c16_w16_m0.055_i4_tol0.0001_product_h0.001_s1e-08_p1_d1_o4_t25_r0_fs_split,process including observer,27.116319084,47.90625,16,16,16,16,47.90625
+pump,5,,25.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.001,1,1,sizehold_g_n5_c16_w16_m0.055_i4_tol0.0001_product_h0.001_s1e-08_p1_d1_o4_t25_r0_fs_split,process including observer,27.116319084,47.90625,16,16,16,16,47.90625
+pump,5,,25.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,0.0001,1,1,sizehold_g_n5_c16_w16_m0.055_i4_tol0.0001_product_h0.001_s1e-08_p1_d1_o4_t25_r0_fs_split,process including observer,27.116319084,47.90625,16,16,16,16,47.90625
+pump,5,,25.0,fast,accepted steps,S-II-P,Gaussian assisted,endpoint,1e-05,1,1,sizehold_g_n5_c16_w16_m0.055_i4_tol0.0001_product_h0.001_s1e-08_p1_d1_o4_t25_r0_fs_split,process including observer,27.116319084,47.90625,16,16,16,16,47.90625
+pump,4,,2.0,fast,accepted steps,S-PCG,unassisted,path,0.01,2,2,training_gate1_a_n4_c16_w16_m0.1_i6_tol0.0003_product_h0.001_s1e-08_p0_d1_o4_t2_r0,process including observer,14.321127292,51.484375,16,16,16,16,51.359375
+pump,4,,2.0,fast,accepted steps,S-PCG,unassisted,path,0.001,2,0,,,,,,,,,
+pump,4,,2.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,2,0,,,,,,,,,
+pump,4,,2.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,2,0,,,,,,,,,
+pump,4,,2.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,2,2,training_gate1_a_n4_c16_w16_m0.1_i6_tol0.0003_product_h0.001_s1e-08_p0_d1_o4_t2_r0,process including observer,14.321127292,51.484375,16,16,16,16,51.359375
+pump,4,,2.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,2,0,,,,,,,,,
+pump,4,,2.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,2,0,,,,,,,,,
+pump,4,,2.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,2,0,,,,,,,,,
+pump,4,,2.0,fast,accepted steps,S-II-P,unassisted,path,0.01,2,2,training_gate0_g_n4_c16_w16_m0.1_i6_tol0.0003_product_h0.001_s1e-08_p0_d1_o4_t2_r0,process including observer,4.846915791,51.828125,16,16,16,16,51.453125
+pump,4,,2.0,fast,accepted steps,S-II-P,unassisted,path,0.001,2,0,,,,,,,,,
+pump,4,,2.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,2,0,,,,,,,,,
+pump,4,,2.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,2,0,,,,,,,,,
+pump,4,,2.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,2,2,training_gate0_g_n4_c16_w16_m0.1_i6_tol0.0003_product_h0.001_s1e-08_p0_d1_o4_t2_r0,process including observer,4.846915791,51.828125,16,16,16,16,51.453125
+pump,4,,2.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,2,0,,,,,,,,,
+pump,4,,2.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,2,0,,,,,,,,,
+pump,4,,2.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,2,0,,,,,,,,,
+S120,4,,8,fast,accepted steps,S-II-P,unassisted,path,0.01,2,2,S-II-P_count_n4_c8_m1_t8_r0_ea953ddae,preobserver process high water,6.433290124999999,61.6875,8,16,8,16,50.890625
+S120,4,,8,fast,accepted steps,S-II-P,unassisted,path,0.001,2,2,S-II-P_count_n4_c8_m1_t8_r0_ea953ddae,preobserver process high water,6.433290124999999,61.6875,8,16,8,16,50.890625
+S120,4,,8,fast,accepted steps,S-II-P,unassisted,path,0.0001,2,0,,,,,,,,,
+S120,4,,8,fast,accepted steps,S-II-P,unassisted,path,1e-05,2,0,,,,,,,,,
+S120,4,,8,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,2,2,S-II-P_count_n4_c8_m1_t8_r0_ea953ddae,preobserver process high water,6.433290124999999,61.6875,8,16,8,16,50.890625
+S120,4,,8,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,2,2,S-II-P_count_n4_c8_m1_t8_r0_ea953ddae,preobserver process high water,6.433290124999999,61.6875,8,16,8,16,50.890625
+S120,4,,8,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,2,2,S-II-P_count_n4_c8_m1_t8_r0_ea953ddae,preobserver process high water,6.433290124999999,61.6875,8,16,8,16,50.890625
+S120,4,,8,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,2,2,S-II-P_count_n4_c8_m1_t8_r0_ea953ddae,preobserver process high water,6.433290124999999,61.6875,8,16,8,16,50.890625
+S120,6,,0.5,fast,observation grid,S-II-P,unassisted,path,0.01,1,1,S-II-P_count_n6_c6_m1_t0.5_r0_0439bb292,preobserver process high water,9.661433333,66.734375,6,16,6,16,66.734375
+S120,6,,0.5,fast,observation grid,S-II-P,unassisted,path,0.001,1,0,,,,,,,,,
+S120,6,,0.5,fast,observation grid,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,6,,0.5,fast,observation grid,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,6,,0.5,fast,observation grid,S-II-P,unassisted,endpoint,0.01,1,1,S-II-P_count_n6_c6_m1_t0.5_r0_0439bb292,preobserver process high water,9.661433333,66.734375,6,16,6,16,66.734375
+S120,6,,0.5,fast,observation grid,S-II-P,unassisted,endpoint,0.001,1,1,S-II-P_count_n6_c6_m1_t0.5_r0_0439bb292,preobserver process high water,9.661433333,66.734375,6,16,6,16,66.734375
+S120,6,,0.5,fast,observation grid,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,6,,0.5,fast,observation grid,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,8,,0.5,fast,observation grid,S-II-P,unassisted,path,0.01,1,1,S-II-P_count_n8_c6_m1_t0.5_r0_192143d3a,preobserver process high water,38.384273042,97.3125,6,16,6,16,97.3125
+S120,8,,0.5,fast,observation grid,S-II-P,unassisted,path,0.001,1,0,,,,,,,,,
+S120,8,,0.5,fast,observation grid,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,8,,0.5,fast,observation grid,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,8,,0.5,fast,observation grid,S-II-P,unassisted,endpoint,0.01,1,1,S-II-P_count_n8_c6_m1_t0.5_r0_192143d3a,preobserver process high water,38.384273042,97.3125,6,16,6,16,97.3125
+S120,8,,0.5,fast,observation grid,S-II-P,unassisted,endpoint,0.001,1,1,S-II-P_count_n8_c6_m1_t0.5_r0_192143d3a,preobserver process high water,38.384273042,97.3125,6,16,6,16,97.3125
+S120,8,,0.5,fast,observation grid,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,8,,0.5,fast,observation grid,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,6,,32,fast,accepted steps,S-II-P,unassisted,path,0.01,10,7,S-II-P_state-cap_n6_c16_m1.25_t32_r0_272c34756,preobserver process high water,23.90904025,147.9375,16,64,16,64,138.765625
+S120,6,,32,fast,accepted steps,S-II-P,unassisted,path,0.001,10,7,S-II-P_state-cap_n6_c16_m1.25_t32_r0_272c34756,preobserver process high water,23.90904025,147.9375,16,64,16,64,138.765625
+S120,6,,32,fast,accepted steps,S-II-P,unassisted,path,0.0001,10,7,S-II-P_state-cap_n6_c16_m1.25_t32_r0_272c34756,preobserver process high water,23.90904025,147.9375,16,64,16,64,138.765625
+S120,6,,32,fast,accepted steps,S-II-P,unassisted,path,1e-05,10,3,S-II-P_efficient_n6_c64_m1.25_t32_r0_8fe4a0a05,preobserver process high water,45.396840875,301.203125,64,64,64,64,301.203125
+S120,6,,32,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,10,7,S-II-P_state-cap_n6_c16_m1.25_t32_r0_272c34756,preobserver process high water,23.90904025,147.9375,16,64,16,64,138.765625
+S120,6,,32,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,10,7,S-II-P_state-cap_n6_c16_m1.25_t32_r0_272c34756,preobserver process high water,23.90904025,147.9375,16,64,16,64,138.765625
+S120,6,,32,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,10,7,S-II-P_state-cap_n6_c16_m1.25_t32_r0_272c34756,preobserver process high water,23.90904025,147.9375,16,64,16,64,138.765625
+S120,6,,32,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,10,7,S-II-P_state-cap_n6_c16_m1.25_t32_r0_272c34756,preobserver process high water,23.90904025,147.9375,16,64,16,64,138.765625
+S120,6,,32,fast,observation grid,S-II-P,unassisted,path,0.01,6,0,,,,,,,,,
+S120,6,,32,fast,observation grid,S-II-P,unassisted,path,0.001,6,0,,,,,,,,,
+S120,6,,32,fast,observation grid,S-II-P,unassisted,path,0.0001,6,0,,,,,,,,,
+S120,6,,32,fast,observation grid,S-II-P,unassisted,path,1e-05,6,0,,,,,,,,,
+S120,6,,32,fast,observation grid,S-II-P,unassisted,endpoint,0.01,6,0,,,,,,,,,
+S120,6,,32,fast,observation grid,S-II-P,unassisted,endpoint,0.001,6,0,,,,,,,,,
+S120,6,,32,fast,observation grid,S-II-P,unassisted,endpoint,0.0001,6,0,,,,,,,,,
+S120,6,,32,fast,observation grid,S-II-P,unassisted,endpoint,1e-05,6,0,,,,,,,,,
+S120,5,,32,fast,accepted steps,S-II-P,unassisted,path,0.01,2,2,S-II-P_heldout_n5_c16_m0.8_t32_r0_22cf6f73d,preobserver process high water,72.924916667,85.640625,16,16,16,16,85.640625
+S120,5,,32,fast,accepted steps,S-II-P,unassisted,path,0.001,2,2,S-II-P_heldout_n5_c16_m0.8_t32_r0_22cf6f73d,preobserver process high water,72.924916667,85.640625,16,16,16,16,85.640625
+S120,5,,32,fast,accepted steps,S-II-P,unassisted,path,0.0001,2,2,S-II-P_heldout_n5_c16_m0.8_t32_r0_22cf6f73d,preobserver process high water,72.924916667,85.640625,16,16,16,16,85.640625
+S120,5,,32,fast,accepted steps,S-II-P,unassisted,path,1e-05,2,2,S-II-P_heldout_n5_c16_m0.8_t32_r0_22cf6f73d,preobserver process high water,72.924916667,85.640625,16,16,16,16,85.640625
+S120,5,,32,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,2,2,S-II-P_heldout_n5_c16_m0.8_t32_r0_22cf6f73d,preobserver process high water,72.924916667,85.640625,16,16,16,16,85.640625
+S120,5,,32,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,2,2,S-II-P_heldout_n5_c16_m0.8_t32_r0_22cf6f73d,preobserver process high water,72.924916667,85.640625,16,16,16,16,85.640625
+S120,5,,32,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,2,2,S-II-P_heldout_n5_c16_m0.8_t32_r0_22cf6f73d,preobserver process high water,72.924916667,85.640625,16,16,16,16,85.640625
+S120,5,,32,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,2,2,S-II-P_heldout_n5_c16_m0.8_t32_r0_22cf6f73d,preobserver process high water,72.924916667,85.640625,16,16,16,16,85.640625
+S120,3,,32.0,fast,accepted steps,S-II-P,unassisted,path,0.01,2,2,S-II-P_matched_n3_c4_m1_t32_r0_1e8513bcd,preobserver process high water,2.1768590829999996,53.28125,4,8,4,8,53.28125
+S120,3,,32.0,fast,accepted steps,S-II-P,unassisted,path,0.001,2,2,S-II-P_matched_n3_c4_m1_t32_r0_1e8513bcd,preobserver process high water,2.1768590829999996,53.28125,4,8,4,8,53.28125
+S120,3,,32.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,2,1,S-II-P_matched_n3_c4_m0.5_t32_r0_634e28ea0,preobserver process high water,3.8052741250000004,54.125,4,8,4,8,54.125
+S120,3,,32.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,2,0,,,,,,,,,
+S120,3,,32.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,2,2,S-II-P_matched_n3_c4_m1_t32_r0_1e8513bcd,preobserver process high water,2.1768590829999996,53.28125,4,8,4,8,53.28125
+S120,3,,32.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,2,2,S-II-P_matched_n3_c4_m1_t32_r0_1e8513bcd,preobserver process high water,2.1768590829999996,53.28125,4,8,4,8,53.28125
+S120,3,,32.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,2,2,S-II-P_matched_n3_c4_m1_t32_r0_1e8513bcd,preobserver process high water,2.1768590829999996,53.28125,4,8,4,8,53.28125
+S120,3,,32.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,2,2,S-II-P_matched_n3_c4_m1_t32_r0_1e8513bcd,preobserver process high water,2.1768590829999996,53.28125,4,8,4,8,53.28125
+S120,4,,32.0,fast,accepted steps,S-II-P,unassisted,path,0.01,5,5,S-II-P_scaling_n4_c4_m2_t32_r0_6e473fc76,preobserver process high water,1.264673583,58.328125,4,8,4,8,58.328125
+S120,4,,32.0,fast,accepted steps,S-II-P,unassisted,path,0.001,5,4,S-II-P_matched_n4_c16_m1_t32_r0_6863ce8a2,preobserver process high water,5.105546375,76.109375,16,16,16,16,70.1875
+S120,4,,32.0,fast,accepted steps,S-II-P,unassisted,path,0.0001,5,3,S-II-P_matched_n4_c16_m0.5_t32_r0_76e8dd761,preobserver process high water,11.097599625,76.109375,16,16,16,16,70.1875
+S120,4,,32.0,fast,accepted steps,S-II-P,unassisted,path,1e-05,5,2,S-II-P_spectral-range_n4_c16_m0.65_t32_r0_101d03c96,preobserver process high water,24.407215375,70.4375,16,16,16,16,70.1875
+S120,4,,32.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,5,5,S-II-P_scaling_n4_c4_m2_t32_r0_6e473fc76,preobserver process high water,1.264673583,58.328125,4,8,4,8,58.328125
+S120,4,,32.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,5,5,S-II-P_scaling_n4_c4_m2_t32_r0_6e473fc76,preobserver process high water,1.264673583,58.328125,4,8,4,8,58.328125
+S120,4,,32.0,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,5,5,S-II-P_scaling_n4_c4_m2_t32_r0_6e473fc76,preobserver process high water,1.264673583,58.328125,4,8,4,8,58.328125
+S120,4,,32.0,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,5,5,S-II-P_scaling_n4_c4_m2_t32_r0_6e473fc76,preobserver process high water,1.264673583,58.328125,4,8,4,8,58.328125
+S120,8,,32.0,fast,observation grid,S-II-P,unassisted,path,0.01,3,0,,,,,,,,,
+S120,8,,32.0,fast,observation grid,S-II-P,unassisted,path,0.001,3,0,,,,,,,,,
+S120,8,,32.0,fast,observation grid,S-II-P,unassisted,path,0.0001,3,0,,,,,,,,,
+S120,8,,32.0,fast,observation grid,S-II-P,unassisted,path,1e-05,3,0,,,,,,,,,
+S120,8,,32.0,fast,observation grid,S-II-P,unassisted,endpoint,0.01,3,0,,,,,,,,,
+S120,8,,32.0,fast,observation grid,S-II-P,unassisted,endpoint,0.001,3,0,,,,,,,,,
+S120,8,,32.0,fast,observation grid,S-II-P,unassisted,endpoint,0.0001,3,0,,,,,,,,,
+S120,8,,32.0,fast,observation grid,S-II-P,unassisted,endpoint,1e-05,3,0,,,,,,,,,
+S120,12,,0.125,fast,observation grid,S-II-P,unassisted,path,0.01,1,0,,,,,,,,,
+S120,12,,0.125,fast,observation grid,S-II-P,unassisted,path,0.001,1,0,,,,,,,,,
+S120,12,,0.125,fast,observation grid,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,12,,0.125,fast,observation grid,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,12,,0.125,fast,observation grid,S-II-P,unassisted,endpoint,0.01,1,0,,,,,,,,,
+S120,12,,0.125,fast,observation grid,S-II-P,unassisted,endpoint,0.001,1,0,,,,,,,,,
+S120,12,,0.125,fast,observation grid,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,12,,0.125,fast,observation grid,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,6,,0.5,fast,accepted steps,S-II-P,unassisted,path,0.01,3,2,S-II-P_reduced-state_n6_c24_m1.25_t0.5_r0_fc42bd2c2,preobserver process high water,17.789338542,159.375,24,64,6,12,57.734375
+S120,6,,0.5,fast,accepted steps,S-II-P,unassisted,path,0.001,3,1,S-II-P_reduced-state_n6_c24_m1.25_t0.5_r0_fc42bd2c2,preobserver process high water,17.789338542,159.375,24,64,24,64,159.375
+S120,6,,0.5,fast,accepted steps,S-II-P,unassisted,path,0.0001,3,1,S-II-P_reduced-state_n6_c24_m1.25_t0.5_r0_fc42bd2c2,preobserver process high water,17.789338542,159.375,24,64,24,64,159.375
+S120,6,,0.5,fast,accepted steps,S-II-P,unassisted,path,1e-05,3,0,,,,,,,,,
+S120,6,,0.5,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,3,2,S-II-P_reduced-state_n6_c24_m1.25_t0.5_r0_fc42bd2c2,preobserver process high water,17.789338542,159.375,24,64,6,12,57.734375
+S120,6,,0.5,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,3,2,S-II-P_reduced-state_n6_c24_m1.25_t0.5_r0_fc42bd2c2,preobserver process high water,17.789338542,159.375,24,64,6,12,57.734375
+S120,6,,0.5,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,3,1,S-II-P_reduced-state_n6_c24_m1.25_t0.5_r0_fc42bd2c2,preobserver process high water,17.789338542,159.375,24,64,24,64,159.375
+S120,6,,0.5,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,3,1,S-II-P_reduced-state_n6_c24_m1.25_t0.5_r0_fc42bd2c2,preobserver process high water,17.789338542,159.375,24,64,24,64,159.375
+S120,8,,0.125,fast,observation grid,S-II-P,unassisted,path,0.01,1,1,S-II-P_native-counter_n8_c6_m0.8_t0.125_r0_4ff2b39f0,preobserver process high water,42.472687832999995,95.265625,6,12,6,12,95.265625
+S120,8,,0.125,fast,observation grid,S-II-P,unassisted,path,0.001,1,0,,,,,,,,,
+S120,8,,0.125,fast,observation grid,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,8,,0.125,fast,observation grid,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,8,,0.125,fast,observation grid,S-II-P,unassisted,endpoint,0.01,1,1,S-II-P_native-counter_n8_c6_m0.8_t0.125_r0_4ff2b39f0,preobserver process high water,42.472687832999995,95.265625,6,12,6,12,95.265625
+S120,8,,0.125,fast,observation grid,S-II-P,unassisted,endpoint,0.001,1,0,,,,,,,,,
+S120,8,,0.125,fast,observation grid,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,8,,0.125,fast,observation grid,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,4,,0.5,fast,accepted steps,S-II-P,unassisted,path,0.01,1,1,S-II-P_native-positive_n4_c16_m0.75_t0.5_r0_c43efe187,preobserver process high water,23.506584500000002,52.234375,16,16,16,16,52.234375
+S120,4,,0.5,fast,accepted steps,S-II-P,unassisted,path,0.001,1,1,S-II-P_native-positive_n4_c16_m0.75_t0.5_r0_c43efe187,preobserver process high water,23.506584500000002,52.234375,16,16,16,16,52.234375
+S120,4,,0.5,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,1,S-II-P_native-positive_n4_c16_m0.75_t0.5_r0_c43efe187,preobserver process high water,23.506584500000002,52.234375,16,16,16,16,52.234375
+S120,4,,0.5,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,1,S-II-P_native-positive_n4_c16_m0.75_t0.5_r0_c43efe187,preobserver process high water,23.506584500000002,52.234375,16,16,16,16,52.234375
+S120,4,,0.5,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,1,S-II-P_native-positive_n4_c16_m0.75_t0.5_r0_c43efe187,preobserver process high water,23.506584500000002,52.234375,16,16,16,16,52.234375
+S120,4,,0.5,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,1,S-II-P_native-positive_n4_c16_m0.75_t0.5_r0_c43efe187,preobserver process high water,23.506584500000002,52.234375,16,16,16,16,52.234375
+S120,4,,0.5,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,1,S-II-P_native-positive_n4_c16_m0.75_t0.5_r0_c43efe187,preobserver process high water,23.506584500000002,52.234375,16,16,16,16,52.234375
+S120,4,,0.5,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,1,S-II-P_native-positive_n4_c16_m0.75_t0.5_r0_c43efe187,preobserver process high water,23.506584500000002,52.234375,16,16,16,16,52.234375
+S120,2,,0.125,fast,accepted steps,S-II-P,unassisted,path,0.01,1,1,S-II-P_pilot_n2_c4_m1_t0.125_r0_609b29e1b,preobserver process high water,0.12320066600000001,49.3125,4,4,4,4,49.3125
+S120,2,,0.125,fast,accepted steps,S-II-P,unassisted,path,0.001,1,1,S-II-P_pilot_n2_c4_m1_t0.125_r0_609b29e1b,preobserver process high water,0.12320066600000001,49.3125,4,4,4,4,49.3125
+S120,2,,0.125,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,2,,0.125,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,2,,0.125,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,1,S-II-P_pilot_n2_c4_m1_t0.125_r0_609b29e1b,preobserver process high water,0.12320066600000001,49.3125,4,4,4,4,49.3125
+S120,2,,0.125,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,1,S-II-P_pilot_n2_c4_m1_t0.125_r0_609b29e1b,preobserver process high water,0.12320066600000001,49.3125,4,4,4,4,49.3125
+S120,2,,0.125,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,2,,0.125,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,3,,0.125,fast,accepted steps,S-II-P,unassisted,path,0.01,4,4,S-II-P_pilot_n3_c4_m1_t0.125_r0_1978b1e0e,preobserver process high water,0.24030333299999995,52.546875,4,8,4,8,52.15625
+S120,3,,0.125,fast,accepted steps,S-II-P,unassisted,path,0.001,4,3,S-II-P_timing_n3_c4_m1_t0.125_r2_ed360e3f8,preobserver process high water,0.40741183299999983,52.40625,4,8,4,8,52.15625
+S120,3,,0.125,fast,accepted steps,S-II-P,unassisted,path,0.0001,4,0,,,,,,,,,
+S120,3,,0.125,fast,accepted steps,S-II-P,unassisted,path,1e-05,4,0,,,,,,,,,
+S120,3,,0.125,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,4,4,S-II-P_pilot_n3_c4_m1_t0.125_r0_1978b1e0e,preobserver process high water,0.24030333299999995,52.546875,4,8,4,8,52.15625
+S120,3,,0.125,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,4,4,S-II-P_pilot_n3_c4_m1_t0.125_r0_1978b1e0e,preobserver process high water,0.24030333299999995,52.546875,4,8,4,8,52.15625
+S120,3,,0.125,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,4,3,S-II-P_timing_n3_c4_m1_t0.125_r2_ed360e3f8,preobserver process high water,0.40741183299999983,52.40625,4,8,4,8,52.15625
+S120,3,,0.125,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,4,0,,,,,,,,,
+S120,4,,0.125,fast,accepted steps,S-II-P,unassisted,path,0.01,11,11,S-II-P_pilot_n4_c16_m1_t0.125_r0_6ef5a8d6e,preobserver process high water,0.558305167,76.96875,16,16,8,16,51.484375
+S120,4,,0.125,fast,accepted steps,S-II-P,unassisted,path,0.001,11,10,S-II-P_train_n4_c16_m1_t0.125_r0_bf4d4397e,preobserver process high water,1.316128125,78.5625,16,16,8,16,51.484375
+S120,4,,0.125,fast,accepted steps,S-II-P,unassisted,path,0.0001,11,4,S-II-P_repeat-isolated_n4_c16_m0.75_t0.125_r3_ead017eb1,preobserver process high water,2.152145417,68.390625,16,16,16,16,53.0
+S120,4,,0.125,fast,accepted steps,S-II-P,unassisted,path,1e-05,11,3,S-II-P_repeat-isolated_n4_c16_m0.75_t0.125_r3_ead017eb1,preobserver process high water,2.152145417,68.390625,16,16,16,16,53.0
+S120,4,,0.125,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,11,11,S-II-P_pilot_n4_c16_m1_t0.125_r0_6ef5a8d6e,preobserver process high water,0.558305167,76.96875,16,16,8,16,51.484375
+S120,4,,0.125,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,11,11,S-II-P_pilot_n4_c16_m1_t0.125_r0_6ef5a8d6e,preobserver process high water,0.558305167,76.96875,16,16,8,16,51.484375
+S120,4,,0.125,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,11,7,S-II-P_train_n4_c16_m1_t0.125_r0_bf4d4397e,preobserver process high water,1.316128125,78.5625,16,16,16,16,53.0
+S120,4,,0.125,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,11,3,S-II-P_repeat-isolated_n4_c16_m0.75_t0.125_r3_ead017eb1,preobserver process high water,2.152145417,68.390625,16,16,16,16,53.0
+S120,5,,0.125,fast,accepted steps,S-II-P,unassisted,path,0.01,1,1,S-II-P_restricted_n5_c4_m0.8_t0.125_r0_802d0708c,preobserver process high water,17.003841167,51.296875,4,16,4,16,51.296875
+S120,5,,0.125,fast,accepted steps,S-II-P,unassisted,path,0.001,1,0,,,,,,,,,
+S120,5,,0.125,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,5,,0.125,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,5,,0.125,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,1,S-II-P_restricted_n5_c4_m0.8_t0.125_r0_802d0708c,preobserver process high water,17.003841167,51.296875,4,16,4,16,51.296875
+S120,5,,0.125,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,0,,,,,,,,,
+S120,5,,0.125,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,5,,0.125,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,12,,32.0,fast,observation grid,S-II-P,unassisted,path,0.01,1,0,,,,,,,,,
+S120,12,,32.0,fast,observation grid,S-II-P,unassisted,path,0.001,1,0,,,,,,,,,
+S120,12,,32.0,fast,observation grid,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,12,,32.0,fast,observation grid,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,12,,32.0,fast,observation grid,S-II-P,unassisted,endpoint,0.01,1,0,,,,,,,,,
+S120,12,,32.0,fast,observation grid,S-II-P,unassisted,endpoint,0.001,1,0,,,,,,,,,
+S120,12,,32.0,fast,observation grid,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,12,,32.0,fast,observation grid,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,16,,32.0,fast,observation grid,S-II-P,unassisted,path,0.01,1,0,,,,,,,,,
+S120,16,,32.0,fast,observation grid,S-II-P,unassisted,path,0.001,1,0,,,,,,,,,
+S120,16,,32.0,fast,observation grid,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,16,,32.0,fast,observation grid,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,16,,32.0,fast,observation grid,S-II-P,unassisted,endpoint,0.01,1,0,,,,,,,,,
+S120,16,,32.0,fast,observation grid,S-II-P,unassisted,endpoint,0.001,1,0,,,,,,,,,
+S120,16,,32.0,fast,observation grid,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,16,,32.0,fast,observation grid,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,24,,32.0,fast,observation grid,S-II-P,unassisted,path,0.01,1,0,,,,,,,,,
+S120,24,,32.0,fast,observation grid,S-II-P,unassisted,path,0.001,1,0,,,,,,,,,
+S120,24,,32.0,fast,observation grid,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,24,,32.0,fast,observation grid,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,24,,32.0,fast,observation grid,S-II-P,unassisted,endpoint,0.01,1,0,,,,,,,,,
+S120,24,,32.0,fast,observation grid,S-II-P,unassisted,endpoint,0.001,1,0,,,,,,,,,
+S120,24,,32.0,fast,observation grid,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,24,,32.0,fast,observation grid,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,32,,32.0,fast,observation grid,S-II-P,unassisted,path,0.01,1,0,,,,,,,,,
+S120,32,,32.0,fast,observation grid,S-II-P,unassisted,path,0.001,1,0,,,,,,,,,
+S120,32,,32.0,fast,observation grid,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,32,,32.0,fast,observation grid,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,32,,32.0,fast,observation grid,S-II-P,unassisted,endpoint,0.01,1,0,,,,,,,,,
+S120,32,,32.0,fast,observation grid,S-II-P,unassisted,endpoint,0.001,1,0,,,,,,,,,
+S120,32,,32.0,fast,observation grid,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,32,,32.0,fast,observation grid,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,7,,0.125,fast,accepted steps,S-II-P,unassisted,path,0.01,1,0,,,,,,,,,
+S120,7,,0.125,fast,accepted steps,S-II-P,unassisted,path,0.001,1,0,,,,,,,,,
+S120,7,,0.125,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,7,,0.125,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,7,,0.125,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,0,,,,,,,,,
+S120,7,,0.125,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,0,,,,,,,,,
+S120,7,,0.125,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,7,,0.125,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,7,,0.00390625,fast,accepted steps,S-II-P,unassisted,path,0.01,1,1,S-II-P_size7-opening_n7_c64_m1.25_t0.00390625_r0_b2ca4575b,preobserver process high water,64.0254625,773.4375,64,64,64,64,773.4375
+S120,7,,0.00390625,fast,accepted steps,S-II-P,unassisted,path,0.001,1,1,S-II-P_size7-opening_n7_c64_m1.25_t0.00390625_r0_b2ca4575b,preobserver process high water,64.0254625,773.4375,64,64,64,64,773.4375
+S120,7,,0.00390625,fast,accepted steps,S-II-P,unassisted,path,0.0001,1,1,S-II-P_size7-opening_n7_c64_m1.25_t0.00390625_r0_b2ca4575b,preobserver process high water,64.0254625,773.4375,64,64,64,64,773.4375
+S120,7,,0.00390625,fast,accepted steps,S-II-P,unassisted,path,1e-05,1,1,S-II-P_size7-opening_n7_c64_m1.25_t0.00390625_r0_b2ca4575b,preobserver process high water,64.0254625,773.4375,64,64,64,64,773.4375
+S120,7,,0.00390625,fast,accepted steps,S-II-P,unassisted,endpoint,0.01,1,1,S-II-P_size7-opening_n7_c64_m1.25_t0.00390625_r0_b2ca4575b,preobserver process high water,64.0254625,773.4375,64,64,64,64,773.4375
+S120,7,,0.00390625,fast,accepted steps,S-II-P,unassisted,endpoint,0.001,1,1,S-II-P_size7-opening_n7_c64_m1.25_t0.00390625_r0_b2ca4575b,preobserver process high water,64.0254625,773.4375,64,64,64,64,773.4375
+S120,7,,0.00390625,fast,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,1,S-II-P_size7-opening_n7_c64_m1.25_t0.00390625_r0_b2ca4575b,preobserver process high water,64.0254625,773.4375,64,64,64,64,773.4375
+S120,7,,0.00390625,fast,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,1,S-II-P_size7-opening_n7_c64_m1.25_t0.00390625_r0_b2ca4575b,preobserver process high water,64.0254625,773.4375,64,64,64,64,773.4375
+S120,12,,1,fast,observation grid,S-II-P,vacuum secant,path,0.01,1,0,,,,,,,,,
+S120,12,,1,fast,observation grid,S-II-P,vacuum secant,path,0.001,1,0,,,,,,,,,
+S120,12,,1,fast,observation grid,S-II-P,vacuum secant,path,0.0001,1,0,,,,,,,,,
+S120,12,,1,fast,observation grid,S-II-P,vacuum secant,path,1e-05,1,0,,,,,,,,,
+S120,12,,1,fast,observation grid,S-II-P,vacuum secant,endpoint,0.01,1,0,,,,,,,,,
+S120,12,,1,fast,observation grid,S-II-P,vacuum secant,endpoint,0.001,1,0,,,,,,,,,
+S120,12,,1,fast,observation grid,S-II-P,vacuum secant,endpoint,0.0001,1,0,,,,,,,,,
+S120,12,,1,fast,observation grid,S-II-P,vacuum secant,endpoint,1e-05,1,0,,,,,,,,,
+S120,6,,8,fast,observation grid,S-II-P,vacuum secant,path,0.01,1,1,S-II-P_speed-guard_n6_c4_m1_t8_r0_2b8389442,preobserver process high water,34.031869458,42.59375,4,12,4,12,42.59375
+S120,6,,8,fast,observation grid,S-II-P,vacuum secant,path,0.001,1,0,,,,,,,,,
+S120,6,,8,fast,observation grid,S-II-P,vacuum secant,path,0.0001,1,0,,,,,,,,,
+S120,6,,8,fast,observation grid,S-II-P,vacuum secant,path,1e-05,1,0,,,,,,,,,
+S120,6,,8,fast,observation grid,S-II-P,vacuum secant,endpoint,0.01,1,1,S-II-P_speed-guard_n6_c4_m1_t8_r0_2b8389442,preobserver process high water,34.031869458,42.59375,4,12,4,12,42.59375
+S120,6,,8,fast,observation grid,S-II-P,vacuum secant,endpoint,0.001,1,1,S-II-P_speed-guard_n6_c4_m1_t8_r0_2b8389442,preobserver process high water,34.031869458,42.59375,4,12,4,12,42.59375
+S120,6,,8,fast,observation grid,S-II-P,vacuum secant,endpoint,0.0001,1,1,S-II-P_speed-guard_n6_c4_m1_t8_r0_2b8389442,preobserver process high water,34.031869458,42.59375,4,12,4,12,42.59375
+S120,6,,8,fast,observation grid,S-II-P,vacuum secant,endpoint,1e-05,1,1,S-II-P_speed-guard_n6_c4_m1_t8_r0_2b8389442,preobserver process high water,34.031869458,42.59375,4,12,4,12,42.59375
+S120,8,,8,fast,observation grid,S-II-P,vacuum secant,path,0.01,1,0,,,,,,,,,
+S120,8,,8,fast,observation grid,S-II-P,vacuum secant,path,0.001,1,0,,,,,,,,,
+S120,8,,8,fast,observation grid,S-II-P,vacuum secant,path,0.0001,1,0,,,,,,,,,
+S120,8,,8,fast,observation grid,S-II-P,vacuum secant,path,1e-05,1,0,,,,,,,,,
+S120,8,,8,fast,observation grid,S-II-P,vacuum secant,endpoint,0.01,1,0,,,,,,,,,
+S120,8,,8,fast,observation grid,S-II-P,vacuum secant,endpoint,0.001,1,0,,,,,,,,,
+S120,8,,8,fast,observation grid,S-II-P,vacuum secant,endpoint,0.0001,1,0,,,,,,,,,
+S120,8,,8,fast,observation grid,S-II-P,vacuum secant,endpoint,1e-05,1,0,,,,,,,,,
+S120,3,,0.125,strict,accepted steps,S-II-P,unassisted,path,0.01,4,3,S-II-P_strict_n3_c4_m0.5_t0.125_r0_be6cb71ad,preobserver process high water,0.756482125,52.515625,4,8,4,8,52.21875
+S120,3,,0.125,strict,accepted steps,S-II-P,unassisted,path,0.001,4,3,S-II-P_strict_n3_c4_m0.5_t0.125_r0_be6cb71ad,preobserver process high water,0.756482125,52.515625,4,8,4,8,52.21875
+S120,3,,0.125,strict,accepted steps,S-II-P,unassisted,path,0.0001,4,3,S-II-P_strict_n3_c4_m0.5_t0.125_r0_be6cb71ad,preobserver process high water,0.756482125,52.515625,4,8,4,8,52.21875
+S120,3,,0.125,strict,accepted steps,S-II-P,unassisted,path,1e-05,4,0,,,,,,,,,
+S120,3,,0.125,strict,accepted steps,S-II-P,unassisted,endpoint,0.01,4,3,S-II-P_strict_n3_c4_m0.5_t0.125_r0_be6cb71ad,preobserver process high water,0.756482125,52.515625,4,8,4,8,52.21875
+S120,3,,0.125,strict,accepted steps,S-II-P,unassisted,endpoint,0.001,4,3,S-II-P_strict_n3_c4_m0.5_t0.125_r0_be6cb71ad,preobserver process high water,0.756482125,52.515625,4,8,4,8,52.21875
+S120,3,,0.125,strict,accepted steps,S-II-P,unassisted,endpoint,0.0001,4,3,S-II-P_strict_n3_c4_m0.5_t0.125_r0_be6cb71ad,preobserver process high water,0.756482125,52.515625,4,8,4,8,52.21875
+S120,3,,0.125,strict,accepted steps,S-II-P,unassisted,endpoint,1e-05,4,0,,,,,,,,,
+S120,4,,32,strict,accepted steps,S-II-P,unassisted,path,0.01,1,1,S-II-P_strict_n4_c16_m0.8_t32_r0_c1e66ced3,preobserver process high water,33.292893375,56.71875,16,16,16,16,56.71875
+S120,4,,32,strict,accepted steps,S-II-P,unassisted,path,0.001,1,1,S-II-P_strict_n4_c16_m0.8_t32_r0_c1e66ced3,preobserver process high water,33.292893375,56.71875,16,16,16,16,56.71875
+S120,4,,32,strict,accepted steps,S-II-P,unassisted,path,0.0001,1,1,S-II-P_strict_n4_c16_m0.8_t32_r0_c1e66ced3,preobserver process high water,33.292893375,56.71875,16,16,16,16,56.71875
+S120,4,,32,strict,accepted steps,S-II-P,unassisted,path,1e-05,1,1,S-II-P_strict_n4_c16_m0.8_t32_r0_c1e66ced3,preobserver process high water,33.292893375,56.71875,16,16,16,16,56.71875
+S120,4,,32,strict,accepted steps,S-II-P,unassisted,endpoint,0.01,1,1,S-II-P_strict_n4_c16_m0.8_t32_r0_c1e66ced3,preobserver process high water,33.292893375,56.71875,16,16,16,16,56.71875
+S120,4,,32,strict,accepted steps,S-II-P,unassisted,endpoint,0.001,1,1,S-II-P_strict_n4_c16_m0.8_t32_r0_c1e66ced3,preobserver process high water,33.292893375,56.71875,16,16,16,16,56.71875
+S120,4,,32,strict,accepted steps,S-II-P,unassisted,endpoint,0.0001,1,1,S-II-P_strict_n4_c16_m0.8_t32_r0_c1e66ced3,preobserver process high water,33.292893375,56.71875,16,16,16,16,56.71875
+S120,4,,32,strict,accepted steps,S-II-P,unassisted,endpoint,1e-05,1,1,S-II-P_strict_n4_c16_m0.8_t32_r0_c1e66ced3,preobserver process high water,33.292893375,56.71875,16,16,16,16,56.71875
+S120,6,,0.125,fast,observation grid,S-II-P,unassisted,path,0.01,1,0,,,,,,,,,
+S120,6,,0.125,fast,observation grid,S-II-P,unassisted,path,0.001,1,0,,,,,,,,,
+S120,6,,0.125,fast,observation grid,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,6,,0.125,fast,observation grid,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,6,,0.125,fast,observation grid,S-II-P,unassisted,endpoint,0.01,1,0,,,,,,,,,
+S120,6,,0.125,fast,observation grid,S-II-P,unassisted,endpoint,0.001,1,0,,,,,,,,,
+S120,6,,0.125,fast,observation grid,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,6,,0.125,fast,observation grid,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,6,,1,fast,observation grid,S-II-P,unassisted,path,0.01,1,0,,,,,,,,,
+S120,6,,1,fast,observation grid,S-II-P,unassisted,path,0.001,1,0,,,,,,,,,
+S120,6,,1,fast,observation grid,S-II-P,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,6,,1,fast,observation grid,S-II-P,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,6,,1,fast,observation grid,S-II-P,unassisted,endpoint,0.01,1,0,,,,,,,,,
+S120,6,,1,fast,observation grid,S-II-P,unassisted,endpoint,0.001,1,0,,,,,,,,,
+S120,6,,1,fast,observation grid,S-II-P,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,6,,1,fast,observation grid,S-II-P,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,4,,8,fast,accepted steps,S-PCG,unassisted,path,0.01,2,2,S-PCG_count_n4_c8_m1_t8_r0_3cc41b07e,preobserver process high water,13.974399792,55.421875,8,16,8,16,46.671875
+S120,4,,8,fast,accepted steps,S-PCG,unassisted,path,0.001,2,2,S-PCG_count_n4_c8_m1_t8_r0_3cc41b07e,preobserver process high water,13.974399792,55.421875,8,16,8,16,46.671875
+S120,4,,8,fast,accepted steps,S-PCG,unassisted,path,0.0001,2,0,,,,,,,,,
+S120,4,,8,fast,accepted steps,S-PCG,unassisted,path,1e-05,2,0,,,,,,,,,
+S120,4,,8,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,2,2,S-PCG_count_n4_c8_m1_t8_r0_3cc41b07e,preobserver process high water,13.974399792,55.421875,8,16,8,16,46.671875
+S120,4,,8,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,2,2,S-PCG_count_n4_c8_m1_t8_r0_3cc41b07e,preobserver process high water,13.974399792,55.421875,8,16,8,16,46.671875
+S120,4,,8,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,2,2,S-PCG_count_n4_c8_m1_t8_r0_3cc41b07e,preobserver process high water,13.974399792,55.421875,8,16,8,16,46.671875
+S120,4,,8,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,2,2,S-PCG_count_n4_c8_m1_t8_r0_3cc41b07e,preobserver process high water,13.974399792,55.421875,8,16,8,16,46.671875
+S120,6,,0.5,fast,observation grid,S-PCG,unassisted,path,0.01,1,0,,,,,,,,,
+S120,6,,0.5,fast,observation grid,S-PCG,unassisted,path,0.001,1,0,,,,,,,,,
+S120,6,,0.5,fast,observation grid,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,6,,0.5,fast,observation grid,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,6,,0.5,fast,observation grid,S-PCG,unassisted,endpoint,0.01,1,0,,,,,,,,,
+S120,6,,0.5,fast,observation grid,S-PCG,unassisted,endpoint,0.001,1,0,,,,,,,,,
+S120,6,,0.5,fast,observation grid,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,6,,0.5,fast,observation grid,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,8,,0.5,fast,observation grid,S-PCG,unassisted,path,0.01,1,0,,,,,,,,,
+S120,8,,0.5,fast,observation grid,S-PCG,unassisted,path,0.001,1,0,,,,,,,,,
+S120,8,,0.5,fast,observation grid,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,8,,0.5,fast,observation grid,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,8,,0.5,fast,observation grid,S-PCG,unassisted,endpoint,0.01,1,0,,,,,,,,,
+S120,8,,0.5,fast,observation grid,S-PCG,unassisted,endpoint,0.001,1,0,,,,,,,,,
+S120,8,,0.5,fast,observation grid,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,8,,0.5,fast,observation grid,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,6,,32,fast,accepted steps,S-PCG,unassisted,path,0.01,10,7,S-PCG_state-cap_n6_c16_m1.25_t32_r0_83ddcea1d,preobserver process high water,23.057307167,147.546875,16,64,16,64,138.78125
+S120,6,,32,fast,accepted steps,S-PCG,unassisted,path,0.001,10,7,S-PCG_state-cap_n6_c16_m1.25_t32_r0_83ddcea1d,preobserver process high water,23.057307167,147.546875,16,64,16,64,138.78125
+S120,6,,32,fast,accepted steps,S-PCG,unassisted,path,0.0001,10,7,S-PCG_state-cap_n6_c16_m1.25_t32_r0_83ddcea1d,preobserver process high water,23.057307167,147.546875,16,64,16,64,138.78125
+S120,6,,32,fast,accepted steps,S-PCG,unassisted,path,1e-05,10,3,S-PCG_efficient_n6_c64_m1.25_t32_r0_7f6f3558c,preobserver process high water,44.308707875,304.640625,64,64,64,64,304.640625
+S120,6,,32,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,10,7,S-PCG_state-cap_n6_c16_m1.25_t32_r0_83ddcea1d,preobserver process high water,23.057307167,147.546875,16,64,16,64,138.78125
+S120,6,,32,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,10,7,S-PCG_state-cap_n6_c16_m1.25_t32_r0_83ddcea1d,preobserver process high water,23.057307167,147.546875,16,64,16,64,138.78125
+S120,6,,32,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,10,7,S-PCG_state-cap_n6_c16_m1.25_t32_r0_83ddcea1d,preobserver process high water,23.057307167,147.546875,16,64,16,64,138.78125
+S120,6,,32,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,10,7,S-PCG_state-cap_n6_c16_m1.25_t32_r0_83ddcea1d,preobserver process high water,23.057307167,147.546875,16,64,16,64,138.78125
+S120,6,,32,fast,observation grid,S-PCG,unassisted,path,0.01,6,1,S-PCG_spectral-metric_n6_c64_m0.9_t32_r0_e052becae,preobserver process high water,174.2457325,703.5625,64,64,64,64,703.5625
+S120,6,,32,fast,observation grid,S-PCG,unassisted,path,0.001,6,1,S-PCG_spectral-metric_n6_c64_m0.9_t32_r0_e052becae,preobserver process high water,174.2457325,703.5625,64,64,64,64,703.5625
+S120,6,,32,fast,observation grid,S-PCG,unassisted,path,0.0001,6,1,S-PCG_spectral-metric_n6_c64_m0.9_t32_r0_e052becae,preobserver process high water,174.2457325,703.5625,64,64,64,64,703.5625
+S120,6,,32,fast,observation grid,S-PCG,unassisted,path,1e-05,6,1,S-PCG_spectral-metric_n6_c64_m0.9_t32_r0_e052becae,preobserver process high water,174.2457325,703.5625,64,64,64,64,703.5625
+S120,6,,32,fast,observation grid,S-PCG,unassisted,endpoint,0.01,6,1,S-PCG_spectral-metric_n6_c64_m0.9_t32_r0_e052becae,preobserver process high water,174.2457325,703.5625,64,64,64,64,703.5625
+S120,6,,32,fast,observation grid,S-PCG,unassisted,endpoint,0.001,6,1,S-PCG_spectral-metric_n6_c64_m0.9_t32_r0_e052becae,preobserver process high water,174.2457325,703.5625,64,64,64,64,703.5625
+S120,6,,32,fast,observation grid,S-PCG,unassisted,endpoint,0.0001,6,1,S-PCG_spectral-metric_n6_c64_m0.9_t32_r0_e052becae,preobserver process high water,174.2457325,703.5625,64,64,64,64,703.5625
+S120,6,,32,fast,observation grid,S-PCG,unassisted,endpoint,1e-05,6,1,S-PCG_spectral-metric_n6_c64_m0.9_t32_r0_e052becae,preobserver process high water,174.2457325,703.5625,64,64,64,64,703.5625
+S120,5,,32,fast,accepted steps,S-PCG,unassisted,path,0.01,2,2,S-PCG_heldout_n5_c16_m0.8_t32_r0_9e63edc4a,preobserver process high water,72.24212287499999,84.515625,16,16,16,16,84.515625
+S120,5,,32,fast,accepted steps,S-PCG,unassisted,path,0.001,2,2,S-PCG_heldout_n5_c16_m0.8_t32_r0_9e63edc4a,preobserver process high water,72.24212287499999,84.515625,16,16,16,16,84.515625
+S120,5,,32,fast,accepted steps,S-PCG,unassisted,path,0.0001,2,2,S-PCG_heldout_n5_c16_m0.8_t32_r0_9e63edc4a,preobserver process high water,72.24212287499999,84.515625,16,16,16,16,84.515625
+S120,5,,32,fast,accepted steps,S-PCG,unassisted,path,1e-05,2,2,S-PCG_heldout_n5_c16_m0.8_t32_r0_9e63edc4a,preobserver process high water,72.24212287499999,84.515625,16,16,16,16,84.515625
+S120,5,,32,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,2,2,S-PCG_heldout_n5_c16_m0.8_t32_r0_9e63edc4a,preobserver process high water,72.24212287499999,84.515625,16,16,16,16,84.515625
+S120,5,,32,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,2,2,S-PCG_heldout_n5_c16_m0.8_t32_r0_9e63edc4a,preobserver process high water,72.24212287499999,84.515625,16,16,16,16,84.515625
+S120,5,,32,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,2,2,S-PCG_heldout_n5_c16_m0.8_t32_r0_9e63edc4a,preobserver process high water,72.24212287499999,84.515625,16,16,16,16,84.515625
+S120,5,,32,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,2,2,S-PCG_heldout_n5_c16_m0.8_t32_r0_9e63edc4a,preobserver process high water,72.24212287499999,84.515625,16,16,16,16,84.515625
+S120,3,,32.0,fast,accepted steps,S-PCG,unassisted,path,0.01,2,2,S-PCG_matched_n3_c4_m1_t32_r0_8505df270,preobserver process high water,5.334163125,53.28125,4,8,4,8,53.28125
+S120,3,,32.0,fast,accepted steps,S-PCG,unassisted,path,0.001,2,2,S-PCG_matched_n3_c4_m1_t32_r0_8505df270,preobserver process high water,5.334163125,53.28125,4,8,4,8,53.28125
+S120,3,,32.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,2,1,S-PCG_matched_n3_c4_m0.5_t32_r0_7306fd025,preobserver process high water,9.898202583,53.65625,4,8,4,8,53.65625
+S120,3,,32.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,2,0,,,,,,,,,
+S120,3,,32.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,2,2,S-PCG_matched_n3_c4_m1_t32_r0_8505df270,preobserver process high water,5.334163125,53.28125,4,8,4,8,53.28125
+S120,3,,32.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,2,2,S-PCG_matched_n3_c4_m1_t32_r0_8505df270,preobserver process high water,5.334163125,53.28125,4,8,4,8,53.28125
+S120,3,,32.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,2,2,S-PCG_matched_n3_c4_m1_t32_r0_8505df270,preobserver process high water,5.334163125,53.28125,4,8,4,8,53.28125
+S120,3,,32.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,2,2,S-PCG_matched_n3_c4_m1_t32_r0_8505df270,preobserver process high water,5.334163125,53.28125,4,8,4,8,53.28125
+S120,4,,32.0,fast,accepted steps,S-PCG,unassisted,path,0.01,5,4,S-PCG_matched_n4_c16_m1_t32_r0_ef1f7dbb0,preobserver process high water,16.668593666,66.90625,16,16,16,16,66.90625
+S120,4,,32.0,fast,accepted steps,S-PCG,unassisted,path,0.001,5,4,S-PCG_matched_n4_c16_m1_t32_r0_ef1f7dbb0,preobserver process high water,16.668593666,66.90625,16,16,16,16,66.90625
+S120,4,,32.0,fast,accepted steps,S-PCG,unassisted,path,0.0001,5,2,S-PCG_spectral-range_n4_c16_m0.65_t32_r0_52258eff2,preobserver process high water,23.986098666,70.90625,16,16,16,16,70.828125
+S120,4,,32.0,fast,accepted steps,S-PCG,unassisted,path,1e-05,5,2,S-PCG_spectral-range_n4_c16_m0.65_t32_r0_52258eff2,preobserver process high water,23.986098666,70.90625,16,16,16,16,70.828125
+S120,4,,32.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,5,4,S-PCG_matched_n4_c16_m1_t32_r0_ef1f7dbb0,preobserver process high water,16.668593666,66.90625,16,16,16,16,66.90625
+S120,4,,32.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,5,4,S-PCG_matched_n4_c16_m1_t32_r0_ef1f7dbb0,preobserver process high water,16.668593666,66.90625,16,16,16,16,66.90625
+S120,4,,32.0,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,5,4,S-PCG_matched_n4_c16_m1_t32_r0_ef1f7dbb0,preobserver process high water,16.668593666,66.90625,16,16,16,16,66.90625
+S120,4,,32.0,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,5,4,S-PCG_matched_n4_c16_m1_t32_r0_ef1f7dbb0,preobserver process high water,16.668593666,66.90625,16,16,16,16,66.90625
+S120,8,,32.0,fast,observation grid,S-PCG,unassisted,path,0.01,3,0,,,,,,,,,
+S120,8,,32.0,fast,observation grid,S-PCG,unassisted,path,0.001,3,0,,,,,,,,,
+S120,8,,32.0,fast,observation grid,S-PCG,unassisted,path,0.0001,3,0,,,,,,,,,
+S120,8,,32.0,fast,observation grid,S-PCG,unassisted,path,1e-05,3,0,,,,,,,,,
+S120,8,,32.0,fast,observation grid,S-PCG,unassisted,endpoint,0.01,3,0,,,,,,,,,
+S120,8,,32.0,fast,observation grid,S-PCG,unassisted,endpoint,0.001,3,0,,,,,,,,,
+S120,8,,32.0,fast,observation grid,S-PCG,unassisted,endpoint,0.0001,3,0,,,,,,,,,
+S120,8,,32.0,fast,observation grid,S-PCG,unassisted,endpoint,1e-05,3,0,,,,,,,,,
+S120,12,,0.125,fast,observation grid,S-PCG,unassisted,path,0.01,1,0,,,,,,,,,
+S120,12,,0.125,fast,observation grid,S-PCG,unassisted,path,0.001,1,0,,,,,,,,,
+S120,12,,0.125,fast,observation grid,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,12,,0.125,fast,observation grid,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,12,,0.125,fast,observation grid,S-PCG,unassisted,endpoint,0.01,1,0,,,,,,,,,
+S120,12,,0.125,fast,observation grid,S-PCG,unassisted,endpoint,0.001,1,0,,,,,,,,,
+S120,12,,0.125,fast,observation grid,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,12,,0.125,fast,observation grid,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,6,,0.5,fast,accepted steps,S-PCG,unassisted,path,0.01,3,1,S-PCG_reduced-state_n6_c24_m1.25_t0.5_r0_7c462f95a,preobserver process high water,17.656076834,162.734375,24,64,24,64,162.734375
+S120,6,,0.5,fast,accepted steps,S-PCG,unassisted,path,0.001,3,1,S-PCG_reduced-state_n6_c24_m1.25_t0.5_r0_7c462f95a,preobserver process high water,17.656076834,162.734375,24,64,24,64,162.734375
+S120,6,,0.5,fast,accepted steps,S-PCG,unassisted,path,0.0001,3,1,S-PCG_reduced-state_n6_c24_m1.25_t0.5_r0_7c462f95a,preobserver process high water,17.656076834,162.734375,24,64,24,64,162.734375
+S120,6,,0.5,fast,accepted steps,S-PCG,unassisted,path,1e-05,3,0,,,,,,,,,
+S120,6,,0.5,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,3,1,S-PCG_reduced-state_n6_c24_m1.25_t0.5_r0_7c462f95a,preobserver process high water,17.656076834,162.734375,24,64,24,64,162.734375
+S120,6,,0.5,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,3,1,S-PCG_reduced-state_n6_c24_m1.25_t0.5_r0_7c462f95a,preobserver process high water,17.656076834,162.734375,24,64,24,64,162.734375
+S120,6,,0.5,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,3,1,S-PCG_reduced-state_n6_c24_m1.25_t0.5_r0_7c462f95a,preobserver process high water,17.656076834,162.734375,24,64,24,64,162.734375
+S120,6,,0.5,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,3,1,S-PCG_reduced-state_n6_c24_m1.25_t0.5_r0_7c462f95a,preobserver process high water,17.656076834,162.734375,24,64,24,64,162.734375
+S120,8,,0.125,fast,observation grid,S-PCG,unassisted,path,0.01,1,0,,,,,,,,,
+S120,8,,0.125,fast,observation grid,S-PCG,unassisted,path,0.001,1,0,,,,,,,,,
+S120,8,,0.125,fast,observation grid,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,8,,0.125,fast,observation grid,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,8,,0.125,fast,observation grid,S-PCG,unassisted,endpoint,0.01,1,0,,,,,,,,,
+S120,8,,0.125,fast,observation grid,S-PCG,unassisted,endpoint,0.001,1,0,,,,,,,,,
+S120,8,,0.125,fast,observation grid,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,8,,0.125,fast,observation grid,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,4,,0.5,fast,accepted steps,S-PCG,unassisted,path,0.01,1,1,S-PCG_native-positive_n4_c16_m0.75_t0.5_r0_f69587314,preobserver process high water,92.629986667,47.09375,16,16,16,16,47.09375
+S120,4,,0.5,fast,accepted steps,S-PCG,unassisted,path,0.001,1,1,S-PCG_native-positive_n4_c16_m0.75_t0.5_r0_f69587314,preobserver process high water,92.629986667,47.09375,16,16,16,16,47.09375
+S120,4,,0.5,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,1,S-PCG_native-positive_n4_c16_m0.75_t0.5_r0_f69587314,preobserver process high water,92.629986667,47.09375,16,16,16,16,47.09375
+S120,4,,0.5,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,1,S-PCG_native-positive_n4_c16_m0.75_t0.5_r0_f69587314,preobserver process high water,92.629986667,47.09375,16,16,16,16,47.09375
+S120,4,,0.5,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,1,S-PCG_native-positive_n4_c16_m0.75_t0.5_r0_f69587314,preobserver process high water,92.629986667,47.09375,16,16,16,16,47.09375
+S120,4,,0.5,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,1,S-PCG_native-positive_n4_c16_m0.75_t0.5_r0_f69587314,preobserver process high water,92.629986667,47.09375,16,16,16,16,47.09375
+S120,4,,0.5,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,1,S-PCG_native-positive_n4_c16_m0.75_t0.5_r0_f69587314,preobserver process high water,92.629986667,47.09375,16,16,16,16,47.09375
+S120,4,,0.5,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,1,S-PCG_native-positive_n4_c16_m0.75_t0.5_r0_f69587314,preobserver process high water,92.629986667,47.09375,16,16,16,16,47.09375
+S120,2,,0.125,fast,accepted steps,S-PCG,unassisted,path,0.01,1,1,S-PCG_pilot_n2_c4_m1_t0.125_r0_bd3df7aff,preobserver process high water,0.329109208,49.34375,4,4,4,4,49.34375
+S120,2,,0.125,fast,accepted steps,S-PCG,unassisted,path,0.001,1,1,S-PCG_pilot_n2_c4_m1_t0.125_r0_bd3df7aff,preobserver process high water,0.329109208,49.34375,4,4,4,4,49.34375
+S120,2,,0.125,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,2,,0.125,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,2,,0.125,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,1,S-PCG_pilot_n2_c4_m1_t0.125_r0_bd3df7aff,preobserver process high water,0.329109208,49.34375,4,4,4,4,49.34375
+S120,2,,0.125,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,1,S-PCG_pilot_n2_c4_m1_t0.125_r0_bd3df7aff,preobserver process high water,0.329109208,49.34375,4,4,4,4,49.34375
+S120,2,,0.125,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,2,,0.125,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,3,,0.125,fast,accepted steps,S-PCG,unassisted,path,0.01,4,4,S-PCG_pilot_n3_c4_m1_t0.125_r0_089acbb0e,preobserver process high water,0.811920584,52.375,4,8,4,8,52.09375
+S120,3,,0.125,fast,accepted steps,S-PCG,unassisted,path,0.001,4,3,S-PCG_timing_n3_c4_m1_t0.125_r2_eeeaa9461,preobserver process high water,1.2318686660000004,52.3125,4,8,4,8,52.09375
+S120,3,,0.125,fast,accepted steps,S-PCG,unassisted,path,0.0001,4,0,,,,,,,,,
+S120,3,,0.125,fast,accepted steps,S-PCG,unassisted,path,1e-05,4,0,,,,,,,,,
+S120,3,,0.125,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,4,4,S-PCG_pilot_n3_c4_m1_t0.125_r0_089acbb0e,preobserver process high water,0.811920584,52.375,4,8,4,8,52.09375
+S120,3,,0.125,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,4,4,S-PCG_pilot_n3_c4_m1_t0.125_r0_089acbb0e,preobserver process high water,0.811920584,52.375,4,8,4,8,52.09375
+S120,3,,0.125,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,4,3,S-PCG_timing_n3_c4_m1_t0.125_r2_eeeaa9461,preobserver process high water,1.2318686660000004,52.3125,4,8,4,8,52.09375
+S120,3,,0.125,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,4,0,,,,,,,,,
+S120,4,,0.125,fast,accepted steps,S-PCG,unassisted,path,0.01,11,10,S-PCG_repeat-isolated_n4_c16_m0.75_t0.125_r3_42a8b4f7b,preobserver process high water,2.019521666,68.921875,16,16,8,16,39.40625
+S120,4,,0.125,fast,accepted steps,S-PCG,unassisted,path,0.001,11,10,S-PCG_repeat-isolated_n4_c16_m0.75_t0.125_r3_42a8b4f7b,preobserver process high water,2.019521666,68.921875,16,16,8,16,39.40625
+S120,4,,0.125,fast,accepted steps,S-PCG,unassisted,path,0.0001,11,3,S-PCG_repeat-isolated_n4_c16_m0.75_t0.125_r3_42a8b4f7b,preobserver process high water,2.019521666,68.921875,16,16,16,16,68.921875
+S120,4,,0.125,fast,accepted steps,S-PCG,unassisted,path,1e-05,11,3,S-PCG_repeat-isolated_n4_c16_m0.75_t0.125_r3_42a8b4f7b,preobserver process high water,2.019521666,68.921875,16,16,16,16,68.921875
+S120,4,,0.125,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,11,10,S-PCG_repeat-isolated_n4_c16_m0.75_t0.125_r3_42a8b4f7b,preobserver process high water,2.019521666,68.921875,16,16,8,16,39.40625
+S120,4,,0.125,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,11,10,S-PCG_repeat-isolated_n4_c16_m0.75_t0.125_r3_42a8b4f7b,preobserver process high water,2.019521666,68.921875,16,16,8,16,39.40625
+S120,4,,0.125,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,11,7,S-PCG_repeat-isolated_n4_c16_m0.75_t0.125_r3_42a8b4f7b,preobserver process high water,2.019521666,68.921875,16,16,16,16,68.921875
+S120,4,,0.125,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,11,3,S-PCG_repeat-isolated_n4_c16_m0.75_t0.125_r3_42a8b4f7b,preobserver process high water,2.019521666,68.921875,16,16,16,16,68.921875
+S120,5,,0.125,fast,accepted steps,S-PCG,unassisted,path,0.01,1,1,S-PCG_restricted_n5_c4_m0.8_t0.125_r0_83ffca29b,preobserver process high water,14.793362584,52.25,4,16,4,16,52.25
+S120,5,,0.125,fast,accepted steps,S-PCG,unassisted,path,0.001,1,0,,,,,,,,,
+S120,5,,0.125,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,5,,0.125,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,5,,0.125,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,1,S-PCG_restricted_n5_c4_m0.8_t0.125_r0_83ffca29b,preobserver process high water,14.793362584,52.25,4,16,4,16,52.25
+S120,5,,0.125,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,0,,,,,,,,,
+S120,5,,0.125,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,5,,0.125,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,12,,32.0,fast,observation grid,S-PCG,unassisted,path,0.01,1,0,,,,,,,,,
+S120,12,,32.0,fast,observation grid,S-PCG,unassisted,path,0.001,1,0,,,,,,,,,
+S120,12,,32.0,fast,observation grid,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,12,,32.0,fast,observation grid,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,12,,32.0,fast,observation grid,S-PCG,unassisted,endpoint,0.01,1,0,,,,,,,,,
+S120,12,,32.0,fast,observation grid,S-PCG,unassisted,endpoint,0.001,1,0,,,,,,,,,
+S120,12,,32.0,fast,observation grid,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,12,,32.0,fast,observation grid,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,16,,32.0,fast,observation grid,S-PCG,unassisted,path,0.01,1,0,,,,,,,,,
+S120,16,,32.0,fast,observation grid,S-PCG,unassisted,path,0.001,1,0,,,,,,,,,
+S120,16,,32.0,fast,observation grid,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,16,,32.0,fast,observation grid,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,16,,32.0,fast,observation grid,S-PCG,unassisted,endpoint,0.01,1,0,,,,,,,,,
+S120,16,,32.0,fast,observation grid,S-PCG,unassisted,endpoint,0.001,1,0,,,,,,,,,
+S120,16,,32.0,fast,observation grid,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,16,,32.0,fast,observation grid,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,24,,32.0,fast,observation grid,S-PCG,unassisted,path,0.01,1,0,,,,,,,,,
+S120,24,,32.0,fast,observation grid,S-PCG,unassisted,path,0.001,1,0,,,,,,,,,
+S120,24,,32.0,fast,observation grid,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,24,,32.0,fast,observation grid,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,24,,32.0,fast,observation grid,S-PCG,unassisted,endpoint,0.01,1,0,,,,,,,,,
+S120,24,,32.0,fast,observation grid,S-PCG,unassisted,endpoint,0.001,1,0,,,,,,,,,
+S120,24,,32.0,fast,observation grid,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,24,,32.0,fast,observation grid,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,32,,32.0,fast,observation grid,S-PCG,unassisted,path,0.01,1,0,,,,,,,,,
+S120,32,,32.0,fast,observation grid,S-PCG,unassisted,path,0.001,1,0,,,,,,,,,
+S120,32,,32.0,fast,observation grid,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,32,,32.0,fast,observation grid,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,32,,32.0,fast,observation grid,S-PCG,unassisted,endpoint,0.01,1,0,,,,,,,,,
+S120,32,,32.0,fast,observation grid,S-PCG,unassisted,endpoint,0.001,1,0,,,,,,,,,
+S120,32,,32.0,fast,observation grid,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,32,,32.0,fast,observation grid,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,7,,0.125,fast,accepted steps,S-PCG,unassisted,path,0.01,1,0,,,,,,,,,
+S120,7,,0.125,fast,accepted steps,S-PCG,unassisted,path,0.001,1,0,,,,,,,,,
+S120,7,,0.125,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,7,,0.125,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,7,,0.125,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,0,,,,,,,,,
+S120,7,,0.125,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,0,,,,,,,,,
+S120,7,,0.125,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,7,,0.125,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,7,,0.00390625,fast,accepted steps,S-PCG,unassisted,path,0.01,1,1,S-PCG_size7-opening_n7_c64_m1.25_t0.00390625_r0_f8db6341d,preobserver process high water,63.94564045900001,774.4375,64,64,64,64,774.4375
+S120,7,,0.00390625,fast,accepted steps,S-PCG,unassisted,path,0.001,1,1,S-PCG_size7-opening_n7_c64_m1.25_t0.00390625_r0_f8db6341d,preobserver process high water,63.94564045900001,774.4375,64,64,64,64,774.4375
+S120,7,,0.00390625,fast,accepted steps,S-PCG,unassisted,path,0.0001,1,1,S-PCG_size7-opening_n7_c64_m1.25_t0.00390625_r0_f8db6341d,preobserver process high water,63.94564045900001,774.4375,64,64,64,64,774.4375
+S120,7,,0.00390625,fast,accepted steps,S-PCG,unassisted,path,1e-05,1,1,S-PCG_size7-opening_n7_c64_m1.25_t0.00390625_r0_f8db6341d,preobserver process high water,63.94564045900001,774.4375,64,64,64,64,774.4375
+S120,7,,0.00390625,fast,accepted steps,S-PCG,unassisted,endpoint,0.01,1,1,S-PCG_size7-opening_n7_c64_m1.25_t0.00390625_r0_f8db6341d,preobserver process high water,63.94564045900001,774.4375,64,64,64,64,774.4375
+S120,7,,0.00390625,fast,accepted steps,S-PCG,unassisted,endpoint,0.001,1,1,S-PCG_size7-opening_n7_c64_m1.25_t0.00390625_r0_f8db6341d,preobserver process high water,63.94564045900001,774.4375,64,64,64,64,774.4375
+S120,7,,0.00390625,fast,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,1,S-PCG_size7-opening_n7_c64_m1.25_t0.00390625_r0_f8db6341d,preobserver process high water,63.94564045900001,774.4375,64,64,64,64,774.4375
+S120,7,,0.00390625,fast,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,1,S-PCG_size7-opening_n7_c64_m1.25_t0.00390625_r0_f8db6341d,preobserver process high water,63.94564045900001,774.4375,64,64,64,64,774.4375
+S120,12,,1,fast,observation grid,S-PCG,vacuum secant,path,0.01,1,0,,,,,,,,,
+S120,12,,1,fast,observation grid,S-PCG,vacuum secant,path,0.001,1,0,,,,,,,,,
+S120,12,,1,fast,observation grid,S-PCG,vacuum secant,path,0.0001,1,0,,,,,,,,,
+S120,12,,1,fast,observation grid,S-PCG,vacuum secant,path,1e-05,1,0,,,,,,,,,
+S120,12,,1,fast,observation grid,S-PCG,vacuum secant,endpoint,0.01,1,0,,,,,,,,,
+S120,12,,1,fast,observation grid,S-PCG,vacuum secant,endpoint,0.001,1,0,,,,,,,,,
+S120,12,,1,fast,observation grid,S-PCG,vacuum secant,endpoint,0.0001,1,0,,,,,,,,,
+S120,12,,1,fast,observation grid,S-PCG,vacuum secant,endpoint,1e-05,1,0,,,,,,,,,
+S120,6,,8,fast,observation grid,S-PCG,vacuum secant,path,0.01,1,0,,,,,,,,,
+S120,6,,8,fast,observation grid,S-PCG,vacuum secant,path,0.001,1,0,,,,,,,,,
+S120,6,,8,fast,observation grid,S-PCG,vacuum secant,path,0.0001,1,0,,,,,,,,,
+S120,6,,8,fast,observation grid,S-PCG,vacuum secant,path,1e-05,1,0,,,,,,,,,
+S120,6,,8,fast,observation grid,S-PCG,vacuum secant,endpoint,0.01,1,0,,,,,,,,,
+S120,6,,8,fast,observation grid,S-PCG,vacuum secant,endpoint,0.001,1,0,,,,,,,,,
+S120,6,,8,fast,observation grid,S-PCG,vacuum secant,endpoint,0.0001,1,0,,,,,,,,,
+S120,6,,8,fast,observation grid,S-PCG,vacuum secant,endpoint,1e-05,1,0,,,,,,,,,
+S120,8,,8,fast,observation grid,S-PCG,vacuum secant,path,0.01,1,0,,,,,,,,,
+S120,8,,8,fast,observation grid,S-PCG,vacuum secant,path,0.001,1,0,,,,,,,,,
+S120,8,,8,fast,observation grid,S-PCG,vacuum secant,path,0.0001,1,0,,,,,,,,,
+S120,8,,8,fast,observation grid,S-PCG,vacuum secant,path,1e-05,1,0,,,,,,,,,
+S120,8,,8,fast,observation grid,S-PCG,vacuum secant,endpoint,0.01,1,0,,,,,,,,,
+S120,8,,8,fast,observation grid,S-PCG,vacuum secant,endpoint,0.001,1,0,,,,,,,,,
+S120,8,,8,fast,observation grid,S-PCG,vacuum secant,endpoint,0.0001,1,0,,,,,,,,,
+S120,8,,8,fast,observation grid,S-PCG,vacuum secant,endpoint,1e-05,1,0,,,,,,,,,
+S120,3,,0.125,strict,accepted steps,S-PCG,unassisted,path,0.01,4,3,S-PCG_strict_n3_c4_m0.5_t0.125_r0_83c7f0619,preobserver process high water,1.9594316659999995,53.375,4,8,4,8,53.078125
+S120,3,,0.125,strict,accepted steps,S-PCG,unassisted,path,0.001,4,3,S-PCG_strict_n3_c4_m0.5_t0.125_r0_83c7f0619,preobserver process high water,1.9594316659999995,53.375,4,8,4,8,53.078125
+S120,3,,0.125,strict,accepted steps,S-PCG,unassisted,path,0.0001,4,3,S-PCG_strict_n3_c4_m0.5_t0.125_r0_83c7f0619,preobserver process high water,1.9594316659999995,53.375,4,8,4,8,53.078125
+S120,3,,0.125,strict,accepted steps,S-PCG,unassisted,path,1e-05,4,0,,,,,,,,,
+S120,3,,0.125,strict,accepted steps,S-PCG,unassisted,endpoint,0.01,4,3,S-PCG_strict_n3_c4_m0.5_t0.125_r0_83c7f0619,preobserver process high water,1.9594316659999995,53.375,4,8,4,8,53.078125
+S120,3,,0.125,strict,accepted steps,S-PCG,unassisted,endpoint,0.001,4,3,S-PCG_strict_n3_c4_m0.5_t0.125_r0_83c7f0619,preobserver process high water,1.9594316659999995,53.375,4,8,4,8,53.078125
+S120,3,,0.125,strict,accepted steps,S-PCG,unassisted,endpoint,0.0001,4,3,S-PCG_strict_n3_c4_m0.5_t0.125_r0_83c7f0619,preobserver process high water,1.9594316659999995,53.375,4,8,4,8,53.078125
+S120,3,,0.125,strict,accepted steps,S-PCG,unassisted,endpoint,1e-05,4,0,,,,,,,,,
+S120,4,,32,strict,accepted steps,S-PCG,unassisted,path,0.01,1,1,S-PCG_strict_n4_c16_m0.8_t32_r0_cfc756d98,preobserver process high water,33.330280667,57.671875,16,16,16,16,57.671875
+S120,4,,32,strict,accepted steps,S-PCG,unassisted,path,0.001,1,1,S-PCG_strict_n4_c16_m0.8_t32_r0_cfc756d98,preobserver process high water,33.330280667,57.671875,16,16,16,16,57.671875
+S120,4,,32,strict,accepted steps,S-PCG,unassisted,path,0.0001,1,1,S-PCG_strict_n4_c16_m0.8_t32_r0_cfc756d98,preobserver process high water,33.330280667,57.671875,16,16,16,16,57.671875
+S120,4,,32,strict,accepted steps,S-PCG,unassisted,path,1e-05,1,1,S-PCG_strict_n4_c16_m0.8_t32_r0_cfc756d98,preobserver process high water,33.330280667,57.671875,16,16,16,16,57.671875
+S120,4,,32,strict,accepted steps,S-PCG,unassisted,endpoint,0.01,1,1,S-PCG_strict_n4_c16_m0.8_t32_r0_cfc756d98,preobserver process high water,33.330280667,57.671875,16,16,16,16,57.671875
+S120,4,,32,strict,accepted steps,S-PCG,unassisted,endpoint,0.001,1,1,S-PCG_strict_n4_c16_m0.8_t32_r0_cfc756d98,preobserver process high water,33.330280667,57.671875,16,16,16,16,57.671875
+S120,4,,32,strict,accepted steps,S-PCG,unassisted,endpoint,0.0001,1,1,S-PCG_strict_n4_c16_m0.8_t32_r0_cfc756d98,preobserver process high water,33.330280667,57.671875,16,16,16,16,57.671875
+S120,4,,32,strict,accepted steps,S-PCG,unassisted,endpoint,1e-05,1,1,S-PCG_strict_n4_c16_m0.8_t32_r0_cfc756d98,preobserver process high water,33.330280667,57.671875,16,16,16,16,57.671875
+S120,6,,0.125,fast,observation grid,S-PCG,unassisted,path,0.01,1,0,,,,,,,,,
+S120,6,,0.125,fast,observation grid,S-PCG,unassisted,path,0.001,1,0,,,,,,,,,
+S120,6,,0.125,fast,observation grid,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,6,,0.125,fast,observation grid,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,6,,0.125,fast,observation grid,S-PCG,unassisted,endpoint,0.01,1,0,,,,,,,,,
+S120,6,,0.125,fast,observation grid,S-PCG,unassisted,endpoint,0.001,1,0,,,,,,,,,
+S120,6,,0.125,fast,observation grid,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,6,,0.125,fast,observation grid,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+S120,6,,1,fast,observation grid,S-PCG,unassisted,path,0.01,1,0,,,,,,,,,
+S120,6,,1,fast,observation grid,S-PCG,unassisted,path,0.001,1,0,,,,,,,,,
+S120,6,,1,fast,observation grid,S-PCG,unassisted,path,0.0001,1,0,,,,,,,,,
+S120,6,,1,fast,observation grid,S-PCG,unassisted,path,1e-05,1,0,,,,,,,,,
+S120,6,,1,fast,observation grid,S-PCG,unassisted,endpoint,0.01,1,0,,,,,,,,,
+S120,6,,1,fast,observation grid,S-PCG,unassisted,endpoint,0.001,1,0,,,,,,,,,
+S120,6,,1,fast,observation grid,S-PCG,unassisted,endpoint,0.0001,1,0,,,,,,,,,
+S120,6,,1,fast,observation grid,S-PCG,unassisted,endpoint,1e-05,1,0,,,,,,,,,
+pump,4,,16.0,strict,accepted steps,S-II-P,Gaussian assisted,path,0.01,7,5,strict-S-II-P-4-16-0.001-lazy-0.035.strict.gz,unavailable,7.4356725,,,16,,16,
+pump,4,,16.0,strict,accepted steps,S-II-P,Gaussian assisted,path,0.001,7,5,strict-S-II-P-4-16-0.001-lazy-0.035.strict.gz,unavailable,7.4356725,,,16,,16,
+pump,4,,16.0,strict,accepted steps,S-II-P,Gaussian assisted,path,0.0001,7,5,strict-S-II-P-4-16-0.001-lazy-0.035.strict.gz,unavailable,7.4356725,,,16,,16,
+pump,4,,16.0,strict,accepted steps,S-II-P,Gaussian assisted,path,1e-05,7,5,strict-S-II-P-4-16-0.001-lazy-0.035.strict.gz,unavailable,7.4356725,,,16,,16,
+pump,4,,16.0,strict,accepted steps,S-II-P,Gaussian assisted,endpoint,0.01,7,5,strict-S-II-P-4-16-0.001-lazy-0.035.strict.gz,unavailable,7.4356725,,,16,,16,
+pump,4,,16.0,strict,accepted steps,S-II-P,Gaussian assisted,endpoint,0.001,7,5,strict-S-II-P-4-16-0.001-lazy-0.035.strict.gz,unavailable,7.4356725,,,16,,16,
+pump,4,,16.0,strict,accepted steps,S-II-P,Gaussian assisted,endpoint,0.0001,7,5,strict-S-II-P-4-16-0.001-lazy-0.035.strict.gz,unavailable,7.4356725,,,16,,16,
+pump,4,,16.0,strict,accepted steps,S-II-P,Gaussian assisted,endpoint,1e-05,7,5,strict-S-II-P-4-16-0.001-lazy-0.035.strict.gz,unavailable,7.4356725,,,16,,16,
+pump,4,,2.0,strict,accepted steps,S-II-P,Gaussian assisted,path,0.01,5,5,strict-S-II-P-4-2-0.0001-absent-0.055.strict.gz,unavailable,7.233775333,,,16,,16,
+pump,4,,2.0,strict,accepted steps,S-II-P,Gaussian assisted,path,0.001,5,5,strict-S-II-P-4-2-0.0001-absent-0.055.strict.gz,unavailable,7.233775333,,,16,,16,
+pump,4,,2.0,strict,accepted steps,S-II-P,Gaussian assisted,path,0.0001,5,5,strict-S-II-P-4-2-0.0001-absent-0.055.strict.gz,unavailable,7.233775333,,,16,,16,
+pump,4,,2.0,strict,accepted steps,S-II-P,Gaussian assisted,path,1e-05,5,0,,,,,,,,,
+pump,4,,2.0,strict,accepted steps,S-II-P,Gaussian assisted,endpoint,0.01,5,5,strict-S-II-P-4-2-0.0001-absent-0.055.strict.gz,unavailable,7.233775333,,,16,,16,
+pump,4,,2.0,strict,accepted steps,S-II-P,Gaussian assisted,endpoint,0.001,5,5,strict-S-II-P-4-2-0.0001-absent-0.055.strict.gz,unavailable,7.233775333,,,16,,16,
+pump,4,,2.0,strict,accepted steps,S-II-P,Gaussian assisted,endpoint,0.0001,5,5,strict-S-II-P-4-2-0.0001-absent-0.055.strict.gz,unavailable,7.233775333,,,16,,16,
+pump,4,,2.0,strict,accepted steps,S-II-P,Gaussian assisted,endpoint,1e-05,5,5,strict-S-II-P-4-2-0.0001-absent-0.055.strict.gz,unavailable,7.233775333,,,16,,16,
+pump,6,,1.0,strict,accepted steps,S-II-P,Gaussian assisted,path,0.01,1,1,strict-S-II-P-6-1-0.001-absent-0.055.strict.gz,unavailable,25.2947025,,,64,,64,
+pump,6,,1.0,strict,accepted steps,S-II-P,Gaussian assisted,path,0.001,1,1,strict-S-II-P-6-1-0.001-absent-0.055.strict.gz,unavailable,25.2947025,,,64,,64,
+pump,6,,1.0,strict,accepted steps,S-II-P,Gaussian assisted,path,0.0001,1,1,strict-S-II-P-6-1-0.001-absent-0.055.strict.gz,unavailable,25.2947025,,,64,,64,
+pump,6,,1.0,strict,accepted steps,S-II-P,Gaussian assisted,path,1e-05,1,0,,,,,,,,,
+pump,6,,1.0,strict,accepted steps,S-II-P,Gaussian assisted,endpoint,0.01,1,1,strict-S-II-P-6-1-0.001-absent-0.055.strict.gz,unavailable,25.2947025,,,64,,64,
+pump,6,,1.0,strict,accepted steps,S-II-P,Gaussian assisted,endpoint,0.001,1,1,strict-S-II-P-6-1-0.001-absent-0.055.strict.gz,unavailable,25.2947025,,,64,,64,
+pump,6,,1.0,strict,accepted steps,S-II-P,Gaussian assisted,endpoint,0.0001,1,1,strict-S-II-P-6-1-0.001-absent-0.055.strict.gz,unavailable,25.2947025,,,64,,64,
+pump,6,,1.0,strict,accepted steps,S-II-P,Gaussian assisted,endpoint,1e-05,1,0,,,,,,,,,
+pump,4,,16.0,strict,accepted steps,S-PCG,Gaussian assisted,path,0.01,7,5,strict-S-PCG-4-16-0.001-lazy-0.035.strict.gz,unavailable,7.4450115,,,16,,16,
+pump,4,,16.0,strict,accepted steps,S-PCG,Gaussian assisted,path,0.001,7,5,strict-S-PCG-4-16-0.001-lazy-0.035.strict.gz,unavailable,7.4450115,,,16,,16,
+pump,4,,16.0,strict,accepted steps,S-PCG,Gaussian assisted,path,0.0001,7,5,strict-S-PCG-4-16-0.001-lazy-0.035.strict.gz,unavailable,7.4450115,,,16,,16,
+pump,4,,16.0,strict,accepted steps,S-PCG,Gaussian assisted,path,1e-05,7,5,strict-S-PCG-4-16-0.001-lazy-0.035.strict.gz,unavailable,7.4450115,,,16,,16,
+pump,4,,16.0,strict,accepted steps,S-PCG,Gaussian assisted,endpoint,0.01,7,5,strict-S-PCG-4-16-0.001-lazy-0.035.strict.gz,unavailable,7.4450115,,,16,,16,
+pump,4,,16.0,strict,accepted steps,S-PCG,Gaussian assisted,endpoint,0.001,7,5,strict-S-PCG-4-16-0.001-lazy-0.035.strict.gz,unavailable,7.4450115,,,16,,16,
+pump,4,,16.0,strict,accepted steps,S-PCG,Gaussian assisted,endpoint,0.0001,7,5,strict-S-PCG-4-16-0.001-lazy-0.035.strict.gz,unavailable,7.4450115,,,16,,16,
+pump,4,,16.0,strict,accepted steps,S-PCG,Gaussian assisted,endpoint,1e-05,7,5,strict-S-PCG-4-16-0.001-lazy-0.035.strict.gz,unavailable,7.4450115,,,16,,16,
+pump,4,,2.0,strict,accepted steps,S-PCG,Gaussian assisted,path,0.01,5,5,strict-S-PCG-4-2-0.0001-absent-0.055.strict.gz,unavailable,7.529506166999999,,,16,,16,
+pump,4,,2.0,strict,accepted steps,S-PCG,Gaussian assisted,path,0.001,5,5,strict-S-PCG-4-2-0.0001-absent-0.055.strict.gz,unavailable,7.529506166999999,,,16,,16,
+pump,4,,2.0,strict,accepted steps,S-PCG,Gaussian assisted,path,0.0001,5,5,strict-S-PCG-4-2-0.0001-absent-0.055.strict.gz,unavailable,7.529506166999999,,,16,,16,
+pump,4,,2.0,strict,accepted steps,S-PCG,Gaussian assisted,path,1e-05,5,0,,,,,,,,,
+pump,4,,2.0,strict,accepted steps,S-PCG,Gaussian assisted,endpoint,0.01,5,5,strict-S-PCG-4-2-0.0001-absent-0.055.strict.gz,unavailable,7.529506166999999,,,16,,16,
+pump,4,,2.0,strict,accepted steps,S-PCG,Gaussian assisted,endpoint,0.001,5,5,strict-S-PCG-4-2-0.0001-absent-0.055.strict.gz,unavailable,7.529506166999999,,,16,,16,
+pump,4,,2.0,strict,accepted steps,S-PCG,Gaussian assisted,endpoint,0.0001,5,5,strict-S-PCG-4-2-0.0001-absent-0.055.strict.gz,unavailable,7.529506166999999,,,16,,16,
+pump,4,,2.0,strict,accepted steps,S-PCG,Gaussian assisted,endpoint,1e-05,5,5,strict-S-PCG-4-2-0.0001-absent-0.055.strict.gz,unavailable,7.529506166999999,,,16,,16,
+pump,6,,1.0,strict,accepted steps,S-PCG,Gaussian assisted,path,0.01,1,1,strict-S-PCG-6-1-0.001-absent-0.055.strict.gz,unavailable,25.806123583999998,,,64,,64,
+pump,6,,1.0,strict,accepted steps,S-PCG,Gaussian assisted,path,0.001,1,1,strict-S-PCG-6-1-0.001-absent-0.055.strict.gz,unavailable,25.806123583999998,,,64,,64,
+pump,6,,1.0,strict,accepted steps,S-PCG,Gaussian assisted,path,0.0001,1,1,strict-S-PCG-6-1-0.001-absent-0.055.strict.gz,unavailable,25.806123583999998,,,64,,64,
+pump,6,,1.0,strict,accepted steps,S-PCG,Gaussian assisted,path,1e-05,1,0,,,,,,,,,
+pump,6,,1.0,strict,accepted steps,S-PCG,Gaussian assisted,endpoint,0.01,1,1,strict-S-PCG-6-1-0.001-absent-0.055.strict.gz,unavailable,25.806123583999998,,,64,,64,
+pump,6,,1.0,strict,accepted steps,S-PCG,Gaussian assisted,endpoint,0.001,1,1,strict-S-PCG-6-1-0.001-absent-0.055.strict.gz,unavailable,25.806123583999998,,,64,,64,
+pump,6,,1.0,strict,accepted steps,S-PCG,Gaussian assisted,endpoint,0.0001,1,1,strict-S-PCG-6-1-0.001-absent-0.055.strict.gz,unavailable,25.806123583999998,,,64,,64,
+pump,6,,1.0,strict,accepted steps,S-PCG,Gaussian assisted,endpoint,1e-05,1,0,,,,,,,,,

@@ -1,0 +1,1057 @@
+n,alpha,t,tolerance,necessary_rank,sufficient_rank,source
+6,0.15,0.0,0.01,2,2,spcg_galerkin_scaling
+6,0.15,0.0,0.001,2,2,spcg_galerkin_scaling
+6,0.15,0.0,0.0001,2,2,spcg_galerkin_scaling
+6,0.15,0.2,0.01,2,2,spcg_galerkin_scaling
+6,0.15,0.2,0.001,6,6,spcg_galerkin_scaling
+6,0.15,0.2,0.0001,6,6,spcg_galerkin_scaling
+6,0.15,0.5,0.01,4,4,spcg_galerkin_scaling
+6,0.15,0.5,0.001,6,6,spcg_galerkin_scaling
+6,0.15,0.5,0.0001,8,8,spcg_galerkin_scaling
+6,0.15,1.0,0.01,5,5,spcg_galerkin_scaling
+6,0.15,1.0,0.001,8,8,spcg_galerkin_scaling
+6,0.15,1.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.15,2.0,0.01,6,6,spcg_galerkin_scaling
+6,0.15,2.0,0.001,8,8,spcg_galerkin_scaling
+6,0.15,2.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.15,4.0,0.01,6,6,spcg_galerkin_scaling
+6,0.15,4.0,0.001,8,8,spcg_galerkin_scaling
+6,0.15,4.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.15,6.0,0.01,6,6,spcg_galerkin_scaling
+6,0.15,6.0,0.001,8,8,spcg_galerkin_scaling
+6,0.15,6.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.15,8.0,0.01,6,6,spcg_galerkin_scaling
+6,0.15,8.0,0.001,8,8,spcg_galerkin_scaling
+6,0.15,8.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.15,16.0,0.01,6,6,spcg_galerkin_scaling
+6,0.15,16.0,0.001,8,8,spcg_galerkin_scaling
+6,0.15,16.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.15,32.0,0.01,6,6,spcg_galerkin_scaling
+6,0.15,32.0,0.001,8,8,spcg_galerkin_scaling
+6,0.15,32.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.15,64.0,0.01,6,6,spcg_galerkin_scaling
+6,0.15,64.0,0.001,8,8,spcg_galerkin_scaling
+6,0.15,64.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.15,128.0,0.01,6,6,spcg_galerkin_scaling
+6,0.15,128.0,0.001,8,8,spcg_galerkin_scaling
+6,0.15,128.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.3,0.0,0.01,2,2,spcg_galerkin_scaling
+6,0.3,0.0,0.001,2,2,spcg_galerkin_scaling
+6,0.3,0.0,0.0001,2,2,spcg_galerkin_scaling
+6,0.3,0.2,0.01,2,2,spcg_galerkin_scaling
+6,0.3,0.2,0.001,6,6,spcg_galerkin_scaling
+6,0.3,0.2,0.0001,8,8,spcg_galerkin_scaling
+6,0.3,0.5,0.01,2,2,spcg_galerkin_scaling
+6,0.3,0.5,0.001,8,8,spcg_galerkin_scaling
+6,0.3,0.5,0.0001,8,8,spcg_galerkin_scaling
+6,0.3,1.0,0.01,5,5,spcg_galerkin_scaling
+6,0.3,1.0,0.001,8,8,spcg_galerkin_scaling
+6,0.3,1.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.3,2.0,0.01,7,7,spcg_galerkin_scaling
+6,0.3,2.0,0.001,8,8,spcg_galerkin_scaling
+6,0.3,2.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.3,4.0,0.01,7,7,spcg_galerkin_scaling
+6,0.3,4.0,0.001,8,8,spcg_galerkin_scaling
+6,0.3,4.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.3,6.0,0.01,7,7,spcg_galerkin_scaling
+6,0.3,6.0,0.001,8,8,spcg_galerkin_scaling
+6,0.3,6.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.3,8.0,0.01,7,7,spcg_galerkin_scaling
+6,0.3,8.0,0.001,8,8,spcg_galerkin_scaling
+6,0.3,8.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.3,16.0,0.01,7,7,spcg_galerkin_scaling
+6,0.3,16.0,0.001,8,8,spcg_galerkin_scaling
+6,0.3,16.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.3,32.0,0.01,7,7,spcg_galerkin_scaling
+6,0.3,32.0,0.001,8,8,spcg_galerkin_scaling
+6,0.3,32.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.3,64.0,0.01,7,7,spcg_galerkin_scaling
+6,0.3,64.0,0.001,8,8,spcg_galerkin_scaling
+6,0.3,64.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.3,128.0,0.01,7,7,spcg_galerkin_scaling
+6,0.3,128.0,0.001,8,8,spcg_galerkin_scaling
+6,0.3,128.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.8,0.0,0.01,2,2,spcg_galerkin_scaling
+6,0.8,0.0,0.001,2,2,spcg_galerkin_scaling
+6,0.8,0.0,0.0001,2,2,spcg_galerkin_scaling
+6,0.8,0.2,0.01,2,2,spcg_galerkin_scaling
+6,0.8,0.2,0.001,5,5,spcg_galerkin_scaling
+6,0.8,0.2,0.0001,8,8,spcg_galerkin_scaling
+6,0.8,0.5,0.01,2,3,spcg_galerkin_scaling
+6,0.8,0.5,0.001,8,8,spcg_galerkin_scaling
+6,0.8,0.5,0.0001,8,8,spcg_galerkin_scaling
+6,0.8,1.0,0.01,4,4,spcg_galerkin_scaling
+6,0.8,1.0,0.001,8,8,spcg_galerkin_scaling
+6,0.8,1.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.8,2.0,0.01,6,6,spcg_galerkin_scaling
+6,0.8,2.0,0.001,8,8,spcg_galerkin_scaling
+6,0.8,2.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.8,4.0,0.01,6,6,spcg_galerkin_scaling
+6,0.8,4.0,0.001,8,8,spcg_galerkin_scaling
+6,0.8,4.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.8,6.0,0.01,6,6,spcg_galerkin_scaling
+6,0.8,6.0,0.001,8,8,spcg_galerkin_scaling
+6,0.8,6.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.8,8.0,0.01,6,6,spcg_galerkin_scaling
+6,0.8,8.0,0.001,8,8,spcg_galerkin_scaling
+6,0.8,8.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.8,16.0,0.01,6,6,spcg_galerkin_scaling
+6,0.8,16.0,0.001,8,8,spcg_galerkin_scaling
+6,0.8,16.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.8,32.0,0.01,6,6,spcg_galerkin_scaling
+6,0.8,32.0,0.001,8,8,spcg_galerkin_scaling
+6,0.8,32.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.8,64.0,0.01,6,6,spcg_galerkin_scaling
+6,0.8,64.0,0.001,8,8,spcg_galerkin_scaling
+6,0.8,64.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.8,128.0,0.01,6,6,spcg_galerkin_scaling
+6,0.8,128.0,0.001,8,8,spcg_galerkin_scaling
+6,0.8,128.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.44,0.0,0.01,2,2,spcg_galerkin_scaling
+6,0.44,0.0,0.001,2,2,spcg_galerkin_scaling
+6,0.44,0.0,0.0001,2,2,spcg_galerkin_scaling
+6,0.44,0.2,0.01,2,2,spcg_galerkin_scaling
+6,0.44,0.2,0.001,5,5,spcg_galerkin_scaling
+6,0.44,0.2,0.0001,6,6,spcg_galerkin_scaling
+6,0.44,0.5,0.01,2,3,spcg_galerkin_scaling
+6,0.44,0.5,0.001,8,8,spcg_galerkin_scaling
+6,0.44,0.5,0.0001,8,8,spcg_galerkin_scaling
+6,0.44,1.0,0.01,6,6,spcg_galerkin_scaling
+6,0.44,1.0,0.001,8,8,spcg_galerkin_scaling
+6,0.44,1.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.44,2.0,0.01,7,7,spcg_galerkin_scaling
+6,0.44,2.0,0.001,8,8,spcg_galerkin_scaling
+6,0.44,2.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.44,4.0,0.01,7,7,spcg_galerkin_scaling
+6,0.44,4.0,0.001,8,8,spcg_galerkin_scaling
+6,0.44,4.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.44,6.0,0.01,7,7,spcg_galerkin_scaling
+6,0.44,6.0,0.001,8,8,spcg_galerkin_scaling
+6,0.44,6.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.44,8.0,0.01,7,7,spcg_galerkin_scaling
+6,0.44,8.0,0.001,8,8,spcg_galerkin_scaling
+6,0.44,8.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.44,16.0,0.01,7,7,spcg_galerkin_scaling
+6,0.44,16.0,0.001,8,8,spcg_galerkin_scaling
+6,0.44,16.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.44,32.0,0.01,7,7,spcg_galerkin_scaling
+6,0.44,32.0,0.001,8,8,spcg_galerkin_scaling
+6,0.44,32.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.44,64.0,0.01,7,7,spcg_galerkin_scaling
+6,0.44,64.0,0.001,8,8,spcg_galerkin_scaling
+6,0.44,64.0,0.0001,8,8,spcg_galerkin_scaling
+6,0.44,128.0,0.01,7,7,spcg_galerkin_scaling
+6,0.44,128.0,0.001,8,8,spcg_galerkin_scaling
+6,0.44,128.0,0.0001,8,8,spcg_galerkin_scaling
+8,0.15,0.0,0.01,2,2,spcg_galerkin_scaling
+8,0.15,0.0,0.001,2,2,spcg_galerkin_scaling
+8,0.15,0.0,0.0001,2,2,spcg_galerkin_scaling
+8,0.15,0.2,0.01,2,2,spcg_galerkin_scaling
+8,0.15,0.2,0.001,6,6,spcg_galerkin_scaling
+8,0.15,0.2,0.0001,6,8,spcg_galerkin_scaling
+8,0.15,0.5,0.01,5,6,spcg_galerkin_scaling
+8,0.15,0.5,0.001,6,6,spcg_galerkin_scaling
+8,0.15,0.5,0.0001,11,11,spcg_galerkin_scaling
+8,0.15,1.0,0.01,6,6,spcg_galerkin_scaling
+8,0.15,1.0,0.001,10,10,spcg_galerkin_scaling
+8,0.15,1.0,0.0001,12,12,spcg_galerkin_scaling
+8,0.15,2.0,0.01,8,8,spcg_galerkin_scaling
+8,0.15,2.0,0.001,10,10,spcg_galerkin_scaling
+8,0.15,2.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.15,4.0,0.01,8,8,spcg_galerkin_scaling
+8,0.15,4.0,0.001,10,10,spcg_galerkin_scaling
+8,0.15,4.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.15,6.0,0.01,8,8,spcg_galerkin_scaling
+8,0.15,6.0,0.001,10,10,spcg_galerkin_scaling
+8,0.15,6.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.15,8.0,0.01,7,8,spcg_galerkin_scaling
+8,0.15,8.0,0.001,10,10,spcg_galerkin_scaling
+8,0.15,8.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.15,16.0,0.01,7,8,spcg_galerkin_scaling
+8,0.15,16.0,0.001,10,10,spcg_galerkin_scaling
+8,0.15,16.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.15,32.0,0.01,7,8,spcg_galerkin_scaling
+8,0.15,32.0,0.001,10,10,spcg_galerkin_scaling
+8,0.15,32.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.15,64.0,0.01,7,8,spcg_galerkin_scaling
+8,0.15,64.0,0.001,10,10,spcg_galerkin_scaling
+8,0.15,64.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.15,128.0,0.01,7,8,spcg_galerkin_scaling
+8,0.15,128.0,0.001,10,10,spcg_galerkin_scaling
+8,0.15,128.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.3,0.0,0.01,2,2,spcg_galerkin_scaling
+8,0.3,0.0,0.001,2,2,spcg_galerkin_scaling
+8,0.3,0.0,0.0001,2,2,spcg_galerkin_scaling
+8,0.3,0.2,0.01,2,2,spcg_galerkin_scaling
+8,0.3,0.2,0.001,6,6,spcg_galerkin_scaling
+8,0.3,0.2,0.0001,10,10,spcg_galerkin_scaling
+8,0.3,0.5,0.01,2,4,spcg_galerkin_scaling
+8,0.3,0.5,0.001,10,10,spcg_galerkin_scaling
+8,0.3,0.5,0.0001,10,10,spcg_galerkin_scaling
+8,0.3,1.0,0.01,8,8,spcg_galerkin_scaling
+8,0.3,1.0,0.001,10,10,spcg_galerkin_scaling
+8,0.3,1.0,0.0001,12,12,spcg_galerkin_scaling
+8,0.3,2.0,0.01,9,9,spcg_galerkin_scaling
+8,0.3,2.0,0.001,10,10,spcg_galerkin_scaling
+8,0.3,2.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.3,4.0,0.01,8,8,spcg_galerkin_scaling
+8,0.3,4.0,0.001,11,11,spcg_galerkin_scaling
+8,0.3,4.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.3,6.0,0.01,8,8,spcg_galerkin_scaling
+8,0.3,6.0,0.001,12,12,spcg_galerkin_scaling
+8,0.3,6.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.3,8.0,0.01,8,8,spcg_galerkin_scaling
+8,0.3,8.0,0.001,12,12,spcg_galerkin_scaling
+8,0.3,8.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.3,16.0,0.01,8,8,spcg_galerkin_scaling
+8,0.3,16.0,0.001,12,12,spcg_galerkin_scaling
+8,0.3,16.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.3,32.0,0.01,8,8,spcg_galerkin_scaling
+8,0.3,32.0,0.001,12,12,spcg_galerkin_scaling
+8,0.3,32.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.3,64.0,0.01,8,8,spcg_galerkin_scaling
+8,0.3,64.0,0.001,12,12,spcg_galerkin_scaling
+8,0.3,64.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.3,128.0,0.01,8,8,spcg_galerkin_scaling
+8,0.3,128.0,0.001,12,12,spcg_galerkin_scaling
+8,0.3,128.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.8,0.0,0.01,2,2,spcg_galerkin_scaling
+8,0.8,0.0,0.001,2,2,spcg_galerkin_scaling
+8,0.8,0.0,0.0001,2,2,spcg_galerkin_scaling
+8,0.8,0.2,0.01,2,2,spcg_galerkin_scaling
+8,0.8,0.2,0.001,5,6,spcg_galerkin_scaling
+8,0.8,0.2,0.0001,10,10,spcg_galerkin_scaling
+8,0.8,0.5,0.01,2,4,spcg_galerkin_scaling
+8,0.8,0.5,0.001,8,8,spcg_galerkin_scaling
+8,0.8,0.5,0.0001,10,10,spcg_galerkin_scaling
+8,0.8,1.0,0.01,5,6,spcg_galerkin_scaling
+8,0.8,1.0,0.001,10,10,spcg_galerkin_scaling
+8,0.8,1.0,0.0001,12,12,spcg_galerkin_scaling
+8,0.8,2.0,0.01,6,6,spcg_galerkin_scaling
+8,0.8,2.0,0.001,10,10,spcg_galerkin_scaling
+8,0.8,2.0,0.0001,12,12,spcg_galerkin_scaling
+8,0.8,4.0,0.01,6,7,spcg_galerkin_scaling
+8,0.8,4.0,0.001,11,11,spcg_galerkin_scaling
+8,0.8,4.0,0.0001,13,13,spcg_galerkin_scaling
+8,0.8,6.0,0.01,6,8,spcg_galerkin_scaling
+8,0.8,6.0,0.001,11,11,spcg_galerkin_scaling
+8,0.8,6.0,0.0001,13,13,spcg_galerkin_scaling
+8,0.8,8.0,0.01,6,8,spcg_galerkin_scaling
+8,0.8,8.0,0.001,11,11,spcg_galerkin_scaling
+8,0.8,8.0,0.0001,13,13,spcg_galerkin_scaling
+8,0.8,16.0,0.01,7,8,spcg_galerkin_scaling
+8,0.8,16.0,0.001,11,11,spcg_galerkin_scaling
+8,0.8,16.0,0.0001,13,13,spcg_galerkin_scaling
+8,0.8,32.0,0.01,7,8,spcg_galerkin_scaling
+8,0.8,32.0,0.001,11,11,spcg_galerkin_scaling
+8,0.8,32.0,0.0001,13,13,spcg_galerkin_scaling
+8,0.8,64.0,0.01,7,8,spcg_galerkin_scaling
+8,0.8,64.0,0.001,11,11,spcg_galerkin_scaling
+8,0.8,64.0,0.0001,13,13,spcg_galerkin_scaling
+8,0.8,128.0,0.01,7,8,spcg_galerkin_scaling
+8,0.8,128.0,0.001,11,11,spcg_galerkin_scaling
+8,0.8,128.0,0.0001,13,13,spcg_galerkin_scaling
+8,0.44,0.0,0.01,2,2,spcg_galerkin_scaling
+8,0.44,0.0,0.001,2,2,spcg_galerkin_scaling
+8,0.44,0.0,0.0001,2,2,spcg_galerkin_scaling
+8,0.44,0.2,0.01,2,2,spcg_galerkin_scaling
+8,0.44,0.2,0.001,8,8,spcg_galerkin_scaling
+8,0.44,0.2,0.0001,10,10,spcg_galerkin_scaling
+8,0.44,0.5,0.01,2,4,spcg_galerkin_scaling
+8,0.44,0.5,0.001,10,10,spcg_galerkin_scaling
+8,0.44,0.5,0.0001,10,10,spcg_galerkin_scaling
+8,0.44,1.0,0.01,6,8,spcg_galerkin_scaling
+8,0.44,1.0,0.001,10,10,spcg_galerkin_scaling
+8,0.44,1.0,0.0001,12,12,spcg_galerkin_scaling
+8,0.44,2.0,0.01,8,8,spcg_galerkin_scaling
+8,0.44,2.0,0.001,11,11,spcg_galerkin_scaling
+8,0.44,2.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.44,4.0,0.01,8,8,spcg_galerkin_scaling
+8,0.44,4.0,0.001,12,12,spcg_galerkin_scaling
+8,0.44,4.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.44,6.0,0.01,8,8,spcg_galerkin_scaling
+8,0.44,6.0,0.001,12,12,spcg_galerkin_scaling
+8,0.44,6.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.44,8.0,0.01,8,8,spcg_galerkin_scaling
+8,0.44,8.0,0.001,12,12,spcg_galerkin_scaling
+8,0.44,8.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.44,16.0,0.01,8,8,spcg_galerkin_scaling
+8,0.44,16.0,0.001,12,12,spcg_galerkin_scaling
+8,0.44,16.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.44,32.0,0.01,8,8,spcg_galerkin_scaling
+8,0.44,32.0,0.001,12,12,spcg_galerkin_scaling
+8,0.44,32.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.44,64.0,0.01,8,8,spcg_galerkin_scaling
+8,0.44,64.0,0.001,12,12,spcg_galerkin_scaling
+8,0.44,64.0,0.0001,14,14,spcg_galerkin_scaling
+8,0.44,128.0,0.01,8,8,spcg_galerkin_scaling
+8,0.44,128.0,0.001,12,12,spcg_galerkin_scaling
+8,0.44,128.0,0.0001,14,14,spcg_galerkin_scaling
+10,0.15,0.0,0.01,2,2,spcg_galerkin_scaling
+10,0.15,0.0,0.001,2,2,spcg_galerkin_scaling
+10,0.15,0.0,0.0001,2,2,spcg_galerkin_scaling
+10,0.15,0.2,0.01,2,2,spcg_galerkin_scaling
+10,0.15,0.2,0.001,6,6,spcg_galerkin_scaling
+10,0.15,0.2,0.0001,6,8,spcg_galerkin_scaling
+10,0.15,0.5,0.01,5,6,spcg_galerkin_scaling
+10,0.15,0.5,0.001,6,8,spcg_galerkin_scaling
+10,0.15,0.5,0.0001,11,12,spcg_galerkin_scaling
+10,0.15,1.0,0.01,6,6,spcg_galerkin_scaling
+10,0.15,1.0,0.001,10,10,spcg_galerkin_scaling
+10,0.15,1.0,0.0001,16,16,spcg_galerkin_scaling
+10,0.15,2.0,0.01,9,10,spcg_galerkin_scaling
+10,0.15,2.0,0.001,12,13,spcg_galerkin_scaling
+10,0.15,2.0,0.0001,21,21,spcg_galerkin_scaling
+10,0.15,4.0,0.01,10,10,spcg_galerkin_scaling
+10,0.15,4.0,0.001,12,14,spcg_galerkin_scaling
+10,0.15,4.0,0.0001,23,23,spcg_galerkin_scaling
+10,0.15,6.0,0.01,9,10,spcg_galerkin_scaling
+10,0.15,6.0,0.001,12,14,spcg_galerkin_scaling
+10,0.15,6.0,0.0001,24,24,spcg_galerkin_scaling
+10,0.15,8.0,0.01,8,9,spcg_galerkin_scaling
+10,0.15,8.0,0.001,13,14,spcg_galerkin_scaling
+10,0.15,8.0,0.0001,24,24,spcg_galerkin_scaling
+10,0.15,16.0,0.01,8,8,spcg_galerkin_scaling
+10,0.15,16.0,0.001,14,14,spcg_galerkin_scaling
+10,0.15,16.0,0.0001,24,24,spcg_galerkin_scaling
+10,0.15,32.0,0.01,8,8,spcg_galerkin_scaling
+10,0.15,32.0,0.001,14,14,spcg_galerkin_scaling
+10,0.15,32.0,0.0001,24,24,spcg_galerkin_scaling
+10,0.15,64.0,0.01,8,8,spcg_galerkin_scaling
+10,0.15,64.0,0.001,14,14,spcg_galerkin_scaling
+10,0.15,64.0,0.0001,24,24,spcg_galerkin_scaling
+10,0.15,128.0,0.01,8,8,spcg_galerkin_scaling
+10,0.15,128.0,0.001,14,14,spcg_galerkin_scaling
+10,0.15,128.0,0.0001,24,24,spcg_galerkin_scaling
+10,0.3,0.0,0.01,2,2,spcg_galerkin_scaling
+10,0.3,0.0,0.001,2,2,spcg_galerkin_scaling
+10,0.3,0.0,0.0001,2,2,spcg_galerkin_scaling
+10,0.3,0.2,0.01,2,2,spcg_galerkin_scaling
+10,0.3,0.2,0.001,6,6,spcg_galerkin_scaling
+10,0.3,0.2,0.0001,10,10,spcg_galerkin_scaling
+10,0.3,0.5,0.01,2,4,spcg_galerkin_scaling
+10,0.3,0.5,0.001,10,10,spcg_galerkin_scaling
+10,0.3,0.5,0.0001,10,12,spcg_galerkin_scaling
+10,0.3,1.0,0.01,8,10,spcg_galerkin_scaling
+10,0.3,1.0,0.001,10,10,spcg_galerkin_scaling
+10,0.3,1.0,0.0001,22,22,spcg_galerkin_scaling
+10,0.3,2.0,0.01,10,10,spcg_galerkin_scaling
+10,0.3,2.0,0.001,12,14,spcg_galerkin_scaling
+10,0.3,2.0,0.0001,25,25,spcg_galerkin_scaling
+10,0.3,4.0,0.01,10,10,spcg_galerkin_scaling
+10,0.3,4.0,0.001,15,16,spcg_galerkin_scaling
+10,0.3,4.0,0.0001,25,25,spcg_galerkin_scaling
+10,0.3,6.0,0.01,9,10,spcg_galerkin_scaling
+10,0.3,6.0,0.001,16,16,spcg_galerkin_scaling
+10,0.3,6.0,0.0001,26,26,spcg_galerkin_scaling
+10,0.3,8.0,0.01,9,10,spcg_galerkin_scaling
+10,0.3,8.0,0.001,16,16,spcg_galerkin_scaling
+10,0.3,8.0,0.0001,26,26,spcg_galerkin_scaling
+10,0.3,16.0,0.01,8,10,spcg_galerkin_scaling
+10,0.3,16.0,0.001,16,16,spcg_galerkin_scaling
+10,0.3,16.0,0.0001,26,26,spcg_galerkin_scaling
+10,0.3,32.0,0.01,8,10,spcg_galerkin_scaling
+10,0.3,32.0,0.001,16,16,spcg_galerkin_scaling
+10,0.3,32.0,0.0001,26,26,spcg_galerkin_scaling
+10,0.3,64.0,0.01,8,10,spcg_galerkin_scaling
+10,0.3,64.0,0.001,16,16,spcg_galerkin_scaling
+10,0.3,64.0,0.0001,26,26,spcg_galerkin_scaling
+10,0.3,128.0,0.01,8,10,spcg_galerkin_scaling
+10,0.3,128.0,0.001,16,16,spcg_galerkin_scaling
+10,0.3,128.0,0.0001,26,26,spcg_galerkin_scaling
+10,0.8,0.0,0.01,2,2,spcg_galerkin_scaling
+10,0.8,0.0,0.001,2,2,spcg_galerkin_scaling
+10,0.8,0.0,0.0001,2,2,spcg_galerkin_scaling
+10,0.8,0.2,0.01,2,2,spcg_galerkin_scaling
+10,0.8,0.2,0.001,5,6,spcg_galerkin_scaling
+10,0.8,0.2,0.0001,10,10,spcg_galerkin_scaling
+10,0.8,0.5,0.01,2,4,spcg_galerkin_scaling
+10,0.8,0.5,0.001,8,10,spcg_galerkin_scaling
+10,0.8,0.5,0.0001,11,12,spcg_galerkin_scaling
+10,0.8,1.0,0.01,6,6,spcg_galerkin_scaling
+10,0.8,1.0,0.001,10,10,spcg_galerkin_scaling
+10,0.8,1.0,0.0001,18,18,spcg_galerkin_scaling
+10,0.8,2.0,0.01,6,6,spcg_galerkin_scaling
+10,0.8,2.0,0.001,13,14,spcg_galerkin_scaling
+10,0.8,2.0,0.0001,22,22,spcg_galerkin_scaling
+10,0.8,4.0,0.01,6,8,spcg_galerkin_scaling
+10,0.8,4.0,0.001,15,16,spcg_galerkin_scaling
+10,0.8,4.0,0.0001,24,24,spcg_galerkin_scaling
+10,0.8,6.0,0.01,7,8,spcg_galerkin_scaling
+10,0.8,6.0,0.001,16,16,spcg_galerkin_scaling
+10,0.8,6.0,0.0001,25,25,spcg_galerkin_scaling
+10,0.8,8.0,0.01,7,8,spcg_galerkin_scaling
+10,0.8,8.0,0.001,16,16,spcg_galerkin_scaling
+10,0.8,8.0,0.0001,25,25,spcg_galerkin_scaling
+10,0.8,16.0,0.01,8,8,spcg_galerkin_scaling
+10,0.8,16.0,0.001,16,16,spcg_galerkin_scaling
+10,0.8,16.0,0.0001,25,25,spcg_galerkin_scaling
+10,0.8,32.0,0.01,8,8,spcg_galerkin_scaling
+10,0.8,32.0,0.001,16,16,spcg_galerkin_scaling
+10,0.8,32.0,0.0001,25,25,spcg_galerkin_scaling
+10,0.8,64.0,0.01,8,8,spcg_galerkin_scaling
+10,0.8,64.0,0.001,16,16,spcg_galerkin_scaling
+10,0.8,64.0,0.0001,25,25,spcg_galerkin_scaling
+10,0.8,128.0,0.01,8,8,spcg_galerkin_scaling
+10,0.8,128.0,0.001,16,16,spcg_galerkin_scaling
+10,0.8,128.0,0.0001,25,25,spcg_galerkin_scaling
+10,0.44,0.0,0.01,2,2,spcg_galerkin_scaling
+10,0.44,0.0,0.001,2,2,spcg_galerkin_scaling
+10,0.44,0.0,0.0001,2,2,spcg_galerkin_scaling
+10,0.44,0.2,0.01,2,2,spcg_galerkin_scaling
+10,0.44,0.2,0.001,8,10,spcg_galerkin_scaling
+10,0.44,0.2,0.0001,10,10,spcg_galerkin_scaling
+10,0.44,0.5,0.01,2,4,spcg_galerkin_scaling
+10,0.44,0.5,0.001,10,10,spcg_galerkin_scaling
+10,0.44,0.5,0.0001,11,12,spcg_galerkin_scaling
+10,0.44,1.0,0.01,7,8,spcg_galerkin_scaling
+10,0.44,1.0,0.001,10,10,spcg_galerkin_scaling
+10,0.44,1.0,0.0001,22,22,spcg_galerkin_scaling
+10,0.44,2.0,0.01,9,10,spcg_galerkin_scaling
+10,0.44,2.0,0.001,14,14,spcg_galerkin_scaling
+10,0.44,2.0,0.0001,25,25,spcg_galerkin_scaling
+10,0.44,4.0,0.01,9,10,spcg_galerkin_scaling
+10,0.44,4.0,0.001,16,16,spcg_galerkin_scaling
+10,0.44,4.0,0.0001,25,25,spcg_galerkin_scaling
+10,0.44,6.0,0.01,9,10,spcg_galerkin_scaling
+10,0.44,6.0,0.001,17,17,spcg_galerkin_scaling
+10,0.44,6.0,0.0001,26,26,spcg_galerkin_scaling
+10,0.44,8.0,0.01,9,10,spcg_galerkin_scaling
+10,0.44,8.0,0.001,17,17,spcg_galerkin_scaling
+10,0.44,8.0,0.0001,26,26,spcg_galerkin_scaling
+10,0.44,16.0,0.01,9,10,spcg_galerkin_scaling
+10,0.44,16.0,0.001,17,17,spcg_galerkin_scaling
+10,0.44,16.0,0.0001,26,26,spcg_galerkin_scaling
+10,0.44,32.0,0.01,9,10,spcg_galerkin_scaling
+10,0.44,32.0,0.001,17,17,spcg_galerkin_scaling
+10,0.44,32.0,0.0001,26,26,spcg_galerkin_scaling
+10,0.44,64.0,0.01,9,10,spcg_galerkin_scaling
+10,0.44,64.0,0.001,17,17,spcg_galerkin_scaling
+10,0.44,64.0,0.0001,26,26,spcg_galerkin_scaling
+10,0.44,128.0,0.01,9,10,spcg_galerkin_scaling
+10,0.44,128.0,0.001,17,17,spcg_galerkin_scaling
+10,0.44,128.0,0.0001,26,26,spcg_galerkin_scaling
+12,0.15,0.0,0.01,2,2,spcg_galerkin_scaling
+12,0.15,0.0,0.001,2,2,spcg_galerkin_scaling
+12,0.15,0.0,0.0001,2,2,spcg_galerkin_scaling
+12,0.15,0.2,0.01,2,4,spcg_galerkin_scaling
+12,0.15,0.2,0.001,6,6,spcg_galerkin_scaling
+12,0.15,0.2,0.0001,6,8,spcg_galerkin_scaling
+12,0.15,0.5,0.01,5,6,spcg_galerkin_scaling
+12,0.15,0.5,0.001,6,8,spcg_galerkin_scaling
+12,0.15,0.5,0.0001,11,12,spcg_galerkin_scaling
+12,0.15,1.0,0.01,6,6,spcg_galerkin_scaling
+12,0.15,1.0,0.001,10,10,spcg_galerkin_scaling
+12,0.15,1.0,0.0001,17,20,spcg_galerkin_scaling
+12,0.15,2.0,0.01,9,10,spcg_galerkin_scaling
+12,0.15,2.0,0.001,14,16,spcg_galerkin_scaling
+12,0.15,2.0,0.0001,25,26,spcg_galerkin_scaling
+12,0.15,4.0,0.01,10,10,spcg_galerkin_scaling
+12,0.15,4.0,0.001,17,20,spcg_galerkin_scaling
+12,0.15,4.0,0.0001,29,30,spcg_galerkin_scaling
+12,0.15,6.0,0.01,10,10,spcg_galerkin_scaling
+12,0.15,6.0,0.001,17,20,spcg_galerkin_scaling
+12,0.15,6.0,0.0001,31,31,spcg_galerkin_scaling
+12,0.15,8.0,0.01,10,10,spcg_galerkin_scaling
+12,0.15,8.0,0.001,18,20,spcg_galerkin_scaling
+12,0.15,8.0,0.0001,30,31,spcg_galerkin_scaling
+12,0.15,16.0,0.01,8,10,spcg_galerkin_scaling
+12,0.15,16.0,0.001,16,19,spcg_galerkin_scaling
+12,0.15,16.0,0.0001,28,30,spcg_galerkin_scaling
+12,0.15,32.0,0.01,8,10,spcg_galerkin_scaling
+12,0.15,32.0,0.001,16,18,spcg_galerkin_scaling
+12,0.15,32.0,0.0001,28,29,spcg_galerkin_scaling
+12,0.15,64.0,0.01,8,10,spcg_galerkin_scaling
+12,0.15,64.0,0.001,16,18,spcg_galerkin_scaling
+12,0.15,64.0,0.0001,28,29,spcg_galerkin_scaling
+12,0.15,128.0,0.01,8,10,spcg_galerkin_scaling
+12,0.15,128.0,0.001,16,18,spcg_galerkin_scaling
+12,0.15,128.0,0.0001,28,29,spcg_galerkin_scaling
+12,0.3,0.0,0.01,2,2,spcg_galerkin_scaling
+12,0.3,0.0,0.001,2,2,spcg_galerkin_scaling
+12,0.3,0.0,0.0001,2,2,spcg_galerkin_scaling
+12,0.3,0.2,0.01,2,2,spcg_galerkin_scaling
+12,0.3,0.2,0.001,6,6,spcg_galerkin_scaling
+12,0.3,0.2,0.0001,10,10,spcg_galerkin_scaling
+12,0.3,0.5,0.01,2,4,spcg_galerkin_scaling
+12,0.3,0.5,0.001,10,10,spcg_galerkin_scaling
+12,0.3,0.5,0.0001,10,14,spcg_galerkin_scaling
+12,0.3,1.0,0.01,8,10,spcg_galerkin_scaling
+12,0.3,1.0,0.001,10,10,spcg_galerkin_scaling
+12,0.3,1.0,0.0001,24,25,spcg_galerkin_scaling
+12,0.3,2.0,0.01,10,10,spcg_galerkin_scaling
+12,0.3,2.0,0.001,15,18,spcg_galerkin_scaling
+12,0.3,2.0,0.0001,30,30,spcg_galerkin_scaling
+12,0.3,4.0,0.01,10,10,spcg_galerkin_scaling
+12,0.3,4.0,0.001,19,22,spcg_galerkin_scaling
+12,0.3,4.0,0.0001,33,33,spcg_galerkin_scaling
+12,0.3,6.0,0.01,10,10,spcg_galerkin_scaling
+12,0.3,6.0,0.001,20,22,spcg_galerkin_scaling
+12,0.3,6.0,0.0001,35,35,spcg_galerkin_scaling
+12,0.3,8.0,0.01,10,10,spcg_galerkin_scaling
+12,0.3,8.0,0.001,20,22,spcg_galerkin_scaling
+12,0.3,8.0,0.0001,35,35,spcg_galerkin_scaling
+12,0.3,16.0,0.01,10,10,spcg_galerkin_scaling
+12,0.3,16.0,0.001,20,22,spcg_galerkin_scaling
+12,0.3,16.0,0.0001,35,35,spcg_galerkin_scaling
+12,0.3,32.0,0.01,9,10,spcg_galerkin_scaling
+12,0.3,32.0,0.001,20,22,spcg_galerkin_scaling
+12,0.3,32.0,0.0001,35,35,spcg_galerkin_scaling
+12,0.3,64.0,0.01,9,10,spcg_galerkin_scaling
+12,0.3,64.0,0.001,20,22,spcg_galerkin_scaling
+12,0.3,64.0,0.0001,35,35,spcg_galerkin_scaling
+12,0.3,128.0,0.01,9,10,spcg_galerkin_scaling
+12,0.3,128.0,0.001,20,22,spcg_galerkin_scaling
+12,0.3,128.0,0.0001,35,35,spcg_galerkin_scaling
+12,0.8,0.0,0.01,2,2,spcg_galerkin_scaling
+12,0.8,0.0,0.001,2,2,spcg_galerkin_scaling
+12,0.8,0.0,0.0001,2,2,spcg_galerkin_scaling
+12,0.8,0.2,0.01,2,2,spcg_galerkin_scaling
+12,0.8,0.2,0.001,5,6,spcg_galerkin_scaling
+12,0.8,0.2,0.0001,10,10,spcg_galerkin_scaling
+12,0.8,0.5,0.01,2,4,spcg_galerkin_scaling
+12,0.8,0.5,0.001,9,10,spcg_galerkin_scaling
+12,0.8,0.5,0.0001,11,14,spcg_galerkin_scaling
+12,0.8,1.0,0.01,6,6,spcg_galerkin_scaling
+12,0.8,1.0,0.001,10,10,spcg_galerkin_scaling
+12,0.8,1.0,0.0001,19,21,spcg_galerkin_scaling
+12,0.8,2.0,0.01,6,8,spcg_galerkin_scaling
+12,0.8,2.0,0.001,14,16,spcg_galerkin_scaling
+12,0.8,2.0,0.0001,26,28,spcg_galerkin_scaling
+12,0.8,4.0,0.01,7,10,spcg_galerkin_scaling
+12,0.8,4.0,0.001,16,19,spcg_galerkin_scaling
+12,0.8,4.0,0.0001,34,34,spcg_galerkin_scaling
+12,0.8,6.0,0.01,8,10,spcg_galerkin_scaling
+12,0.8,6.0,0.001,17,20,spcg_galerkin_scaling
+12,0.8,6.0,0.0001,35,35,spcg_galerkin_scaling
+12,0.8,8.0,0.01,8,10,spcg_galerkin_scaling
+12,0.8,8.0,0.001,18,20,spcg_galerkin_scaling
+12,0.8,8.0,0.0001,35,35,spcg_galerkin_scaling
+12,0.8,16.0,0.01,8,10,spcg_galerkin_scaling
+12,0.8,16.0,0.001,18,20,spcg_galerkin_scaling
+12,0.8,16.0,0.0001,36,36,spcg_galerkin_scaling
+12,0.8,32.0,0.01,8,10,spcg_galerkin_scaling
+12,0.8,32.0,0.001,18,20,spcg_galerkin_scaling
+12,0.8,32.0,0.0001,36,36,spcg_galerkin_scaling
+12,0.8,64.0,0.01,8,10,spcg_galerkin_scaling
+12,0.8,64.0,0.001,18,20,spcg_galerkin_scaling
+12,0.8,64.0,0.0001,36,36,spcg_galerkin_scaling
+12,0.8,128.0,0.01,8,10,spcg_galerkin_scaling
+12,0.8,128.0,0.001,18,20,spcg_galerkin_scaling
+12,0.8,128.0,0.0001,36,36,spcg_galerkin_scaling
+12,0.44,0.0,0.01,2,2,spcg_galerkin_scaling
+12,0.44,0.0,0.001,2,2,spcg_galerkin_scaling
+12,0.44,0.0,0.0001,2,2,spcg_galerkin_scaling
+12,0.44,0.2,0.01,2,2,spcg_galerkin_scaling
+12,0.44,0.2,0.001,8,10,spcg_galerkin_scaling
+12,0.44,0.2,0.0001,10,10,spcg_galerkin_scaling
+12,0.44,0.5,0.01,2,6,spcg_galerkin_scaling
+12,0.44,0.5,0.001,10,10,spcg_galerkin_scaling
+12,0.44,0.5,0.0001,12,16,spcg_galerkin_scaling
+12,0.44,1.0,0.01,7,8,spcg_galerkin_scaling
+12,0.44,1.0,0.001,10,10,spcg_galerkin_scaling
+12,0.44,1.0,0.0001,24,25,spcg_galerkin_scaling
+12,0.44,2.0,0.01,9,10,spcg_galerkin_scaling
+12,0.44,2.0,0.001,16,20,spcg_galerkin_scaling
+12,0.44,2.0,0.0001,30,31,spcg_galerkin_scaling
+12,0.44,4.0,0.01,10,10,spcg_galerkin_scaling
+12,0.44,4.0,0.001,20,22,spcg_galerkin_scaling
+12,0.44,4.0,0.0001,37,37,spcg_galerkin_scaling
+12,0.44,6.0,0.01,10,12,spcg_galerkin_scaling
+12,0.44,6.0,0.001,20,22,spcg_galerkin_scaling
+12,0.44,6.0,0.0001,39,39,spcg_galerkin_scaling
+12,0.44,8.0,0.01,10,12,spcg_galerkin_scaling
+12,0.44,8.0,0.001,21,23,spcg_galerkin_scaling
+12,0.44,8.0,0.0001,39,39,spcg_galerkin_scaling
+12,0.44,16.0,0.01,10,12,spcg_galerkin_scaling
+12,0.44,16.0,0.001,22,24,spcg_galerkin_scaling
+12,0.44,16.0,0.0001,39,39,spcg_galerkin_scaling
+12,0.44,32.0,0.01,10,12,spcg_galerkin_scaling
+12,0.44,32.0,0.001,22,24,spcg_galerkin_scaling
+12,0.44,32.0,0.0001,39,39,spcg_galerkin_scaling
+12,0.44,64.0,0.01,10,12,spcg_galerkin_scaling
+12,0.44,64.0,0.001,22,24,spcg_galerkin_scaling
+12,0.44,64.0,0.0001,39,39,spcg_galerkin_scaling
+12,0.44,128.0,0.01,10,12,spcg_galerkin_scaling
+12,0.44,128.0,0.001,22,24,spcg_galerkin_scaling
+12,0.44,128.0,0.0001,39,39,spcg_galerkin_scaling
+14,0.15,0.0,0.01,2,2,spcg_galerkin_scaling
+14,0.15,0.0,0.001,2,2,spcg_galerkin_scaling
+14,0.15,0.0,0.0001,2,2,spcg_galerkin_scaling
+14,0.15,0.2,0.01,2,4,spcg_galerkin_scaling
+14,0.15,0.2,0.001,6,6,spcg_galerkin_scaling
+14,0.15,0.2,0.0001,6,8,spcg_galerkin_scaling
+14,0.15,0.5,0.01,5,6,spcg_galerkin_scaling
+14,0.15,0.5,0.001,6,10,spcg_galerkin_scaling
+14,0.15,0.5,0.0001,11,12,spcg_galerkin_scaling
+14,0.15,1.0,0.01,6,8,spcg_galerkin_scaling
+14,0.15,1.0,0.001,10,12,spcg_galerkin_scaling
+14,0.15,1.0,0.0001,18,22,spcg_galerkin_scaling
+14,0.15,2.0,0.01,9,10,spcg_galerkin_scaling
+14,0.15,2.0,0.001,14,18,spcg_galerkin_scaling
+14,0.15,2.0,0.0001,26,31,spcg_galerkin_scaling
+14,0.15,4.0,0.01,10,10,spcg_galerkin_scaling
+14,0.15,4.0,0.001,19,22,spcg_galerkin_scaling
+14,0.15,4.0,0.0001,35,39,spcg_galerkin_scaling
+14,0.15,6.0,0.01,10,10,spcg_galerkin_scaling
+14,0.15,6.0,0.001,21,24,spcg_galerkin_scaling
+14,0.15,6.0,0.0001,35,40,spcg_galerkin_scaling
+14,0.15,8.0,0.01,10,10,spcg_galerkin_scaling
+14,0.15,8.0,0.001,20,24,spcg_galerkin_scaling
+14,0.15,8.0,0.0001,35,40,spcg_galerkin_scaling
+14,0.15,16.0,0.01,9,10,spcg_galerkin_scaling
+14,0.15,16.0,0.001,19,23,spcg_galerkin_scaling
+14,0.15,16.0,0.0001,35,38,spcg_galerkin_scaling
+14,0.15,32.0,0.01,8,11,spcg_galerkin_scaling
+14,0.15,32.0,0.001,18,22,spcg_galerkin_scaling
+14,0.15,32.0,0.0001,35,38,spcg_galerkin_scaling
+14,0.15,64.0,0.01,8,11,spcg_galerkin_scaling
+14,0.15,64.0,0.001,18,22,spcg_galerkin_scaling
+14,0.15,64.0,0.0001,35,38,spcg_galerkin_scaling
+14,0.15,128.0,0.01,8,11,spcg_galerkin_scaling
+14,0.15,128.0,0.001,18,22,spcg_galerkin_scaling
+14,0.15,128.0,0.0001,35,38,spcg_galerkin_scaling
+14,0.3,0.0,0.01,2,2,new sparse physical reference
+14,0.3,0.0,0.001,2,2,new sparse physical reference
+14,0.3,0.0,0.0001,2,2,new sparse physical reference
+14,0.3,0.2,0.01,2,2,new sparse physical reference
+14,0.3,0.2,0.001,6,8,new sparse physical reference
+14,0.3,0.2,0.0001,10,10,new sparse physical reference
+14,0.3,0.5,0.01,2,6,new sparse physical reference
+14,0.3,0.5,0.001,10,10,new sparse physical reference
+14,0.3,0.5,0.0001,10,17,new sparse physical reference
+14,0.3,1.0,0.01,8,10,new sparse physical reference
+14,0.3,1.0,0.001,10,11,new sparse physical reference
+14,0.3,1.0,0.0001,24,26,new sparse physical reference
+14,0.3,2.0,0.01,10,10,new sparse physical reference
+14,0.3,2.0,0.001,16,21,new sparse physical reference
+14,0.3,2.0,0.0001,30,33,new sparse physical reference
+14,0.3,4.0,0.01,10,10,new sparse physical reference
+14,0.3,4.0,0.001,23,27,new sparse physical reference
+14,0.3,4.0,0.0001,38,43,new sparse physical reference
+14,0.3,6.0,0.01,10,12,new sparse physical reference
+14,0.3,6.0,0.001,24,28,new sparse physical reference
+14,0.3,6.0,0.0001,43,46,new sparse physical reference
+14,0.3,8.0,0.01,10,13,new sparse physical reference
+14,0.3,8.0,0.001,25,28,new sparse physical reference
+14,0.3,8.0,0.0001,43,46,new sparse physical reference
+14,0.3,16.0,0.01,10,14,new sparse physical reference
+14,0.3,16.0,0.001,24,27,new sparse physical reference
+14,0.3,16.0,0.0001,43,45,new sparse physical reference
+14,0.3,32.0,0.01,10,14,new sparse physical reference
+14,0.3,32.0,0.001,24,27,new sparse physical reference
+14,0.3,32.0,0.0001,43,45,new sparse physical reference
+14,0.3,64.0,0.01,10,14,new sparse physical reference
+14,0.3,64.0,0.001,24,27,new sparse physical reference
+14,0.3,64.0,0.0001,43,45,new sparse physical reference
+14,0.3,128.0,0.01,10,14,new sparse physical reference
+14,0.3,128.0,0.001,24,27,new sparse physical reference
+14,0.3,128.0,0.0001,43,45,new sparse physical reference
+14,0.8,0.0,0.01,2,2,spcg_galerkin_scaling
+14,0.8,0.0,0.001,2,2,spcg_galerkin_scaling
+14,0.8,0.0,0.0001,2,2,spcg_galerkin_scaling
+14,0.8,0.2,0.01,2,2,spcg_galerkin_scaling
+14,0.8,0.2,0.001,5,7,spcg_galerkin_scaling
+14,0.8,0.2,0.0001,10,10,spcg_galerkin_scaling
+14,0.8,0.5,0.01,2,6,spcg_galerkin_scaling
+14,0.8,0.5,0.001,9,10,spcg_galerkin_scaling
+14,0.8,0.5,0.0001,11,16,spcg_galerkin_scaling
+14,0.8,1.0,0.01,6,6,spcg_galerkin_scaling
+14,0.8,1.0,0.001,10,12,spcg_galerkin_scaling
+14,0.8,1.0,0.0001,19,23,spcg_galerkin_scaling
+14,0.8,2.0,0.01,6,9,spcg_galerkin_scaling
+14,0.8,2.0,0.001,14,16,spcg_galerkin_scaling
+14,0.8,2.0,0.0001,30,35,spcg_galerkin_scaling
+14,0.8,4.0,0.01,7,11,spcg_galerkin_scaling
+14,0.8,4.0,0.001,17,22,spcg_galerkin_scaling
+14,0.8,4.0,0.0001,40,42,spcg_galerkin_scaling
+14,0.8,6.0,0.01,8,12,spcg_galerkin_scaling
+14,0.8,6.0,0.001,19,23,spcg_galerkin_scaling
+14,0.8,6.0,0.0001,42,44,spcg_galerkin_scaling
+14,0.8,8.0,0.01,9,12,spcg_galerkin_scaling
+14,0.8,8.0,0.001,20,24,spcg_galerkin_scaling
+14,0.8,8.0,0.0001,42,44,spcg_galerkin_scaling
+14,0.8,16.0,0.01,9,13,spcg_galerkin_scaling
+14,0.8,16.0,0.001,20,25,spcg_galerkin_scaling
+14,0.8,16.0,0.0001,43,45,spcg_galerkin_scaling
+14,0.8,32.0,0.01,9,13,spcg_galerkin_scaling
+14,0.8,32.0,0.001,20,25,spcg_galerkin_scaling
+14,0.8,32.0,0.0001,43,45,spcg_galerkin_scaling
+14,0.8,64.0,0.01,9,13,spcg_galerkin_scaling
+14,0.8,64.0,0.001,20,25,spcg_galerkin_scaling
+14,0.8,64.0,0.0001,43,45,spcg_galerkin_scaling
+14,0.8,128.0,0.01,9,13,spcg_galerkin_scaling
+14,0.8,128.0,0.001,20,25,spcg_galerkin_scaling
+14,0.8,128.0,0.0001,43,45,spcg_galerkin_scaling
+14,0.44,0.0,0.01,2,2,spcg_galerkin_scaling
+14,0.44,0.0,0.001,2,2,spcg_galerkin_scaling
+14,0.44,0.0,0.0001,2,2,spcg_galerkin_scaling
+14,0.44,0.2,0.01,2,2,spcg_galerkin_scaling
+14,0.44,0.2,0.001,8,10,spcg_galerkin_scaling
+14,0.44,0.2,0.0001,10,10,spcg_galerkin_scaling
+14,0.44,0.5,0.01,2,8,spcg_galerkin_scaling
+14,0.44,0.5,0.001,10,10,spcg_galerkin_scaling
+14,0.44,0.5,0.0001,12,18,spcg_galerkin_scaling
+14,0.44,1.0,0.01,7,10,spcg_galerkin_scaling
+14,0.44,1.0,0.001,10,13,spcg_galerkin_scaling
+14,0.44,1.0,0.0001,24,26,spcg_galerkin_scaling
+14,0.44,2.0,0.01,10,10,spcg_galerkin_scaling
+14,0.44,2.0,0.001,18,23,spcg_galerkin_scaling
+14,0.44,2.0,0.0001,33,36,spcg_galerkin_scaling
+14,0.44,4.0,0.01,10,12,spcg_galerkin_scaling
+14,0.44,4.0,0.001,23,27,spcg_galerkin_scaling
+14,0.44,4.0,0.0001,43,46,spcg_galerkin_scaling
+14,0.44,6.0,0.01,10,13,spcg_galerkin_scaling
+14,0.44,6.0,0.001,25,29,spcg_galerkin_scaling
+14,0.44,6.0,0.0001,45,48,spcg_galerkin_scaling
+14,0.44,8.0,0.01,10,14,spcg_galerkin_scaling
+14,0.44,8.0,0.001,26,29,spcg_galerkin_scaling
+14,0.44,8.0,0.0001,46,49,spcg_galerkin_scaling
+14,0.44,16.0,0.01,11,15,spcg_galerkin_scaling
+14,0.44,16.0,0.001,26,30,spcg_galerkin_scaling
+14,0.44,16.0,0.0001,46,49,spcg_galerkin_scaling
+14,0.44,32.0,0.01,11,15,spcg_galerkin_scaling
+14,0.44,32.0,0.001,26,30,spcg_galerkin_scaling
+14,0.44,32.0,0.0001,46,49,spcg_galerkin_scaling
+14,0.44,64.0,0.01,11,15,spcg_galerkin_scaling
+14,0.44,64.0,0.001,26,30,spcg_galerkin_scaling
+14,0.44,64.0,0.0001,46,49,spcg_galerkin_scaling
+14,0.44,128.0,0.01,11,15,spcg_galerkin_scaling
+14,0.44,128.0,0.001,26,30,spcg_galerkin_scaling
+14,0.44,128.0,0.0001,46,49,spcg_galerkin_scaling
+16,0.15,0.0,0.01,2,2,spcg_galerkin_scaling
+16,0.15,0.0,0.001,2,2,spcg_galerkin_scaling
+16,0.15,0.0,0.0001,2,2,spcg_galerkin_scaling
+16,0.15,0.2,0.01,2,4,spcg_galerkin_scaling
+16,0.15,0.2,0.001,6,6,spcg_galerkin_scaling
+16,0.15,0.2,0.0001,6,8,spcg_galerkin_scaling
+16,0.15,0.5,0.01,5,6,spcg_galerkin_scaling
+16,0.15,0.5,0.001,6,10,spcg_galerkin_scaling
+16,0.15,0.5,0.0001,11,13,spcg_galerkin_scaling
+16,0.15,1.0,0.01,6,8,spcg_galerkin_scaling
+16,0.15,1.0,0.001,10,12,spcg_galerkin_scaling
+16,0.15,1.0,0.0001,18,23,spcg_galerkin_scaling
+16,0.15,2.0,0.01,9,10,spcg_galerkin_scaling
+16,0.15,2.0,0.001,14,19,spcg_galerkin_scaling
+16,0.15,2.0,0.0001,27,35,spcg_galerkin_scaling
+16,0.15,4.0,0.01,10,11,spcg_galerkin_scaling
+16,0.15,4.0,0.001,20,26,spcg_galerkin_scaling
+16,0.15,4.0,0.0001,40,46,spcg_galerkin_scaling
+16,0.15,6.0,0.01,10,12,spcg_galerkin_scaling
+16,0.15,6.0,0.001,22,28,spcg_galerkin_scaling
+16,0.15,6.0,0.0001,43,50,spcg_galerkin_scaling
+16,0.15,8.0,0.01,10,12,spcg_galerkin_scaling
+16,0.15,8.0,0.001,23,28,spcg_galerkin_scaling
+16,0.15,8.0,0.0001,45,51,spcg_galerkin_scaling
+16,0.15,16.0,0.01,10,12,spcg_galerkin_scaling
+16,0.15,16.0,0.001,22,27,spcg_galerkin_scaling
+16,0.15,16.0,0.0001,41,48,spcg_galerkin_scaling
+16,0.15,32.0,0.01,9,12,spcg_galerkin_scaling
+16,0.15,32.0,0.001,21,26,spcg_galerkin_scaling
+16,0.15,32.0,0.0001,40,46,spcg_galerkin_scaling
+16,0.15,64.0,0.01,9,12,spcg_galerkin_scaling
+16,0.15,64.0,0.001,20,26,spcg_galerkin_scaling
+16,0.15,64.0,0.0001,40,46,spcg_galerkin_scaling
+16,0.15,128.0,0.01,9,12,spcg_galerkin_scaling
+16,0.15,128.0,0.001,20,26,spcg_galerkin_scaling
+16,0.15,128.0,0.0001,40,46,spcg_galerkin_scaling
+16,0.3,0.0,0.01,2,2,new sparse physical reference
+16,0.3,0.0,0.001,2,2,new sparse physical reference
+16,0.3,0.0,0.0001,2,2,new sparse physical reference
+16,0.3,0.2,0.01,2,2,new sparse physical reference
+16,0.3,0.2,0.001,6,9,new sparse physical reference
+16,0.3,0.2,0.0001,10,10,new sparse physical reference
+16,0.3,0.5,0.01,2,7,new sparse physical reference
+16,0.3,0.5,0.001,10,10,new sparse physical reference
+16,0.3,0.5,0.0001,10,18,new sparse physical reference
+16,0.3,1.0,0.01,8,10,new sparse physical reference
+16,0.3,1.0,0.001,10,12,new sparse physical reference
+16,0.3,1.0,0.0001,24,27,new sparse physical reference
+16,0.3,2.0,0.01,10,10,new sparse physical reference
+16,0.3,2.0,0.001,16,24,new sparse physical reference
+16,0.3,2.0,0.0001,31,35,new sparse physical reference
+16,0.3,4.0,0.01,10,11,new sparse physical reference
+16,0.3,4.0,0.001,25,29,new sparse physical reference
+16,0.3,4.0,0.0001,44,53,new sparse physical reference
+16,0.3,6.0,0.01,10,14,new sparse physical reference
+16,0.3,6.0,0.001,27,30,new sparse physical reference
+16,0.3,6.0,0.0001,50,57,new sparse physical reference
+16,0.3,8.0,0.01,10,15,new sparse physical reference
+16,0.3,8.0,0.001,27,32,new sparse physical reference
+16,0.3,8.0,0.0001,51,57,new sparse physical reference
+16,0.3,16.0,0.01,10,15,new sparse physical reference
+16,0.3,16.0,0.001,27,32,new sparse physical reference
+16,0.3,16.0,0.0001,50,56,new sparse physical reference
+16,0.3,32.0,0.01,11,15,new sparse physical reference
+16,0.3,32.0,0.001,27,32,new sparse physical reference
+16,0.3,32.0,0.0001,50,57,new sparse physical reference
+16,0.3,64.0,0.01,11,15,new sparse physical reference
+16,0.3,64.0,0.001,27,32,new sparse physical reference
+16,0.3,64.0,0.0001,50,57,new sparse physical reference
+16,0.3,128.0,0.01,11,15,new sparse physical reference
+16,0.3,128.0,0.001,27,32,new sparse physical reference
+16,0.3,128.0,0.0001,50,57,new sparse physical reference
+16,0.8,0.0,0.01,2,2,spcg_galerkin_scaling
+16,0.8,0.0,0.001,2,2,spcg_galerkin_scaling
+16,0.8,0.0,0.0001,2,2,spcg_galerkin_scaling
+16,0.8,0.2,0.01,2,2,spcg_galerkin_scaling
+16,0.8,0.2,0.001,5,8,spcg_galerkin_scaling
+16,0.8,0.2,0.0001,10,10,spcg_galerkin_scaling
+16,0.8,0.5,0.01,2,6,spcg_galerkin_scaling
+16,0.8,0.5,0.001,9,10,spcg_galerkin_scaling
+16,0.8,0.5,0.0001,11,17,spcg_galerkin_scaling
+16,0.8,1.0,0.01,6,7,spcg_galerkin_scaling
+16,0.8,1.0,0.001,10,13,spcg_galerkin_scaling
+16,0.8,1.0,0.0001,19,25,spcg_galerkin_scaling
+16,0.8,2.0,0.01,6,9,spcg_galerkin_scaling
+16,0.8,2.0,0.001,14,17,spcg_galerkin_scaling
+16,0.8,2.0,0.0001,31,39,spcg_galerkin_scaling
+16,0.8,4.0,0.01,7,11,spcg_galerkin_scaling
+16,0.8,4.0,0.001,18,24,spcg_galerkin_scaling
+16,0.8,4.0,0.0001,43,46,spcg_galerkin_scaling
+16,0.8,6.0,0.01,9,13,spcg_galerkin_scaling
+16,0.8,6.0,0.001,20,28,spcg_galerkin_scaling
+16,0.8,6.0,0.0001,44,51,spcg_galerkin_scaling
+16,0.8,8.0,0.01,9,13,spcg_galerkin_scaling
+16,0.8,8.0,0.001,21,29,spcg_galerkin_scaling
+16,0.8,8.0,0.0001,46,53,spcg_galerkin_scaling
+16,0.8,16.0,0.01,10,14,spcg_galerkin_scaling
+16,0.8,16.0,0.001,23,31,spcg_galerkin_scaling
+16,0.8,16.0,0.0001,48,55,spcg_galerkin_scaling
+16,0.8,32.0,0.01,10,14,spcg_galerkin_scaling
+16,0.8,32.0,0.001,23,31,spcg_galerkin_scaling
+16,0.8,32.0,0.0001,48,55,spcg_galerkin_scaling
+16,0.8,64.0,0.01,10,14,spcg_galerkin_scaling
+16,0.8,64.0,0.001,23,31,spcg_galerkin_scaling
+16,0.8,64.0,0.0001,48,55,spcg_galerkin_scaling
+16,0.8,128.0,0.01,10,14,spcg_galerkin_scaling
+16,0.8,128.0,0.001,23,31,spcg_galerkin_scaling
+16,0.8,128.0,0.0001,48,55,spcg_galerkin_scaling
+16,0.44,0.0,0.01,2,2,spcg_galerkin_scaling
+16,0.44,0.0,0.001,2,2,spcg_galerkin_scaling
+16,0.44,0.0,0.0001,2,2,spcg_galerkin_scaling
+16,0.44,0.2,0.01,2,2,spcg_galerkin_scaling
+16,0.44,0.2,0.001,8,10,spcg_galerkin_scaling
+16,0.44,0.2,0.0001,10,10,spcg_galerkin_scaling
+16,0.44,0.5,0.01,2,9,spcg_galerkin_scaling
+16,0.44,0.5,0.001,10,10,spcg_galerkin_scaling
+16,0.44,0.5,0.0001,12,18,spcg_galerkin_scaling
+16,0.44,1.0,0.01,7,10,spcg_galerkin_scaling
+16,0.44,1.0,0.001,10,15,spcg_galerkin_scaling
+16,0.44,1.0,0.0001,24,28,spcg_galerkin_scaling
+16,0.44,2.0,0.01,10,10,spcg_galerkin_scaling
+16,0.44,2.0,0.001,18,24,spcg_galerkin_scaling
+16,0.44,2.0,0.0001,34,40,spcg_galerkin_scaling
+16,0.44,4.0,0.01,10,13,spcg_galerkin_scaling
+16,0.44,4.0,0.001,25,30,spcg_galerkin_scaling
+16,0.44,4.0,0.0001,49,56,spcg_galerkin_scaling
+16,0.44,6.0,0.01,10,15,spcg_galerkin_scaling
+16,0.44,6.0,0.001,28,33,spcg_galerkin_scaling
+16,0.44,6.0,0.0001,54,60,spcg_galerkin_scaling
+16,0.44,8.0,0.01,11,16,spcg_galerkin_scaling
+16,0.44,8.0,0.001,28,35,spcg_galerkin_scaling
+16,0.44,8.0,0.0001,55,61,spcg_galerkin_scaling
+16,0.44,16.0,0.01,12,16,spcg_galerkin_scaling
+16,0.44,16.0,0.001,29,36,spcg_galerkin_scaling
+16,0.44,16.0,0.0001,55,61,spcg_galerkin_scaling
+16,0.44,32.0,0.01,12,16,spcg_galerkin_scaling
+16,0.44,32.0,0.001,29,36,spcg_galerkin_scaling
+16,0.44,32.0,0.0001,55,62,spcg_galerkin_scaling
+16,0.44,64.0,0.01,12,16,spcg_galerkin_scaling
+16,0.44,64.0,0.001,29,36,spcg_galerkin_scaling
+16,0.44,64.0,0.0001,55,62,spcg_galerkin_scaling
+16,0.44,128.0,0.01,12,16,spcg_galerkin_scaling
+16,0.44,128.0,0.001,29,36,spcg_galerkin_scaling
+16,0.44,128.0,0.0001,55,62,spcg_galerkin_scaling
+18,0.15,0.0,0.01,2,2,spcg_galerkin_scaling
+18,0.15,0.0,0.001,2,2,spcg_galerkin_scaling
+18,0.15,0.0,0.0001,2,2,spcg_galerkin_scaling
+18,0.15,0.2,0.01,2,4,spcg_galerkin_scaling
+18,0.15,0.2,0.001,6,6,spcg_galerkin_scaling
+18,0.15,0.2,0.0001,6,10,spcg_galerkin_scaling
+18,0.15,0.5,0.01,5,6,spcg_galerkin_scaling
+18,0.15,0.5,0.001,6,10,spcg_galerkin_scaling
+18,0.15,0.5,0.0001,11,14,spcg_galerkin_scaling
+18,0.15,1.0,0.01,6,9,spcg_galerkin_scaling
+18,0.15,1.0,0.001,10,13,spcg_galerkin_scaling
+18,0.15,1.0,0.0001,18,23,spcg_galerkin_scaling
+18,0.15,2.0,0.01,9,10,spcg_galerkin_scaling
+18,0.15,2.0,0.001,14,20,spcg_galerkin_scaling
+18,0.15,2.0,0.0001,27,37,spcg_galerkin_scaling
+18,0.15,4.0,0.01,10,12,spcg_galerkin_scaling
+18,0.15,4.0,0.001,22,28,spcg_galerkin_scaling
+18,0.15,4.0,0.0001,44,51,spcg_galerkin_scaling
+18,0.15,6.0,0.01,10,13,spcg_galerkin_scaling
+18,0.15,6.0,0.001,25,30,spcg_galerkin_scaling
+18,0.15,6.0,0.0001,48,58,spcg_galerkin_scaling
+18,0.15,8.0,0.01,10,13,spcg_galerkin_scaling
+18,0.15,8.0,0.001,26,31,spcg_galerkin_scaling
+18,0.15,8.0,0.0001,51,60,spcg_galerkin_scaling
+18,0.3,0.0,0.01,2,2,new sparse physical reference
+18,0.3,0.0,0.001,2,2,new sparse physical reference
+18,0.3,0.0,0.0001,2,2,new sparse physical reference
+18,0.3,0.2,0.01,2,2,new sparse physical reference
+18,0.3,0.2,0.001,6,9,new sparse physical reference
+18,0.3,0.2,0.0001,10,10,new sparse physical reference
+18,0.3,0.5,0.01,2,8,new sparse physical reference
+18,0.3,0.5,0.001,10,10,new sparse physical reference
+18,0.3,0.5,0.0001,10,19,new sparse physical reference
+18,0.3,1.0,0.01,8,10,new sparse physical reference
+18,0.3,1.0,0.001,10,13,new sparse physical reference
+18,0.3,1.0,0.0001,24,28,new sparse physical reference
+18,0.3,2.0,0.01,10,10,new sparse physical reference
+18,0.3,2.0,0.001,16,25,new sparse physical reference
+18,0.3,2.0,0.0001,31,38,new sparse physical reference
+18,0.3,4.0,0.01,10,13,new sparse physical reference
+18,0.3,4.0,0.001,26,30,new sparse physical reference
+18,0.3,4.0,0.0001,50,62,new sparse physical reference
+18,0.3,6.0,0.01,10,16,new sparse physical reference
+18,0.3,6.0,0.001,28,33,new sparse physical reference
+18,0.3,6.0,0.0001,58,68,new sparse physical reference
+18,0.3,8.0,0.01,10,17,new sparse physical reference
+18,0.3,8.0,0.001,29,36,new sparse physical reference
+18,0.3,8.0,0.0001,58,69,new sparse physical reference
+18,0.8,0.0,0.01,2,2,spcg_galerkin_scaling
+18,0.8,0.0,0.001,2,2,spcg_galerkin_scaling
+18,0.8,0.0,0.0001,2,2,spcg_galerkin_scaling
+18,0.8,0.2,0.01,2,2,spcg_galerkin_scaling
+18,0.8,0.2,0.001,5,8,spcg_galerkin_scaling
+18,0.8,0.2,0.0001,10,10,spcg_galerkin_scaling
+18,0.8,0.5,0.01,2,6,spcg_galerkin_scaling
+18,0.8,0.5,0.001,9,10,spcg_galerkin_scaling
+18,0.8,0.5,0.0001,11,18,spcg_galerkin_scaling
+18,0.8,1.0,0.01,6,7,spcg_galerkin_scaling
+18,0.8,1.0,0.001,10,14,spcg_galerkin_scaling
+18,0.8,1.0,0.0001,19,26,spcg_galerkin_scaling
+18,0.8,2.0,0.01,6,10,spcg_galerkin_scaling
+18,0.8,2.0,0.001,15,18,spcg_galerkin_scaling
+18,0.8,2.0,0.0001,31,41,spcg_galerkin_scaling
+18,0.8,4.0,0.01,7,12,spcg_galerkin_scaling
+18,0.8,4.0,0.001,18,27,spcg_galerkin_scaling
+18,0.8,4.0,0.0001,44,51,spcg_galerkin_scaling
+18,0.8,6.0,0.01,9,14,spcg_galerkin_scaling
+18,0.8,6.0,0.001,22,31,spcg_galerkin_scaling
+18,0.8,6.0,0.0001,47,58,spcg_galerkin_scaling
+18,0.8,8.0,0.01,10,14,spcg_galerkin_scaling
+18,0.8,8.0,0.001,23,33,spcg_galerkin_scaling
+18,0.8,8.0,0.0001,51,61,spcg_galerkin_scaling
+18,0.44,0.0,0.01,2,2,spcg_galerkin_scaling
+18,0.44,0.0,0.001,2,2,spcg_galerkin_scaling
+18,0.44,0.0,0.0001,2,2,spcg_galerkin_scaling
+18,0.44,0.2,0.01,2,2,spcg_galerkin_scaling
+18,0.44,0.2,0.001,8,10,spcg_galerkin_scaling
+18,0.44,0.2,0.0001,10,10,spcg_galerkin_scaling
+18,0.44,0.5,0.01,2,9,spcg_galerkin_scaling
+18,0.44,0.5,0.001,10,10,spcg_galerkin_scaling
+18,0.44,0.5,0.0001,12,19,spcg_galerkin_scaling
+18,0.44,1.0,0.01,7,10,spcg_galerkin_scaling
+18,0.44,1.0,0.001,10,16,spcg_galerkin_scaling
+18,0.44,1.0,0.0001,24,29,spcg_galerkin_scaling
+18,0.44,2.0,0.01,10,10,spcg_galerkin_scaling
+18,0.44,2.0,0.001,18,24,spcg_galerkin_scaling
+18,0.44,2.0,0.0001,34,43,spcg_galerkin_scaling
+18,0.44,4.0,0.01,10,14,spcg_galerkin_scaling
+18,0.44,4.0,0.001,26,33,spcg_galerkin_scaling
+18,0.44,4.0,0.0001,53,64,spcg_galerkin_scaling
+18,0.44,6.0,0.01,10,17,spcg_galerkin_scaling
+18,0.44,6.0,0.001,29,38,spcg_galerkin_scaling
+18,0.44,6.0,0.0001,60,71,spcg_galerkin_scaling
+18,0.44,8.0,0.01,12,16,spcg_galerkin_scaling
+18,0.44,8.0,0.001,31,40,spcg_galerkin_scaling
+18,0.44,8.0,0.0001,62,73,spcg_galerkin_scaling
+20,0.15,0.0,0.01,2,2,spcg_galerkin_scaling
+20,0.15,0.0,0.001,2,2,spcg_galerkin_scaling
+20,0.15,0.0,0.0001,2,2,spcg_galerkin_scaling
+20,0.15,0.2,0.01,2,4,spcg_galerkin_scaling
+20,0.15,0.2,0.001,6,6,spcg_galerkin_scaling
+20,0.15,0.2,0.0001,6,10,spcg_galerkin_scaling
+20,0.15,0.5,0.01,5,6,spcg_galerkin_scaling
+20,0.15,0.5,0.001,6,10,spcg_galerkin_scaling
+20,0.15,0.5,0.0001,11,14,spcg_galerkin_scaling
+20,0.15,1.0,0.01,6,9,spcg_galerkin_scaling
+20,0.15,1.0,0.001,10,14,spcg_galerkin_scaling
+20,0.15,1.0,0.0001,18,24,spcg_galerkin_scaling
+20,0.15,2.0,0.01,9,10,spcg_galerkin_scaling
+20,0.15,2.0,0.001,14,21,spcg_galerkin_scaling
+20,0.15,2.0,0.0001,27,38,spcg_galerkin_scaling
+20,0.15,4.0,0.01,10,13,spcg_galerkin_scaling
+20,0.15,4.0,0.001,23,29,spcg_galerkin_scaling
+20,0.15,4.0,0.0001,47,56,spcg_galerkin_scaling
+20,0.15,6.0,0.01,10,14,spcg_galerkin_scaling
+20,0.15,6.0,0.001,26,32,spcg_galerkin_scaling
+20,0.15,6.0,0.0001,52,67,spcg_galerkin_scaling
+20,0.15,8.0,0.01,10,15,spcg_galerkin_scaling
+20,0.15,8.0,0.001,27,34,spcg_galerkin_scaling
+20,0.15,8.0,0.0001,56,70,spcg_galerkin_scaling
+20,0.3,0.0,0.01,2,2,new sparse physical reference
+20,0.3,0.0,0.001,2,2,new sparse physical reference
+20,0.3,0.0,0.0001,2,2,new sparse physical reference
+20,0.3,0.2,0.01,2,3,new sparse physical reference
+20,0.3,0.2,0.001,6,9,new sparse physical reference
+20,0.3,0.2,0.0001,10,10,new sparse physical reference
+20,0.3,0.5,0.01,2,8,new sparse physical reference
+20,0.3,0.5,0.001,10,10,new sparse physical reference
+20,0.3,0.5,0.0001,10,19,new sparse physical reference
+20,0.3,1.0,0.01,8,10,new sparse physical reference
+20,0.3,1.0,0.001,10,14,new sparse physical reference
+20,0.3,1.0,0.0001,24,28,new sparse physical reference
+20,0.3,2.0,0.01,10,10,new sparse physical reference
+20,0.3,2.0,0.001,16,26,new sparse physical reference
+20,0.3,2.0,0.0001,31,40,new sparse physical reference
+20,0.3,4.0,0.01,10,14,new sparse physical reference
+20,0.3,4.0,0.001,26,32,new sparse physical reference
+20,0.3,4.0,0.0001,53,68,new sparse physical reference
+20,0.3,6.0,0.01,10,18,new sparse physical reference
+20,0.3,6.0,0.001,29,37,new sparse physical reference
+20,0.3,6.0,0.0001,63,76,new sparse physical reference
+20,0.3,8.0,0.01,10,19,new sparse physical reference
+20,0.3,8.0,0.001,30,40,new sparse physical reference
+20,0.3,8.0,0.0001,66,79,new sparse physical reference
+20,0.8,0.0,0.01,2,2,spcg_galerkin_scaling
+20,0.8,0.0,0.001,2,2,spcg_galerkin_scaling
+20,0.8,0.0,0.0001,2,2,spcg_galerkin_scaling
+20,0.8,0.2,0.01,2,2,spcg_galerkin_scaling
+20,0.8,0.2,0.001,5,8,spcg_galerkin_scaling
+20,0.8,0.2,0.0001,10,10,spcg_galerkin_scaling
+20,0.8,0.5,0.01,2,6,spcg_galerkin_scaling
+20,0.8,0.5,0.001,9,10,spcg_galerkin_scaling
+20,0.8,0.5,0.0001,11,19,spcg_galerkin_scaling
+20,0.8,1.0,0.01,6,8,spcg_galerkin_scaling
+20,0.8,1.0,0.001,10,14,spcg_galerkin_scaling
+20,0.8,1.0,0.0001,19,27,spcg_galerkin_scaling
+20,0.8,2.0,0.01,6,10,spcg_galerkin_scaling
+20,0.8,2.0,0.001,15,19,spcg_galerkin_scaling
+20,0.8,2.0,0.0001,31,42,spcg_galerkin_scaling
+20,0.8,4.0,0.01,7,12,spcg_galerkin_scaling
+20,0.8,4.0,0.001,18,29,spcg_galerkin_scaling
+20,0.8,4.0,0.0001,44,54,spcg_galerkin_scaling
+20,0.8,6.0,0.01,9,14,spcg_galerkin_scaling
+20,0.8,6.0,0.001,23,34,spcg_galerkin_scaling
+20,0.8,6.0,0.0001,50,63,spcg_galerkin_scaling
+20,0.8,8.0,0.01,10,15,spcg_galerkin_scaling
+20,0.8,8.0,0.001,25,36,spcg_galerkin_scaling
+20,0.8,8.0,0.0001,54,67,spcg_galerkin_scaling
+20,0.44,0.0,0.01,2,2,spcg_galerkin_scaling
+20,0.44,0.0,0.001,2,2,spcg_galerkin_scaling
+20,0.44,0.0,0.0001,2,2,spcg_galerkin_scaling
+20,0.44,0.2,0.01,2,2,spcg_galerkin_scaling
+20,0.44,0.2,0.001,8,10,spcg_galerkin_scaling
+20,0.44,0.2,0.0001,10,10,spcg_galerkin_scaling
+20,0.44,0.5,0.01,2,9,spcg_galerkin_scaling
+20,0.44,0.5,0.001,10,10,spcg_galerkin_scaling
+20,0.44,0.5,0.0001,12,20,spcg_galerkin_scaling
+20,0.44,1.0,0.01,7,10,spcg_galerkin_scaling
+20,0.44,1.0,0.001,10,17,spcg_galerkin_scaling
+20,0.44,1.0,0.0001,24,29,spcg_galerkin_scaling
+20,0.44,2.0,0.01,10,10,spcg_galerkin_scaling
+20,0.44,2.0,0.001,18,25,spcg_galerkin_scaling
+20,0.44,2.0,0.0001,34,45,spcg_galerkin_scaling
+20,0.44,4.0,0.01,10,15,spcg_galerkin_scaling
+20,0.44,4.0,0.001,27,36,spcg_galerkin_scaling
+20,0.44,4.0,0.0001,56,71,spcg_galerkin_scaling
+20,0.44,6.0,0.01,10,19,spcg_galerkin_scaling
+20,0.44,6.0,0.001,30,41,spcg_galerkin_scaling
+20,0.44,6.0,0.0001,66,81,spcg_galerkin_scaling
+20,0.44,8.0,0.01,12,20,spcg_galerkin_scaling
+20,0.44,8.0,0.001,33,43,spcg_galerkin_scaling
+20,0.44,8.0,0.0001,70,85,spcg_galerkin_scaling

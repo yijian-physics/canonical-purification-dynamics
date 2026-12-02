@@ -1,0 +1,88 @@
+{
+  "environment": {
+    "host": "macOS-26.5.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "python": "3.9.6",
+    "packages": {
+      "numpy": "2.0.2",
+      "scipy": "1.13.1",
+      "matplotlib": "3.9.4",
+      "pytest": "8.4.2"
+    },
+    "blas_threads": 1,
+    "numpy_blas": "accelerate"
+  },
+  "general_root_record_counts": {
+    "parameters": 64,
+    "initial": 64,
+    "rejected": 95,
+    "accepted": 4537,
+    "resource": 64,
+    "failed": 9
+  },
+  "worst_roundoff": {
+    "trace_drift": 1.7763568394002505e-15,
+    "sign_identity_residual": 5.551115123125783e-15,
+    "absolute_move_identity_residual": 3.3306690738754696e-15,
+    "witness_inequality_violation": 0
+  },
+  "family_counts": {
+    "general_root": 64,
+    "strict_hybrid": 18,
+    "invariant_scan": 588,
+    "general_larger_ring": 12,
+    "new_replay": 17,
+    "frozen_force": 6,
+    "frozen_witness": 84,
+    "projected_preconditioner": 4,
+    "reference_crosscheck": 11,
+    "population_lumping_crosscheck": 4,
+    "switched_pump": 1,
+    "stored_support_audit": 1,
+    "optional": 3
+  },
+  "status_counts": {
+    "frozen_force": {
+      "complete": 6
+    },
+    "frozen_witness": {
+      "complete": 84
+    },
+    "general_larger_ring": {
+      "finished": 12
+    },
+    "general_root": {
+      "complete": 55,
+      "failed": 9
+    },
+    "invariant_scan": {
+      "finished": 588
+    },
+    "new_replay": {
+      "complete": 17
+    },
+    "optional": {
+      "skipped": 3
+    },
+    "population_lumping_crosscheck": {
+      "complete": 4
+    },
+    "projected_preconditioner": {
+      "tested_positive_range": 3,
+      "excluded_signed": 1
+    },
+    "reference_crosscheck": {
+      "complete": 11
+    },
+    "stored_support_audit": {
+      "complete": 1
+    },
+    "strict_hybrid": {
+      "budget_exhausted": 7,
+      "completed": 11
+    },
+    "switched_pump": {
+      "complete": 1
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "moment_exports": {
+    "archive_hashes": 11,
+    "dense_n8_signed_error": 5.2003740444914795e-06,
+    "reproduced_n4096_bound": "0.00000206855632"
+  },
+  "future_bounds": {
+    "windows": 90,
+    "replayed_grid_crossings": 3
+  },
+  "pump_file_hashes": 23,
+  "pump_replayed_steps": 120,
+  "pump_outward_steps": 110,
+  "tdvp": {
+    "cases": 69,
+    "completed": 41,
+    "censored": 28,
+    "smooth_steps": 4429,
+    "dense_root_comparisons": 2818,
+    "s125_density_comparisons": 68,
+    "saved_terminal_roots": 20,
+    "damped_root_comparisons": 5
+  },
+  "polynomial_opening_tdvp": {
+    "cases": [
+      {
+        "file": "n128_start2_stop32_chi3_h0.75_block.json.gz",
+        "status": "completed",
+        "steps": 42,
+        "last_time": 32.0,
+        "peak_upper": 6.526405024842358e-06
+      },
+      {
+        "file": "n128_start2_stop32_chi4_h0.75.json.gz",
+        "status": "completed",
+        "steps": 42,
+        "last_time": 32.0,
+        "peak_upper": 2.1296915328554506e-05
+      },
+      {
+        "file": "n64_start1.5_stop32_chi3_h0.5_block.json.gz",
+        "status": "completed",
+        "steps": 61,
+        "last_time": 32.0,
+        "peak_upper": 0.0008652579535418036
+      },
+      {
+        "file": "n64_start1.5_stop32_chi4_h0.25_block_nodes2.json.gz",
+        "status": "completed",
+        "steps": 122,
+        "last_time": 32.0,
+        "peak_upper": 0.0001451294219564209
+      },
+      {
+        "file": "n64_start1.5_stop32_chi4_h0.5.json.gz",
+        "status": "failed",
+        "steps": 0,
+        "last_time": 1.5,
+        "peak_upper": 0.0006105948137766465
+      }
+    ],
+    "verified_root_archives": 3
+  },
+  "spin": {
+    "runs": 359,
+    "small_scored": 141,
+    "error_violations_above_1e_10": 0,
+    "maximum_float_excess": 1.4400004551051042e-13,
+    "group_counts": {
+      "spin": 239,
+      "spin_gram": 68,
+      "spin_targets": 52
+    },
+    "selected_target_passes": 36,
+    "selected_target_misses": 16
+  }
+}

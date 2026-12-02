@@ -1,0 +1,144 @@
+{"n": 8, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "coupling_relative", "spearman": 0.8999999999999998}
+{"n": 8, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "condition_upper", "spearman": 0.09999999999999999}
+{"n": 8, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "floor", "spearman": 0.49999999999999994}
+{"n": 8, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "central_entropy", "spearman": 0.6}
+{"n": 8, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "local_cmi_w1", "spearman": -0.3}
+{"n": 8, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "full_cmi_w1", "spearman": -0.09999999999999999}
+{"n": 8, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "coupling_relative", "spearman": 0.9999999999999999}
+{"n": 8, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "condition_upper", "spearman": -0.39999999999999997}
+{"n": 8, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "floor", "spearman": 0.9999999999999999}
+{"n": 8, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "central_entropy", "spearman": 0.9999999999999999}
+{"n": 8, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "local_cmi_w1", "spearman": -0.39999999999999997}
+{"n": 8, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "full_cmi_w1", "spearman": 0.39999999999999997}
+{"n": 8, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "coupling_relative", "spearman": -0.39999999999999997}
+{"n": 8, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "condition_upper", "spearman": -0.39999999999999997}
+{"n": 8, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "floor", "spearman": 0.9999999999999999}
+{"n": 8, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "central_entropy", "spearman": 0.9999999999999999}
+{"n": 8, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "local_cmi_w1", "spearman": -0.39999999999999997}
+{"n": 8, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "full_cmi_w1", "spearman": 0.39999999999999997}
+{"n": 8, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "coupling_relative", "spearman": 0.8999999999999998}
+{"n": 8, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "condition_upper", "spearman": 0.09999999999999999}
+{"n": 8, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "floor", "spearman": 0.49999999999999994}
+{"n": 8, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "central_entropy", "spearman": 0.6}
+{"n": 8, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "local_cmi_w1", "spearman": -0.3}
+{"n": 8, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "full_cmi_w1", "spearman": -0.09999999999999999}
+{"n": 8, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "coupling_relative", "spearman": 0.9999999999999999}
+{"n": 8, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "condition_upper", "spearman": -0.39999999999999997}
+{"n": 8, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "floor", "spearman": 0.9999999999999999}
+{"n": 8, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "central_entropy", "spearman": 0.9999999999999999}
+{"n": 8, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "local_cmi_w1", "spearman": -0.39999999999999997}
+{"n": 8, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "full_cmi_w1", "spearman": 0.39999999999999997}
+{"n": 8, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "coupling_relative", "spearman": 0.49999999999999994}
+{"n": 8, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "condition_upper", "spearman": -0.39999999999999997}
+{"n": 8, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "floor", "spearman": 0.9999999999999999}
+{"n": 8, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "central_entropy", "spearman": 0.9999999999999999}
+{"n": 8, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "local_cmi_w1", "spearman": -0.39999999999999997}
+{"n": 8, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "full_cmi_w1", "spearman": 0.39999999999999997}
+{"n": 10, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "coupling_relative", "spearman": 0.8999999999999998}
+{"n": 10, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "condition_upper", "spearman": 0.3}
+{"n": 10, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "floor", "spearman": 0.8999999999999998}
+{"n": 10, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "central_entropy", "spearman": 0.7999999999999999}
+{"n": 10, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "local_cmi_w1", "spearman": 0.39999999999999997}
+{"n": 10, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "full_cmi_w1", "spearman": -0.3}
+{"n": 10, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "coupling_relative", "spearman": 0.39999999999999997}
+{"n": 10, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "condition_upper", "spearman": -0.39999999999999997}
+{"n": 10, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "floor", "spearman": 0.8999999999999998}
+{"n": 10, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "central_entropy", "spearman": 0.9999999999999999}
+{"n": 10, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "local_cmi_w1", "spearman": 0.49999999999999994}
+{"n": 10, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "full_cmi_w1", "spearman": 0.39999999999999997}
+{"n": 10, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "coupling_relative", "spearman": -0.39999999999999997}
+{"n": 10, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "condition_upper", "spearman": -0.39999999999999997}
+{"n": 10, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "floor", "spearman": 0.9999999999999999}
+{"n": 10, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "central_entropy", "spearman": 0.9999999999999999}
+{"n": 10, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "local_cmi_w1", "spearman": -0.39999999999999997}
+{"n": 10, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "full_cmi_w1", "spearman": 0.39999999999999997}
+{"n": 10, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "coupling_relative", "spearman": 0.8999999999999998}
+{"n": 10, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "condition_upper", "spearman": 0.3}
+{"n": 10, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "floor", "spearman": 0.8999999999999998}
+{"n": 10, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "central_entropy", "spearman": 0.7999999999999999}
+{"n": 10, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "local_cmi_w1", "spearman": 0.39999999999999997}
+{"n": 10, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "full_cmi_w1", "spearman": -0.3}
+{"n": 10, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "coupling_relative", "spearman": 0.39999999999999997}
+{"n": 10, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "condition_upper", "spearman": -0.39999999999999997}
+{"n": 10, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "floor", "spearman": 0.8999999999999998}
+{"n": 10, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "central_entropy", "spearman": 0.9999999999999999}
+{"n": 10, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "local_cmi_w1", "spearman": 0.49999999999999994}
+{"n": 10, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "full_cmi_w1", "spearman": 0.39999999999999997}
+{"n": 10, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "coupling_relative", "spearman": -0.39999999999999997}
+{"n": 10, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "condition_upper", "spearman": -0.39999999999999997}
+{"n": 10, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "floor", "spearman": 0.9999999999999999}
+{"n": 10, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "central_entropy", "spearman": 0.9999999999999999}
+{"n": 10, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "local_cmi_w1", "spearman": -0.39999999999999997}
+{"n": 10, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.15, 0.44, 0.8], "x": "proj_relative", "y": "full_cmi_w1", "spearman": 0.39999999999999997}
+{"n": 12, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "coupling_relative", "spearman": 0.9999999999999999}
+{"n": 12, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "condition_upper", "spearman": 0.7}
+{"n": 12, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "floor", "spearman": 0.49999999999999994}
+{"n": 12, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "central_entropy", "spearman": 0.3}
+{"n": 12, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "local_cmi_w1", "spearman": 0.0}
+{"n": 12, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "full_cmi_w1", "spearman": -0.7}
+{"n": 12, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "coupling_relative", "spearman": 0.39999999999999997}
+{"n": 12, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "condition_upper", "spearman": -0.39999999999999997}
+{"n": 12, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "floor", "spearman": 0.8999999999999998}
+{"n": 12, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "central_entropy", "spearman": 0.9999999999999999}
+{"n": 12, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "local_cmi_w1", "spearman": 0.49999999999999994}
+{"n": 12, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "full_cmi_w1", "spearman": 0.39999999999999997}
+{"n": 12, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "coupling_relative", "spearman": 0.49999999999999994}
+{"n": 12, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "condition_upper", "spearman": -0.39999999999999997}
+{"n": 12, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "floor", "spearman": 0.9999999999999999}
+{"n": 12, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "central_entropy", "spearman": 0.9999999999999999}
+{"n": 12, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "local_cmi_w1", "spearman": 0.0}
+{"n": 12, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "full_cmi_w1", "spearman": 0.39999999999999997}
+{"n": 12, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "coupling_relative", "spearman": 0.9999999999999999}
+{"n": 12, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "condition_upper", "spearman": 0.49999999999999994}
+{"n": 12, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "floor", "spearman": 0.7}
+{"n": 12, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "central_entropy", "spearman": 0.39999999999999997}
+{"n": 12, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "local_cmi_w1", "spearman": 0.19999999999999998}
+{"n": 12, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "full_cmi_w1", "spearman": -0.49999999999999994}
+{"n": 12, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "coupling_relative", "spearman": 0.39999999999999997}
+{"n": 12, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "condition_upper", "spearman": -0.39999999999999997}
+{"n": 12, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "floor", "spearman": 0.8999999999999998}
+{"n": 12, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "central_entropy", "spearman": 0.9999999999999999}
+{"n": 12, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "local_cmi_w1", "spearman": 0.49999999999999994}
+{"n": 12, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "full_cmi_w1", "spearman": 0.39999999999999997}
+{"n": 12, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "coupling_relative", "spearman": 0.49999999999999994}
+{"n": 12, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "condition_upper", "spearman": -0.39999999999999997}
+{"n": 12, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "floor", "spearman": 0.9999999999999999}
+{"n": 12, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "central_entropy", "spearman": 0.9999999999999999}
+{"n": 12, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "local_cmi_w1", "spearman": 0.0}
+{"n": 12, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 5, "rates": [0.42, 0.46, 0.8, 0.15, 0.44], "x": "proj_relative", "y": "full_cmi_w1", "spearman": 0.39999999999999997}
+{"n": 14, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "coupling_relative", "spearman": 1.0}
+{"n": 14, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "condition_upper", "spearman": 0.5}
+{"n": 14, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "floor", "spearman": 0.5}
+{"n": 14, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "central_entropy", "spearman": 0.5}
+{"n": 14, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "local_cmi_w1", "spearman": 0.5}
+{"n": 14, "chi": 4, "t": 0.2, "arm": "A-PCG", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "full_cmi_w1", "spearman": -0.5}
+{"n": 14, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "coupling_relative", "spearman": 0.5}
+{"n": 14, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "condition_upper", "spearman": -0.5}
+{"n": 14, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "floor", "spearman": 0.5}
+{"n": 14, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "central_entropy", "spearman": 1.0}
+{"n": 14, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "local_cmi_w1", "spearman": 0.5}
+{"n": 14, "chi": 4, "t": 2.0, "arm": "A-PCG", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "full_cmi_w1", "spearman": 0.5}
+{"n": 14, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "coupling_relative", "spearman": 1.0}
+{"n": 14, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "condition_upper", "spearman": 0.5}
+{"n": 14, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "floor", "spearman": 0.5}
+{"n": 14, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "central_entropy", "spearman": 0.5}
+{"n": 14, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "local_cmi_w1", "spearman": 1.0}
+{"n": 14, "chi": 4, "t": 8.0, "arm": "A-PCG", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "full_cmi_w1", "spearman": -0.5}
+{"n": 14, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "coupling_relative", "spearman": 1.0}
+{"n": 14, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "condition_upper", "spearman": 0.5}
+{"n": 14, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "floor", "spearman": 0.5}
+{"n": 14, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "central_entropy", "spearman": 0.5}
+{"n": 14, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "local_cmi_w1", "spearman": 0.5}
+{"n": 14, "chi": 4, "t": 0.2, "arm": "G-P", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "full_cmi_w1", "spearman": -0.5}
+{"n": 14, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "coupling_relative", "spearman": 0.5}
+{"n": 14, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "condition_upper", "spearman": -0.5}
+{"n": 14, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "floor", "spearman": 0.5}
+{"n": 14, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "central_entropy", "spearman": 1.0}
+{"n": 14, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "local_cmi_w1", "spearman": 0.5}
+{"n": 14, "chi": 4, "t": 2.0, "arm": "G-P", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "full_cmi_w1", "spearman": 0.5}
+{"n": 14, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "coupling_relative", "spearman": 0.5}
+{"n": 14, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "condition_upper", "spearman": 1.0}
+{"n": 14, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "floor", "spearman": -0.5}
+{"n": 14, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "central_entropy", "spearman": -0.5}
+{"n": 14, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "local_cmi_w1", "spearman": 0.5}
+{"n": 14, "chi": 4, "t": 8.0, "arm": "G-P", "n_rates": 3, "rates": [0.15, 0.44, 0.8], "x": "proj_relative", "y": "full_cmi_w1", "spearman": -1.0}

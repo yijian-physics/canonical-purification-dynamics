@@ -1,0 +1,10 @@
+{
+  "cases": 36,
+  "complete": 29,
+  "gated": 18,
+  "gated_complete": 11,
+  "force_stages": 4658,
+  "rank_scored_noninitial_endpoints": 322,
+  "replayed_roots": 10,
+  "max_signed_replay_difference": 0.0
+}

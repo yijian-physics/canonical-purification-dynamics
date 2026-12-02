@@ -1,0 +1,11 @@
+{
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "architecture": "arm64",
+  "system": "Darwin",
+  "system_release": "25.5.0",
+  "threads_per_process": 1,
+  "implementation_revision": "234fdd2bac076ed370fc7293cfb89d40a1510c73",
+  "base_revision": "48b9ca200883e5cb284f910e9c44ef4bbfbbdd54"
+}

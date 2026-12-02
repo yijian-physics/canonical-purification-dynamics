@@ -1,0 +1,71 @@
+[
+  {
+    "case": "final_n6_g0_a0.001",
+    "n": 6,
+    "t": 0.11961418694357587,
+    "bond": 8,
+    "trajectory_error": 0.0013282209230911668,
+    "rank_floor": 0.0008871269154858841,
+    "achievable": 0.0012966620598187115
+  },
+  {
+    "case": "final_n8_g0_a0.001",
+    "n": 8,
+    "t": 0.11080000000000005,
+    "bond": 8,
+    "trajectory_error": 0.0023067456739290326,
+    "rank_floor": 0.0012609041966854138,
+    "achievable": 0.00222468665841959
+  },
+  {
+    "case": "final_n8_g1_a0.003",
+    "n": 8,
+    "t": 0.005199999999999999,
+    "bond": 4,
+    "trajectory_error": 0.0005620200283497186,
+    "rank_floor": 0.0002631244811102116,
+    "achievable": 0.0005490142783668471
+  },
+  {
+    "case": "reference_at_critical_worst",
+    "n": 8,
+    "t": 0.1108,
+    "bond": 10,
+    "rank_floor": 0.0007085056877604313,
+    "achievable": 0.0012630765909992599
+  },
+  {
+    "case": "reference_at_critical_worst",
+    "n": 8,
+    "t": 0.1108,
+    "bond": 12,
+    "rank_floor": 0.00040019604246873894,
+    "achievable": 0.0007022570165482673
+  },
+  {
+    "case": "reference_at_critical_worst",
+    "n": 8,
+    "t": 0.1108,
+    "bond": 14,
+    "rank_floor": 0.0002484856583395615,
+    "achievable": 0.00041300244327205035
+  },
+  {
+    "case": "wide_n8_g0_terminal_reference",
+    "n": 8,
+    "t": 0.022773320168400092,
+    "bond": 12,
+    "trajectory_error": 0.001129438987760606,
+    "rank_floor": 9.309973447792786e-05,
+    "achievable": 0.00015969466268000285
+  },
+  {
+    "case": "wide_deep_n8_g0",
+    "n": 8,
+    "t": 0.13496008440856327,
+    "bond": 12,
+    "trajectory_error": 0.0009808732625676056,
+    "rank_floor": 0.000421455405504494,
+    "achievable": 0.0007404963905642396
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "file": "n64_start1.5_stop32_chi3_h0.5_block.npz",
+  "sha256": "6897a24c9e7bcc23d6d2a3704c1c6a07391adf7714c44b2b311edaf0d7d6a4b1",
+  "journal": "n64_start1.5_stop32_chi3_h0.5_block.json.gz",
+  "journal_sha256": "ccb38e4d4d6fc3e9a9c9669edb1d72b4b53a3c7cc85b3f5669cf44ca360b5649",
+  "replayed_checkpoints": 62,
+  "max_checkpoint_bound": 0.0008652579535418036,
+  "terminal_bound": 8.653463794875461e-05
+}

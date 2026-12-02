@@ -1,0 +1,34 @@
+{
+  "model": "swssb",
+  "alpha": 0.0,
+  "kick": 0.1,
+  "n": 8,
+  "dt": 0.25,
+  "status": "accepted",
+  "reached": 0.25,
+  "solver_options": {
+    "work_bond": 4,
+    "space": 5,
+    "maxiter": 30,
+    "rtol": 1e-08
+  },
+  "cp_error": 0.00033641157080492004,
+  "force_status": [
+    "converged",
+    "converged"
+  ],
+  "force_residuals": [
+    1.3555598929400788e-10,
+    9.305674711931422e-12
+  ],
+  "force_iterations": [
+    2,
+    2
+  ],
+  "witness_force_residuals": [
+    6.70511610496008e-13,
+    1.0541727232084097e-10
+  ],
+  "witness_distance": 7.275962324616377e-10,
+  "positivity_within_tolerance": true
+}

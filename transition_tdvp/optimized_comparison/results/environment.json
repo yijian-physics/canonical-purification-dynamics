@@ -1,0 +1,21 @@
+{
+  "base_commit": "799d0ac267b4f55da1c2c82c04c44e00bf6eed39",
+  "branch": "research/optimized-spcg-siip-three-models",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "cpu": "Apple M2",
+  "logical_cpus": 8,
+  "memory_bytes": 8589934592,
+  "python": "3.9.6 (default, Apr  7 2026, 02:38:40) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "matplotlib": "3.9.4",
+  "pytest": "8.4.2",
+  "threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "seeds": "Deterministic trajectories. Ring TT-cross uses fixed seed 73931 for nested suffix selection. Focused random test seeds are in the test functions.",
+  "arithmetic": "binary64/complex128 except the rational ring telescope, with integer/dyadic enclosures.",
+  "timing": "Local wall clock; one BLAS thread per process. Independent grid cases may overlap in wall time and share this machine. Repeated timings use common settings. Cross-case minima are descriptive, not portable performance guarantees."
+}

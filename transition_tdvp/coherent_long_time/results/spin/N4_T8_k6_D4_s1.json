@@ -1,0 +1,33 @@
+{
+  "n": 4,
+  "t": 8.0,
+  "degree": 0,
+  "cap": 4,
+  "root_bond": 1,
+  "peak_bond": 1,
+  "lower": 0.9999999999998733,
+  "upper": 1.0000000000001266,
+  "cp_bound": 1.4210854715204228e-13,
+  "seconds": 0.00020379200000003594,
+  "method": "dyadic stationary identity",
+  "arithmetic": "outward rational bound",
+  "rounding": 0.0,
+  "density_rms": 1.2664165549094256e-13,
+  "status": "returned",
+  "signed": 1.5718673239910563e-14,
+  "density": 7.848127221198716e-15,
+  "negative": 0.0,
+  "spectral_low": 0.9999999999999626,
+  "spectral_high": 1.0000000000000844,
+  "score_seconds": 0.003478707999999997,
+  "case": {
+    "n": 4,
+    "t": 8.0,
+    "degree": 6,
+    "cap": 4,
+    "check_square": true,
+    "spectral": "basic"
+  },
+  "elapsed": 0.003811791000000009,
+  "process_peak_bytes": 50200576
+}

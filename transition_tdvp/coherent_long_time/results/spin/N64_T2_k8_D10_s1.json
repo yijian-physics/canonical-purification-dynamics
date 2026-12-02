@@ -1,0 +1,30 @@
+{
+  "n": 64,
+  "t": 2.0,
+  "degree": 8,
+  "cap": 10,
+  "method": "gapped Taylor",
+  "lower": 0.2228640132595242,
+  "upper": 1.777135986740476,
+  "row_radius": 0.7771359867404758,
+  "polynomial_lower": 0.4755892154320248,
+  "uniform_tail": 0.00506126814224843,
+  "rounding": 4.838840375338937e-08,
+  "normalization": 7.179812300250887e-13,
+  "density_rms": 3.752902444310234e-09,
+  "residual_bound": 1.0472716255385935e-07,
+  "cp_bound": 1.0472716255385935e-07,
+  "root_bond": 20,
+  "peak_bond": 400,
+  "seconds": 2.9988784170000002,
+  "status": "returned",
+  "case": {
+    "n": 64,
+    "t": 2.0,
+    "degree": 8,
+    "cap": 10,
+    "check_square": true
+  },
+  "elapsed": 3.006824667,
+  "process_peak_bytes": 629325824
+}

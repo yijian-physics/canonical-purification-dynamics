@@ -1,0 +1,9 @@
+{
+  "cases": 52,
+  "completed": 44,
+  "censored": 8,
+  "accepted_or_initial_observations": 196,
+  "independent_population_comparisons": 92,
+  "maximum_oracle_interval_excess": 0.0,
+  "intervals_consistent_at_1e_12": true
+}

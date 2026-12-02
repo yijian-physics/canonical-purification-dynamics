@@ -1,0 +1,22 @@
+{
+  "base_commit": "dfbaa9dcab5ec64a226737f98b17acf9c6e225b7",
+  "branch": "research/offcritical-siip-scaling",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "cpu": "Apple M2",
+  "logical_cpus": 8,
+  "memory_bytes": 8589934592,
+  "hardware_source": "Same-host inventory from scalable_siip/results/environment.json",
+  "python": "3.9.6 (default, Apr  7 2026, 02:38:40) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "matplotlib": "3.9.4",
+  "pytest": "8.4.2",
+  "threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "arithmetic": "binary64/complex128 except outward integer/dyadic ring guard",
+  "timing": "Shared host. Single BLAS thread per worker. Censored elapsed time can include unfinished work beyond journaled time.",
+  "sampling": "Ring count seeds and sample sizes recorded in ring_counts.csv. Other study trajectories and references deterministic."
+}

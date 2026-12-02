@@ -1,0 +1,18 @@
+{
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "python": "3.9.6 (default, Apr  7 2026, 02:38:40) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "blas_threads": {
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "physical_clock": "model time",
+  "random_seed": "deterministic trajectories; unit-test seeds in source",
+  "base": "a3282c0e75cd012dcf37a73ada6274ea5395e0fa",
+  "predeclared_protocol": "e324d52a4de9935ba9154717f5dd9476b517dbf4",
+  "implementation": "640f0bf3858da46c8ce0199059cce607cd6f1fd8",
+  "slot_accounting": "Per-run monotonic wall time; worker RSS may include an earlier case in that process."
+}

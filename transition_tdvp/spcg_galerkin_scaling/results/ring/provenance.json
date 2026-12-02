@@ -1,0 +1,15 @@
+{
+  "base": "48b9ca200883e5cb284f910e9c44ef4bbfbbdd54",
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "threads_per_blas": 1,
+  "source_sha256": {
+    "ring_force.py": "e28adf347091a389606d94400bb66dfe19f9896ed819b3b4e28ed5c71c768435",
+    "ring_runs.py": "b4c0f36cdc3643a55fd73af0c0924b9dde6332b8f91fe95856220cfd943f03d8",
+    "ring_reference.py": "33afd3673ca67348fcaeb2e486ab030b9e60e2e2aaf5e77db90cd8d954677208",
+    "swssb.py": "020b98a31099e80a6f4aeb749155e936f901f9116108d55897756092bfdcb836",
+    "scan_tdvp.py": "f1b825dcd0fccbd5853c1bc2488f7925bb128550b779deefa0d9c70fdbbec082"
+  }
+}

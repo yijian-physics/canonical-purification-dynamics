@@ -1,0 +1,30 @@
+[
+  {
+    "n": 6,
+    "alpha": 0.44,
+    "time": 8.0,
+    "full_reduced_l1": 3.3107197539017363e-15,
+    "stationary_residual": 2.5594002204738767e-16
+  },
+  {
+    "n": 8,
+    "alpha": 0.4,
+    "time": 8.0,
+    "full_reduced_l1": 4.749889717658995e-16,
+    "stationary_residual": 4.2227536108570293e-16
+  },
+  {
+    "n": 10,
+    "alpha": 0.48,
+    "time": 8.0,
+    "full_reduced_l1": 6.763937554585958e-15,
+    "stationary_residual": 8.005064589377214e-16
+  },
+  {
+    "n": 12,
+    "alpha": 0.8,
+    "time": 8.0,
+    "full_reduced_l1": 3.0147596658675058e-15,
+    "stationary_residual": 2.293486694246806e-15
+  }
+]

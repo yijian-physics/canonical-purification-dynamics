@@ -1,0 +1,4 @@
+{"n": 8, "t": 8.0, "cap": 32, "gate_seconds": 0.024816708999999992, "schmidt_seconds": 0.11468979199999985, "difference": 7.777105243849299e-05, "gate_bound": 0.00020460916967561445, "schmidt_bound": 6.70706993306909e-05, "gates": 64}
+{"n": 16, "t": 8.0, "cap": 64, "gate_seconds": 1.720215083, "schmidt_seconds": 0.5244009169999999, "difference": 0.00024326274629025372, "gate_bound": 0.0017886500230859287, "schmidt_bound": 0.000147805897451708, "gates": 232}
+{"n": 32, "t": 8.0, "cap": 64, "gate_seconds": 7.336765416, "schmidt_seconds": 2.067907583, "difference": 0.002976130279615542, "gate_bound": 0.042743252971640694, "schmidt_bound": 0.0009731574835080448, "gates": 683}
+{"n": 32, "t": 32.0, "cap": 64, "gate_seconds": 6.218066167, "schmidt_seconds": 3.0611849169999985, "difference": 0.00029569537090095877, "gate_bound": 0.0035156907128753327, "schmidt_bound": 0.00033958582825896114, "gates": 587}

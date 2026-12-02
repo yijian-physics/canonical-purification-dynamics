@@ -1,0 +1,813 @@
+{"family": "general_root", "name": "sw_pcg", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "s120_pcg", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "fermion_pcg", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "swssb_dav", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "swssb_exact", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "s120_dav", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "s120_exact", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "fermion_dav", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "fermion_exact", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "s120_gal", "status": "failed", "target": 0.5, "attained": 0.0020425201069154833, "reason": "unresolved_force"}
+{"family": "general_root", "name": "s120_eg", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "fermion_gal", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "fermion_eg", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "sw_no_force_mask", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "sw_odd_diagonal", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "sw_fixed", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "sw_no_repair", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "sw_higher_hbond", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "sw_adaptive_bond", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "sw_time_only", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "sw_active_only", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "sw_support_only", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "sw_force_only", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "sw_all_off", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "sw_dav_unrestricted", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "sw_dav_support", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "sw_dav_feedback", "status": "failed", "target": 8.0, "attained": 4.2, "reason": "witness_guard"}
+{"family": "general_root", "name": "sw_dav_time", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "s120_ii_raw", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "s120_ii_tighten", "status": "failed", "target": 0.5, "attained": 0.001910480937789985, "reason": "unresolved_force"}
+{"family": "general_root", "name": "s120_ii_feedback", "status": "failed", "target": 0.5, "attained": 0.12035275744722505, "reason": "witness_guard"}
+{"family": "general_root", "name": "s120_ii_time", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "s120_ii_combined", "status": "failed", "target": 0.5, "attained": 0.0020425201069154833, "reason": "unresolved_force"}
+{"family": "general_root", "name": "sw_active_phase", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "sw_holdout_0.4", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "sw_holdout_0.48", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "sw_chi8_fixed_40", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "sw_chi8_fixed_80", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "sw_chi8_fixed_160", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "sw_chi8_fixed_320", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "sw_chi8", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "sw_holdout_norestart_0.4", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "sw_holdout_norestart_0.48", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "s120_ii_norestart", "status": "failed", "target": 0.5, "attained": 0.1057371263440564, "reason": "witness_guard"}
+{"family": "general_root", "name": "s120_ii_legacy_guard", "status": "failed", "target": 0.5, "attained": 0.1057371263440564, "reason": "witness_guard"}
+{"family": "general_root", "name": "sw_dav_legacy_guard", "status": "complete", "target": 8.0, "attained": 8.0, "reason": null}
+{"family": "general_root", "name": "s120_fixed", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "s120_loose", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "s120_tight", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "fermion_fixed", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "fermion_loose", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "fermion_tight", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "s120_gal_dense_fallback", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "s120_gal_budget2400", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "fermion_adaptive_opening", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "fermion_unmasked", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "fermion_c2_pcg", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "fermion_c2_exact", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "fermion_c2_galerkin", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "fermion_c2_exact_projected", "status": "complete", "target": 0.5, "attained": 0.5, "reason": null}
+{"family": "general_root", "name": "fermion_dark_c2", "status": "failed", "target": 0.5, "attained": 0.0, "reason": "unresolved_opening_support,unresolved_opening_factor_support"}
+{"family": "general_root", "name": "fermion_n5", "status": "complete", "target": 0.04, "attained": 0.04, "reason": null}
+{"family": "general_root", "name": "s120_n5", "status": "complete", "target": 0.04, "attained": 0.04, "reason": null}
+{"family": "general_root", "name": "native_three_cells", "status": "failed", "target": 0.04, "attained": 2.0502375749753822e-05, "reason": "unresolved_force"}
+{"family": "strict_hybrid", "name": "s120_0.001_anchor_16", "status": "budget_exhausted", "target": 0.5, "attained": 0.0011123087101183743}
+{"family": "strict_hybrid", "name": "s120_0.001_newton_16", "status": "completed", "target": 0.5, "attained": 0.5}
+{"family": "strict_hybrid", "name": "s120_1e-05_anchor_16", "status": "budget_exhausted", "target": 0.5, "attained": 0.000125}
+{"family": "strict_hybrid", "name": "s120_1e-05_newton_16", "status": "completed", "target": 0.5, "attained": 0.5}
+{"family": "strict_hybrid", "name": "fermion_0.001_anchor_16", "status": "budget_exhausted", "target": 0.5, "attained": 0.001}
+{"family": "strict_hybrid", "name": "fermion_0.001_newton_16", "status": "completed", "target": 0.5, "attained": 0.5}
+{"family": "strict_hybrid", "name": "fermion_1e-05_anchor_16", "status": "budget_exhausted", "target": 0.5, "attained": 0.001}
+{"family": "strict_hybrid", "name": "fermion_1e-05_newton_16", "status": "completed", "target": 0.5, "attained": 0.5}
+{"family": "strict_hybrid", "name": "swssb_0.001_anchor_8", "status": "completed", "target": 8.0, "attained": 8.0}
+{"family": "strict_hybrid", "name": "swssb_0.001_newton_8", "status": "completed", "target": 8.0, "attained": 8.0}
+{"family": "strict_hybrid", "name": "swssb_1e-05_anchor_8", "status": "completed", "target": 8.0, "attained": 8.0}
+{"family": "strict_hybrid", "name": "swssb_1e-05_newton_8", "status": "completed", "target": 8.0, "attained": 8.0}
+{"family": "strict_hybrid", "name": "swssb_0.001_newton_8_h4", "status": "budget_exhausted", "target": 8.0, "attained": 0.0}
+{"family": "strict_hybrid", "name": "swssb_0.001_newton_8-8_h4-8", "status": "completed", "target": 8.0, "attained": 8.0}
+{"family": "strict_hybrid", "name": "swssb_0.001_newton_4", "status": "budget_exhausted", "target": 8.0, "attained": 0.0}
+{"family": "strict_hybrid", "name": "swssb_0.001_newton_4-8", "status": "completed", "target": 8.0, "attained": 8.0}
+{"family": "strict_hybrid", "name": "swssb_1e-05_newton_4", "status": "budget_exhausted", "target": 8.0, "attained": 0.0}
+{"family": "strict_hybrid", "name": "swssb_1e-05_newton_4-8", "status": "completed", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.15-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.15-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.15-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.3-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.3-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.3-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.35-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.35-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.35-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.4-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.4-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.4-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.44-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.44-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.44-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.48-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.48-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.48-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.5-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.5-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.5-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.55-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.55-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.55-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.65-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.65-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.65-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.8-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.8-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.8-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.15-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.15-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.15-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.15-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.3-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.3-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.3-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.3-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.35-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.35-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.35-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.35-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.4-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.4-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.4-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.4-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.44-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.44-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.44-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.44-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.48-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.48-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.48-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.48-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.5-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.5-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.5-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.5-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.55-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.55-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.55-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.55-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.65-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.65-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.65-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.65-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.8-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.8-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.8-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.8-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.15-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.15-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.15-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.15-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.15-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.3-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.3-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.3-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.3-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.3-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.35-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.35-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.35-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.35-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.35-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.4-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.4-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.4-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.4-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.4-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.44-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.44-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.44-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.44-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.44-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.48-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.48-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.48-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.48-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.48-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.5-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.5-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.5-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.5-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.5-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.55-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.55-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.55-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.55-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.55-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.65-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.65-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.65-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.65-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.65-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.8-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.8-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.8-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.8-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.8-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.15-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.15-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.15-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.15-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.15-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.15-c64-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.3-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.3-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.3-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.3-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.3-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.3-c64-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.35-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.35-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.35-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.35-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.35-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.35-c64-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.4-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.4-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.4-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.4-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.4-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.4-c64-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.44-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.44-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.44-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.44-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.44-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.44-c64-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.48-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.48-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.48-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.48-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.48-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.48-c64-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.5-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.5-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.5-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.5-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.5-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.5-c64-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.55-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.55-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.55-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.55-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.55-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.55-c64-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.65-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.65-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.65-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.65-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.65-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.65-c64-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.8-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.8-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.8-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.8-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.8-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.8-c64-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "local-N6-a0.15-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N6-a0.15-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N6-a0.15-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N6-a0.44-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N6-a0.44-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N6-a0.44-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N6-a0.8-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N6-a0.8-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N6-a0.8-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N8-a0.15-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N8-a0.15-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N8-a0.15-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N8-a0.15-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N8-a0.44-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N8-a0.44-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N8-a0.44-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N8-a0.44-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N8-a0.8-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N8-a0.8-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N8-a0.8-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N8-a0.8-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N10-a0.15-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N10-a0.15-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N10-a0.15-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N10-a0.15-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N10-a0.15-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N10-a0.44-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N10-a0.44-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N10-a0.44-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N10-a0.44-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N10-a0.44-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N10-a0.8-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N10-a0.8-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N10-a0.8-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N10-a0.8-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N10-a0.8-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N12-a0.15-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N12-a0.15-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N12-a0.15-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N12-a0.15-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N12-a0.15-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N12-a0.15-c64-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N12-a0.44-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N12-a0.44-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N12-a0.44-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N12-a0.44-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N12-a0.44-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N12-a0.44-c64-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N12-a0.8-c2-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N12-a0.8-c4-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N12-a0.8-c8-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N12-a0.8-c16-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N12-a0.8-c32-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "local-N12-a0.8-c64-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 0.5, "attained": 0.5}
+{"family": "invariant_scan", "name": "uniform-N6-a0.15-c4-tol0.001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.15-c4-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.15-c4-tol1e-06-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.15-c8-tol0.001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.15-c8-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.15-c8-tol1e-06-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.4-c4-tol0.001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.4-c4-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.4-c4-tol1e-06-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.4-c8-tol0.001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.4-c8-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.4-c8-tol1e-06-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.44-c4-tol0.001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.44-c4-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.44-c4-tol1e-06-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.44-c8-tol0.001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.44-c8-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.44-c8-tol1e-06-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.48-c4-tol0.001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.48-c4-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.48-c4-tol1e-06-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.48-c8-tol0.001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.48-c8-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.48-c8-tol1e-06-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.8-c4-tol0.001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.8-c4-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.8-c4-tol1e-06-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.8-c8-tol0.001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.8-c8-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.8-c8-tol1e-06-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.15-c4-tol0.001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.15-c4-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.15-c4-tol1e-06-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.15-c16-tol0.001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.15-c16-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.15-c16-tol1e-06-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.4-c4-tol0.001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.4-c4-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.4-c4-tol1e-06-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.4-c16-tol0.001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.4-c16-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.4-c16-tol1e-06-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.44-c4-tol0.001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.44-c4-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.44-c4-tol1e-06-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.44-c16-tol0.001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.44-c16-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.44-c16-tol1e-06-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.48-c4-tol0.001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.48-c4-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.48-c4-tol1e-06-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.48-c16-tol0.001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.48-c16-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.48-c16-tol1e-06-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.8-c4-tol0.001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.8-c4-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.8-c4-tol1e-06-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.8-c16-tol0.001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.8-c16-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.8-c16-tol1e-06-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "late-N6-a0.15-c4-tol0.0001-T16.jsonl.gz", "status": "finished", "target": 16.0, "attained": 16.0}
+{"family": "invariant_scan", "name": "late-N6-a0.15-c8-tol0.0001-T16.jsonl.gz", "status": "finished", "target": 16.0, "attained": 16.0}
+{"family": "invariant_scan", "name": "late-N6-a0.44-c4-tol0.0001-T16.jsonl.gz", "status": "finished", "target": 16.0, "attained": 16.0}
+{"family": "invariant_scan", "name": "late-N6-a0.44-c8-tol0.0001-T16.jsonl.gz", "status": "finished", "target": 16.0, "attained": 16.0}
+{"family": "invariant_scan", "name": "late-N6-a0.8-c4-tol0.0001-T16.jsonl.gz", "status": "finished", "target": 16.0, "attained": 16.0}
+{"family": "invariant_scan", "name": "late-N6-a0.8-c8-tol0.0001-T16.jsonl.gz", "status": "finished", "target": 16.0, "attained": 16.0}
+{"family": "invariant_scan", "name": "late-N8-a0.15-c4-tol0.0001-T32.jsonl.gz", "status": "finished", "target": 32.0, "attained": 32.0}
+{"family": "invariant_scan", "name": "late-N8-a0.15-c16-tol0.0001-T32.jsonl.gz", "status": "finished", "target": 32.0, "attained": 32.0}
+{"family": "invariant_scan", "name": "late-N8-a0.44-c4-tol0.0001-T32.jsonl.gz", "status": "finished", "target": 32.0, "attained": 32.0}
+{"family": "invariant_scan", "name": "late-N8-a0.44-c16-tol0.0001-T32.jsonl.gz", "status": "finished", "target": 32.0, "attained": 32.0}
+{"family": "invariant_scan", "name": "late-N8-a0.8-c4-tol0.0001-T32.jsonl.gz", "status": "finished", "target": 32.0, "attained": 32.0}
+{"family": "invariant_scan", "name": "late-N8-a0.8-c16-tol0.0001-T32.jsonl.gz", "status": "finished", "target": 32.0, "attained": 32.0}
+{"family": "invariant_scan", "name": "late-N10-a0.15-c4-tol0.0001-T32.jsonl.gz", "status": "finished", "target": 32.0, "attained": 32.0}
+{"family": "invariant_scan", "name": "late-N10-a0.15-c32-tol0.0001-T32.jsonl.gz", "status": "finished", "target": 32.0, "attained": 32.0}
+{"family": "invariant_scan", "name": "late-N10-a0.44-c4-tol0.0001-T32.jsonl.gz", "status": "finished", "target": 32.0, "attained": 32.0}
+{"family": "invariant_scan", "name": "late-N10-a0.44-c32-tol0.0001-T32.jsonl.gz", "status": "finished", "target": 32.0, "attained": 32.0}
+{"family": "invariant_scan", "name": "late-N10-a0.8-c4-tol0.0001-T32.jsonl.gz", "status": "finished", "target": 32.0, "attained": 32.0}
+{"family": "invariant_scan", "name": "late-N10-a0.8-c32-tol0.0001-T32.jsonl.gz", "status": "finished", "target": 32.0, "attained": 32.0}
+{"family": "invariant_scan", "name": "late-N12-a0.15-c4-tol0.0001-T64.jsonl.gz", "status": "finished", "target": 64.0, "attained": 64.0}
+{"family": "invariant_scan", "name": "late-N12-a0.15-c64-tol0.0001-T64.jsonl.gz", "status": "finished", "target": 64.0, "attained": 64.0}
+{"family": "invariant_scan", "name": "late-N12-a0.44-c4-tol0.0001-T64.jsonl.gz", "status": "finished", "target": 64.0, "attained": 64.0}
+{"family": "invariant_scan", "name": "late-N12-a0.44-c64-tol0.0001-T64.jsonl.gz", "status": "finished", "target": 64.0, "attained": 64.0}
+{"family": "invariant_scan", "name": "late-N12-a0.8-c4-tol0.0001-T32.jsonl.gz", "status": "finished", "target": 32.0, "attained": 32.0}
+{"family": "invariant_scan", "name": "late-N12-a0.8-c64-tol0.0001-T32.jsonl.gz", "status": "finished", "target": 32.0, "attained": 32.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.15-c3-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.15-c5-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.15-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.15-c7-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.3-c3-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.3-c5-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.3-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.3-c7-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.35-c3-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.35-c5-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.35-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.35-c7-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.4-c3-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.4-c5-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.4-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.4-c7-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.44-c3-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.44-c5-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.44-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.44-c7-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.48-c3-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.48-c5-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.48-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.48-c7-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.5-c3-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.5-c5-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.5-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.5-c7-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.55-c3-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.55-c5-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.55-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.55-c7-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.65-c3-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.65-c5-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.65-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.65-c7-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.8-c3-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.8-c5-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.8-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N6-a0.8-c7-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.15-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.15-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.15-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.15-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.3-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.3-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.3-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.3-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.35-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.35-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.35-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.35-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.4-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.4-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.4-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.4-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.44-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.44-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.44-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.44-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.48-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.48-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.48-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.48-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.5-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.5-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.5-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.5-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.55-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.55-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.55-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.55-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.65-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.65-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.65-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.65-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.8-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.8-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.8-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N8-a0.8-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.15-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.15-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.15-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.15-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.15-c20-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.15-c24-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.3-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.3-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.3-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.3-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.3-c20-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.3-c24-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.35-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.35-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.35-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.35-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.35-c20-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.35-c24-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.4-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.4-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.4-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.4-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.4-c20-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.4-c24-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.44-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.44-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.44-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.44-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.44-c20-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.44-c24-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.48-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.48-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.48-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.48-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.48-c20-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.48-c24-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.5-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.5-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.5-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.5-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.5-c20-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.5-c24-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.55-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.55-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.55-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.55-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.55-c20-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.55-c24-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.65-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.65-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.65-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.65-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.65-c20-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.65-c24-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.8-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.8-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.8-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.8-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.8-c20-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.8-c24-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.15-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.15-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.15-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.15-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.15-c20-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.15-c24-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.15-c28-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.15-c40-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.15-c48-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.3-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.3-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.3-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.3-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.3-c20-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.3-c24-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.3-c28-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.3-c40-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.3-c48-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.35-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.35-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.35-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.35-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.35-c20-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.35-c24-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.35-c28-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.35-c40-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.35-c48-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.4-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.4-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.4-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.4-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.4-c20-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.4-c24-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.4-c28-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.4-c40-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.4-c48-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.44-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.44-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.44-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.44-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.44-c20-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.44-c24-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.44-c28-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.44-c40-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.44-c48-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.48-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.48-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.48-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.48-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.48-c20-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.48-c24-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.48-c28-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.48-c40-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.48-c48-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.5-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.5-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.5-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.5-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.5-c20-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.5-c24-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.5-c28-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.5-c40-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.5-c48-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.55-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.55-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.55-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.55-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.55-c20-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.55-c24-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.55-c28-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.55-c40-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.55-c48-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.65-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.65-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.65-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.65-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.65-c20-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.65-c24-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.65-c28-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.65-c40-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.65-c48-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.8-c6-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.8-c10-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.8-c12-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.8-c14-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.8-c20-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.8-c24-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.8-c28-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.8-c40-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.8-c48-tol0.0001-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.15-c16-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.15-c32-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.3-c16-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.3-c32-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.35-c16-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.35-c32-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.4-c16-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.4-c32-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.44-c16-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.44-c32-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.48-c16-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.48-c32-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.5-c16-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.5-c32-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.55-c16-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.55-c32-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.65-c16-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.65-c32-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.8-c16-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N10-a0.8-c32-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.15-c32-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.15-c64-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.3-c32-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.3-c64-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.35-c32-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.35-c64-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.4-c32-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.4-c64-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.44-c32-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.44-c64-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.48-c32-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.48-c64-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.5-c32-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.5-c64-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.55-c32-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.55-c64-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.65-c32-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.65-c64-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.8-c32-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "invariant_scan", "name": "uniform-N12-a0.8-c64-tol1e-05-T0.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "general_larger_ring", "name": "S-PCG-N6-a0.15-c4.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "general_larger_ring", "name": "S-PCG-N6-a0.15-c8.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "general_larger_ring", "name": "S-PCG-N6-a0.44-c4.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "general_larger_ring", "name": "S-PCG-N6-a0.44-c8.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "general_larger_ring", "name": "S-PCG-N6-a0.8-c4.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "general_larger_ring", "name": "S-PCG-N6-a0.8-c8.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "general_larger_ring", "name": "S-PCG-N8-a0.15-c4.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "general_larger_ring", "name": "S-PCG-N8-a0.15-c8.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "general_larger_ring", "name": "S-PCG-N8-a0.44-c4.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "general_larger_ring", "name": "S-PCG-N8-a0.44-c8.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "general_larger_ring", "name": "S-PCG-N8-a0.8-c4.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "general_larger_ring", "name": "S-PCG-N8-a0.8-c8.jsonl.gz", "status": "finished", "target": 8.0, "attained": 8.0}
+{"family": "new_replay", "name": "swssb_n6_a0.44_I_c4_s40_t0-8_i100_r1e-07_none_bridge_k1e-12", "status": "complete"}
+{"family": "new_replay", "name": "swssb_n6_a0.44_A0_c4_s40_t0-8_i100_r1e-07_none_bridge_k1e-12", "status": "complete"}
+{"family": "new_replay", "name": "swssb_n6_a0.44_E1_c4_s40_t0-8_i100_r1e-07_none_bridge_k1e-12", "status": "complete"}
+{"family": "new_replay", "name": "swssb_n6_a0.44_Ep_c4_s40_t0-8_i100_r1e-07_none_bridge_k1e-12", "status": "complete"}
+{"family": "new_replay", "name": "swssb_n6_a0.44_EII_c4_s40_t0-8_i100_r1e-07_none_bridge_k1e-12", "status": "complete"}
+{"family": "new_replay", "name": "swssb_n6_a0.44_I-active_c4_s40_t0-8_i100_r1e-07_none_bridge_k1e-12", "status": "complete"}
+{"family": "new_replay", "name": "swssb_n6_a0.8_I_c4_s40_t0-8_i100_r1e-07_none_bridge_k1e-12", "status": "complete"}
+{"family": "new_replay", "name": "swssb_n6_a0.44_I_c4_s40_t0-8_i100_r1e-07_diagonal_bridge_k1e-12", "status": "complete"}
+{"family": "new_replay", "name": "swssb_n6_a0.44_I_c4_s40_t0-8_i100_r1e-07_odd_operator_bridge_k1e-12", "status": "complete"}
+{"family": "new_replay", "name": "s120_n4_a0_II_c16_s48_t0.001-0.5_i100_r1e-07_none_bridge_k1e-12", "status": "complete"}
+{"family": "new_replay", "name": "s120_n4_a0_II_c16_s48_t0.001-0.5_i240_r1e-07_none_bridge_k1e-12", "status": "complete"}
+{"family": "new_replay", "name": "s120_n4_a0_II_c16_s48_t0.001-0.5_i800_r1e-09_none_bridge_k1e-12", "status": "complete"}
+{"family": "new_replay", "name": "s120_n4_a0_EII_c16_s48_t0.001-0.5_i100_r1e-07_none_bridge_k1e-12", "status": "complete"}
+{"family": "new_replay", "name": "s120_n4_a0_II-active_c16_s48_t0.001-0.5_i100_r1e-07_none_bridge_k1e-12", "status": "complete"}
+{"family": "new_replay", "name": "fermion_n4_a0_A0_c16_s48_t0.001-0.5_i100_r1e-07_none_bridge_k1e-12", "status": "complete"}
+{"family": "new_replay", "name": "fermion_n4_a0_E0_c16_s4_t0-0.002_i120_r1e-07_none_bridge_k1e-12", "status": "complete"}
+{"family": "new_replay", "name": "fermion_n4_a0_E0_c16_s4_t0-0.002_i120_r1e-07_none_no_bridge_k1e-12", "status": "complete"}
+{"family": "frozen_force", "name": "swssb_I_endpoint_5.0000000.npz", "status": "complete", "backend": null, "chi_h": null}
+{"family": "frozen_force", "name": "swssb_I_endpoint_5.2000000.npz", "status": "complete", "backend": null, "chi_h": null}
+{"family": "frozen_force", "name": "swssb_I_midpoint_5.5000000.npz", "status": "complete", "backend": null, "chi_h": null}
+{"family": "frozen_force", "name": "s120_II_midpoint_0.0673499.npz", "status": "complete", "backend": null, "chi_h": null}
+{"family": "frozen_force", "name": "s120_II_endpoint_0.0816151.npz", "status": "complete", "backend": null, "chi_h": null}
+{"family": "frozen_force", "name": "fermion_I_endpoint_0.0223607.npz", "status": "complete", "backend": null, "chi_h": null}
+{"family": "frozen_witness", "name": "fermion_I_endpoint_0.0223607.npz", "status": "complete", "backend": "davidson", "chi_h": 2}
+{"family": "frozen_witness", "name": "fermion_I_endpoint_0.0223607.npz", "status": "complete", "backend": "exact", "chi_h": 2}
+{"family": "frozen_witness", "name": "fermion_I_endpoint_0.0223607.npz", "status": "complete", "backend": "projected", "chi_h": 2}
+{"family": "frozen_witness", "name": "fermion_I_endpoint_0.0223607.npz", "status": "complete", "backend": "exact_projected", "chi_h": 2}
+{"family": "frozen_witness", "name": "fermion_I_endpoint_0.0223607.npz", "status": "complete", "backend": "davidson", "chi_h": 4}
+{"family": "frozen_witness", "name": "fermion_I_endpoint_0.0223607.npz", "status": "complete", "backend": "exact", "chi_h": 4}
+{"family": "frozen_witness", "name": "fermion_I_endpoint_0.5000000.npz", "status": "complete", "backend": "davidson", "chi_h": 16}
+{"family": "frozen_witness", "name": "fermion_I_endpoint_0.5000000.npz", "status": "complete", "backend": "exact", "chi_h": 16}
+{"family": "frozen_witness", "name": "fermion_I_endpoint_0.5000000.npz", "status": "complete", "backend": "projected", "chi_h": 16}
+{"family": "frozen_witness", "name": "fermion_I_endpoint_0.5000000.npz", "status": "complete", "backend": "exact_projected", "chi_h": 16}
+{"family": "frozen_witness", "name": "fermion_I_seed_0.0010000.npz", "status": "complete", "backend": "davidson", "chi_h": 16}
+{"family": "frozen_witness", "name": "fermion_I_seed_0.0010000.npz", "status": "complete", "backend": "exact", "chi_h": 16}
+{"family": "frozen_witness", "name": "fermion_I_seed_0.0010000.npz", "status": "complete", "backend": "projected", "chi_h": 16}
+{"family": "frozen_witness", "name": "fermion_I_seed_0.0010000.npz", "status": "complete", "backend": "exact_projected", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_endpoint_0.0011382.npz", "status": "complete", "backend": "davidson", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_endpoint_0.0011382.npz", "status": "complete", "backend": "exact", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_endpoint_0.0011382.npz", "status": "complete", "backend": "projected", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_endpoint_0.0011382.npz", "status": "complete", "backend": "exact_projected", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_endpoint_0.0717038.npz", "status": "complete", "backend": "davidson", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_endpoint_0.0717038.npz", "status": "complete", "backend": "exact", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_endpoint_0.0717038.npz", "status": "complete", "backend": "projected", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_endpoint_0.0717038.npz", "status": "complete", "backend": "exact_projected", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_endpoint_0.0816151.npz", "status": "complete", "backend": "davidson", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_endpoint_0.0816151.npz", "status": "complete", "backend": "exact", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_endpoint_0.0816151.npz", "status": "complete", "backend": "projected", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_endpoint_0.0816151.npz", "status": "complete", "backend": "exact_projected", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_endpoint_0.0928964.npz", "status": "complete", "backend": "davidson", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_endpoint_0.0928964.npz", "status": "complete", "backend": "exact", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_endpoint_0.0928964.npz", "status": "complete", "backend": "projected", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_endpoint_0.0928964.npz", "status": "complete", "backend": "exact_projected", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_endpoint_0.5000000.npz", "status": "complete", "backend": "davidson", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_endpoint_0.5000000.npz", "status": "complete", "backend": "exact", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_endpoint_0.5000000.npz", "status": "complete", "backend": "projected", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_endpoint_0.5000000.npz", "status": "complete", "backend": "exact_projected", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_midpoint_0.0673499.npz", "status": "complete", "backend": "davidson", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_midpoint_0.0673499.npz", "status": "complete", "backend": "exact", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_midpoint_0.0673499.npz", "status": "complete", "backend": "projected", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_midpoint_0.0673499.npz", "status": "complete", "backend": "exact_projected", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_midpoint_0.0766594.npz", "status": "complete", "backend": "davidson", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_midpoint_0.0766594.npz", "status": "complete", "backend": "exact", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_midpoint_0.0766594.npz", "status": "complete", "backend": "projected", "chi_h": 16}
+{"family": "frozen_witness", "name": "s120_II_midpoint_0.0766594.npz", "status": "complete", "backend": "exact_projected", "chi_h": 16}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_0.2000000.npz", "status": "complete", "backend": "davidson", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_0.2000000.npz", "status": "complete", "backend": "exact", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_0.2000000.npz", "status": "complete", "backend": "projected", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_0.2000000.npz", "status": "complete", "backend": "exact_projected", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_0.2000000.npz", "status": "complete", "backend": "davidson", "chi_h": 8}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_0.2000000.npz", "status": "complete", "backend": "exact", "chi_h": 8}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_5.0000000.npz", "status": "complete", "backend": "davidson", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_5.0000000.npz", "status": "complete", "backend": "exact", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_5.0000000.npz", "status": "complete", "backend": "projected", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_5.0000000.npz", "status": "complete", "backend": "exact_projected", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_5.0000000.npz", "status": "complete", "backend": "davidson", "chi_h": 8}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_5.0000000.npz", "status": "complete", "backend": "exact", "chi_h": 8}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_5.2000000.npz", "status": "complete", "backend": "davidson", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_5.2000000.npz", "status": "complete", "backend": "exact", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_5.2000000.npz", "status": "complete", "backend": "projected", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_5.2000000.npz", "status": "complete", "backend": "exact_projected", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_5.2000000.npz", "status": "complete", "backend": "davidson", "chi_h": 8}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_5.2000000.npz", "status": "complete", "backend": "exact", "chi_h": 8}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_5.6000000.npz", "status": "complete", "backend": "davidson", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_5.6000000.npz", "status": "complete", "backend": "exact", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_5.6000000.npz", "status": "complete", "backend": "projected", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_5.6000000.npz", "status": "complete", "backend": "exact_projected", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_5.6000000.npz", "status": "complete", "backend": "davidson", "chi_h": 8}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_5.6000000.npz", "status": "complete", "backend": "exact", "chi_h": 8}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_8.0000000.npz", "status": "complete", "backend": "davidson", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_8.0000000.npz", "status": "complete", "backend": "exact", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_8.0000000.npz", "status": "complete", "backend": "projected", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_8.0000000.npz", "status": "complete", "backend": "exact_projected", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_8.0000000.npz", "status": "complete", "backend": "davidson", "chi_h": 8}
+{"family": "frozen_witness", "name": "swssb_I_endpoint_8.0000000.npz", "status": "complete", "backend": "exact", "chi_h": 8}
+{"family": "frozen_witness", "name": "swssb_I_midpoint_5.1000000.npz", "status": "complete", "backend": "davidson", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_midpoint_5.1000000.npz", "status": "complete", "backend": "exact", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_midpoint_5.1000000.npz", "status": "complete", "backend": "projected", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_midpoint_5.1000000.npz", "status": "complete", "backend": "exact_projected", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_midpoint_5.1000000.npz", "status": "complete", "backend": "davidson", "chi_h": 8}
+{"family": "frozen_witness", "name": "swssb_I_midpoint_5.1000000.npz", "status": "complete", "backend": "exact", "chi_h": 8}
+{"family": "frozen_witness", "name": "swssb_I_midpoint_5.5000000.npz", "status": "complete", "backend": "davidson", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_midpoint_5.5000000.npz", "status": "complete", "backend": "exact", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_midpoint_5.5000000.npz", "status": "complete", "backend": "projected", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_midpoint_5.5000000.npz", "status": "complete", "backend": "exact_projected", "chi_h": 4}
+{"family": "frozen_witness", "name": "swssb_I_midpoint_5.5000000.npz", "status": "complete", "backend": "davidson", "chi_h": 8}
+{"family": "frozen_witness", "name": "swssb_I_midpoint_5.5000000.npz", "status": "complete", "backend": "exact", "chi_h": 8}
+{"family": "projected_preconditioner", "name": "s120_II_midpoint_0.0673499", "status": "tested_positive_range", "backend": null, "chi_h": null}
+{"family": "projected_preconditioner", "name": "s120_II_endpoint_0.0816151", "status": "excluded_signed", "backend": null, "chi_h": null}
+{"family": "projected_preconditioner", "name": "fermion_I_endpoint_0.0223607", "status": "tested_positive_range", "backend": null, "chi_h": null}
+{"family": "projected_preconditioner", "name": "fermion_I_seed_0.0010000", "status": "tested_positive_range", "backend": null, "chi_h": null}
+{"family": "reference_crosscheck", "name": "swssb_uniform", "n": 6, "time": 0.2, "status": "complete"}
+{"family": "reference_crosscheck", "name": "swssb_uniform", "n": 6, "time": 4.0, "status": "complete"}
+{"family": "reference_crosscheck", "name": "swssb_uniform", "n": 6, "time": 8.0, "status": "complete"}
+{"family": "reference_crosscheck", "name": "swssb_local", "n": 8, "time": 0.5, "status": "complete"}
+{"family": "reference_crosscheck", "name": "fermion", "n": 4, "time": 0.001, "status": "complete"}
+{"family": "reference_crosscheck", "name": "fermion", "n": 4, "time": 0.08, "status": "complete"}
+{"family": "reference_crosscheck", "name": "fermion", "n": 4, "time": 0.5, "status": "complete"}
+{"family": "reference_crosscheck", "name": "s120", "n": 4, "time": 0.001, "status": "complete"}
+{"family": "reference_crosscheck", "name": "s120", "n": 4, "time": 0.08, "status": "complete"}
+{"family": "reference_crosscheck", "name": "s120", "n": 4, "time": 0.5, "status": "complete"}
+{"family": "reference_crosscheck", "name": "native_spin", "n": 6, "time": 0.04, "status": "complete"}
+{"family": "population_lumping_crosscheck", "name": "uniform_odd", "n": 6, "alpha": 0.44, "time": 8.0, "status": "complete"}
+{"family": "population_lumping_crosscheck", "name": "uniform_odd", "n": 8, "alpha": 0.4, "time": 8.0, "status": "complete"}
+{"family": "population_lumping_crosscheck", "name": "uniform_odd", "n": 10, "alpha": 0.48, "time": 8.0, "status": "complete"}
+{"family": "population_lumping_crosscheck", "name": "uniform_odd", "n": 12, "alpha": 0.8, "time": 8.0, "status": "complete"}
+{"family": "switched_pump", "name": "fill_former_dark_orbital", "status": "complete", "target": 0.048, "attained": 0.048}
+{"family": "stored_support_audit", "name": "all_constrained_bridge_inputs", "status": "complete"}
+{"family": "optional", "name": "general_MPO_N10_N12_long_grid", "status": "skipped", "reason": "dense operator, eigenspectrum and witness diagnostics; diagonal invariant scan covers these sizes"}
+{"family": "optional", "name": "N14_N16", "status": "skipped", "reason": "size extension beyond the selected four-size grid"}
+{"family": "optional", "name": "generic_interacting_model", "status": "skipped", "reason": "priority given to the three requested physical models"}

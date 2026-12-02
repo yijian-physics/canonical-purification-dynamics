@@ -127,6 +127,40 @@ def sylvester_apply(x,f,chi):
     return tn.compress(tn.add(multiply(x,f),multiply(f,x)),chi,normalize=False)[0]
 
 
+def restarted_pcg(solution, residual, apply, precondition, combine, overlap, norm,
+                  norm_b, tolerance, maxiter, restart_every=12):
+    """Shared PCG recurrence. combine(a,b,c) returns a+c*b in the given algebra."""
+    r = residual(solution)
+    z = precondition(r)
+    p = copy.deepcopy(z)
+    rz = overlap(r, z).real
+    failure, history = False, []
+    initial_residual = norm(r) / norm_b
+    for iteration in range(0 if initial_residual < tolerance else maxiter):
+        ap = apply(p)
+        curvature = overlap(p, ap).real
+        if not np.isfinite(curvature) or curvature <= 0 or not np.isfinite(rz) or rz <= 0:
+            failure = True
+            break
+        alpha = rz / curvature
+        solution = combine(solution, p, alpha)
+        r = combine(r, ap, -alpha)
+        history.append(float(norm(r) / norm_b))
+        if history[-1] < tolerance:
+            break
+        z = precondition(r)
+        next_rz = overlap(r, z).real
+        p = combine(z, p, next_rz / rz)
+        rz = next_rz
+        if restart_every and (iteration + 1) % restart_every == 0:
+            r = residual(solution)
+            z = precondition(r)
+            p = copy.deepcopy(z)
+            rz = overlap(r, z).real
+    return solution, dict(iterations=len(history), residual=history[-1] if history else initial_residual,
+                          curvature_failure=failure, history=history)
+
+
 def pcg_force(root,rhs,chi=16,tolerance=1e-6,maxiter=100,precondition=True,initial=None,eigenvalue_floor=1e-12,restart_every=12):
     mean=float(trace(root).real)*2.**(-root.n)
     if mean<=0:raise RuntimeError('Nonpositive trace: canonical branch lost.')
@@ -136,27 +170,22 @@ def pcg_force(root,rhs,chi=16,tolerance=1e-6,maxiter=100,precondition=True,initi
     local=product_preconditioner(root,eigenvalue_floor) if precondition else None
     pre=lambda value:apply_preconditioner(value,local,chi) if local else copy.deepcopy(value)
     solution=tn.scale(root,0.) if initial is None else copy.deepcopy(initial)
-    r=tn.compress(tn.add(b,sylvester_apply(x,solution,chi),beta=-1),chi)[0]
-    z=pre(r);p=copy.deepcopy(z);rz=tn.overlap(r,z).real;failure=False;history=[]
-    initial_residual=tn.norm(r)/norm_b
-    # An already solved warm start must not be interpreted as zero curvature.
-    for iteration in range(0 if initial_residual<tolerance else maxiter):
-        ap=sylvester_apply(x,p,chi);curvature=tn.overlap(p,ap).real
-        if curvature<=0:failure=True;break
-        alpha=rz/curvature
-        solution=tn.compress(tn.add(solution,p,beta=alpha),chi)[0]
-        r=tn.compress(tn.add(r,ap,beta=-alpha),chi)[0]
-        residual=tn.norm(r)/norm_b;history.append(residual)
-        if residual<tolerance:break
-        z=pre(r);next_rz=tn.overlap(r,z).real
-        p=tn.compress(tn.add(z,p,beta=next_rz/rz),chi)[0];rz=next_rz
-        if restart_every and (iteration+1)%restart_every==0:
-            r=tn.compress(tn.add(b,sylvester_apply(x,solution,chi),beta=-1),chi)[0]
-            z=pre(r);p=copy.deepcopy(z);rz=tn.overlap(r,z).real
+
+    def combine(a, direction, weight):
+        return tn.compress(tn.add(a, direction, beta=weight), chi)[0]
+
+    def apply(value):
+        return sylvester_apply(x, value, chi)
+
+    def residual(value):
+        return combine(b, apply(value), -1.)
+
+    solution, info = restarted_pcg(solution, residual, apply, pre, combine, tn.overlap, tn.norm,
+                                   norm_b, tolerance, maxiter, restart_every)
     raw=tn.add(tn.add(multiply(x,solution),multiply(solution,x)),b,beta=-1.)
     actual=tn.norm(raw)/norm_b
-    return solution,dict(iterations=len(history),residual=history[-1] if history else initial_residual,true_residual=actual,
-                         curvature_failure=failure,converged=actual<=tolerance,history=history,mean_root_eigenvalue=mean)
+    info.update(true_residual=actual, converged=actual<=tolerance, mean_root_eigenvalue=mean)
+    return solution, info
 
 
 class MPOForce:

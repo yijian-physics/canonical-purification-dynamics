@@ -1,0 +1,87 @@
+{
+  "control": {
+    "cases": 67,
+    "status": {
+      "wall budget": 4,
+      "complete": 63
+    },
+    "smooth_steps": 11342,
+    "scored_checkpoints": 969
+  },
+  "pump": {
+    "cases": 62,
+    "status": {
+      "complete": 48,
+      "evolution_wall_budget": 14
+    },
+    "smooth_steps": 4198,
+    "scored_checkpoints": 921,
+    "hashed_root_archives": 35,
+    "archived_roots": 160
+  },
+  "connected_spin": {
+    "cases": 37,
+    "status": {
+      "completed": 37
+    },
+    "smooth_steps": 3915,
+    "force_stages": 9896,
+    "scored_checkpoints": 463,
+    "negative_part_checks": 347,
+    "hashed_journal_archive_pairs": 37
+  },
+  "independent": {
+    "observer_rows": {
+      "observer_connected_intervals.csv": 71,
+      "observer_connected_tn_12_4_1p5_8p0_0p005_0p0001_0p0009765625_2.csv": 6,
+      "observer_connected_tn_12_4_1p5_8p0_0p005_0p0001_0p0009765625_2_2_24_0_1.csv": 6,
+      "observer_product_intervals14.csv": 12,
+      "observer_pump_dense12.csv": 15,
+      "observer_size12.csv": 66,
+      "observer_size14.csv": 8
+    },
+    "dense_pump_positive_excess": 0.0,
+    "matched_rows": 204,
+    "physical_rank_floor_rows": 1560
+  },
+  "opening_and_conservation": {
+    "opening_cases": 8,
+    "opening_refinements": 32,
+    "matched_conservation_checkpoints": 56,
+    "matched_terminal_sizes": [
+      16,
+      32
+    ]
+  },
+  "block_spin": {
+    "scored_checkpoints": 1237,
+    "block_sizes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "local_journal_archive_pairs": 14,
+    "local_checkpoint_count": 198
+  },
+  "branch_and_terminal_sign": {
+    "branch_rows": {
+      "pump": 156,
+      "s120": 335
+    },
+    "pump_every_step_runs": 2,
+    "pump_every_step_points": 216,
+    "pump_every_step_matching_checkpoints": 34,
+    "pump_sector_terminal_sizes": [
+      8,
+      16,
+      24,
+      32
+    ]
+  },
+  "passed": true
+}

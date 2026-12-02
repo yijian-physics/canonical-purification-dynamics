@@ -1,0 +1,67 @@
+{
+  "source": "N14_a0.44_D32_G_product_T8_h0.1_w96_r1e-06_fixed_0.0001_residual_maxw128",
+  "t": 1.0,
+  "runs": [
+    {
+      "prefix": false,
+      "seconds": 11.664726791,
+      "info": {
+        "arm": "A",
+        "method": "ambient_product",
+        "iterations": 6,
+        "dimension": 4096,
+        "lower": 8.505865394716274e-05,
+        "upper": 0.057540471644594776,
+        "positivity_refinements": 30,
+        "full_residual": 1.1718878636448054e-07,
+        "projected_residual": 1.1718878636448054e-07,
+        "force_residual_bound": 1.1718878636448054e-07,
+        "source_remainder": 3.776413181239084e-08,
+        "forward_bound": 0.0006888704495445966,
+        "post_tangent_full": 5.960136787605215e-06,
+        "post_tangent_projected": 1.9295460479012572e-06,
+        "work_bond": 1536,
+        "work_cap": 96,
+        "force_norm": 0.3116421926518209,
+        "radial": -8.621235396757965e-08,
+        "goal": 1.9068798800858328e-08,
+        "velocity_norm": 0.3116421926518092,
+        "setup_seconds": 0.9909546659999999,
+        "seconds": 11.664343166,
+        "converged": false,
+        "warm": false
+      }
+    },
+    {
+      "prefix": true,
+      "seconds": 10.858428667,
+      "info": {
+        "arm": "A",
+        "method": "ambient_product",
+        "iterations": 6,
+        "dimension": 4096,
+        "lower": 8.505865394716274e-05,
+        "upper": 0.057540471644594776,
+        "positivity_refinements": 30,
+        "full_residual": 1.1718878636045372e-07,
+        "projected_residual": 1.1718878636045372e-07,
+        "force_residual_bound": 1.1718878636045372e-07,
+        "source_remainder": 3.7764131810649393e-08,
+        "forward_bound": 0.0006888704495209258,
+        "post_tangent_full": 5.960136787612295e-06,
+        "post_tangent_projected": 1.9295460479230183e-06,
+        "work_bond": 1536,
+        "work_cap": 96,
+        "force_norm": 0.3116421926518117,
+        "radial": -8.621239383846402e-08,
+        "goal": 1.906879880085697e-08,
+        "velocity_norm": 0.3116421926517999,
+        "setup_seconds": 0.4136166249999995,
+        "seconds": 10.857423708,
+        "converged": false,
+        "warm": false
+      },
+      "velocity_discrepancy": 3.0603678913021526e-14
+    }
+  ]
+}

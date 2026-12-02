@@ -1,0 +1,526 @@
+[
+  {
+    "adapter": {
+      "n": 16,
+      "gamma": 0.0,
+      "predictor": true,
+      "warm": true,
+      "metric": "identity",
+      "support": false,
+      "mode": "range",
+      "correction": {
+        "iterations": 0,
+        "rtol": 0.0001,
+        "trust": 0.15,
+        "range_start": true,
+        "damping": 0.0
+      },
+      "fast": true,
+      "audit_force": false,
+      "real_action": true,
+      "skip_unused_source": true,
+      "direct_round": true,
+      "state_tol": 0.0,
+      "force_tol": 1e-07
+    },
+    "config": {
+      "atol": 0.0001,
+      "cap": 40,
+      "max_cap": 40,
+      "work_factor": 1.5,
+      "opening": 0.0001,
+      "step": 0.02,
+      "max_dt": 1.0,
+      "positivity": true,
+      "positivity_tol": 0.01,
+      "adaptive_bond": false,
+      "adaptive_time": true,
+      "time_first": true,
+      "reuse_endpoint_force": true,
+      "integrator": "bs32",
+      "seconds": 20,
+      "max_steps": 40,
+      "bond_fraction": 0.3,
+      "solver": {
+        "iterations": 24,
+        "rtol": 1e-05,
+        "damping": 0.0,
+        "restart": 24
+      }
+    },
+    "rows": [
+      {
+        "n": 16,
+        "gamma": 0.0,
+        "state_tol": 0.0,
+        "t": 0.0,
+        "kind": "initial",
+        "accepted": true,
+        "h": null,
+        "error": null,
+        "compression": null,
+        "bond": 1,
+        "reason": null,
+        "dimensions": [],
+        "seconds": 0.0
+      },
+      {
+        "n": 16,
+        "gamma": 0.0,
+        "state_tol": 0.0,
+        "t": 0.0001,
+        "kind": "opening",
+        "accepted": true,
+        "h": 0.0001,
+        "error": 0.0,
+        "compression": 4.004617794808064e-09,
+        "bond": 40,
+        "reason": null,
+        "dimensions": [],
+        "seconds": 0.41135775
+      },
+      {
+        "n": 16,
+        "gamma": 0.0,
+        "state_tol": 0.0,
+        "t": 0.00030000000000000003,
+        "kind": "step",
+        "accepted": true,
+        "h": 0.0002,
+        "error": 3.921601468706249e-06,
+        "compression": 5.2257551128273614e-08,
+        "bond": 40,
+        "reason": null,
+        "dimensions": [
+          186880,
+          186880,
+          186880,
+          186880
+        ],
+        "seconds": 1.6099345
+      },
+      {
+        "n": 16,
+        "gamma": 0.0,
+        "state_tol": 0.0,
+        "t": 0.0007000000000000001,
+        "kind": "step",
+        "accepted": true,
+        "h": 0.0004,
+        "error": 8.028604368629901e-06,
+        "compression": 1.1962557016395404e-07,
+        "bond": 40,
+        "reason": null,
+        "dimensions": [
+          null,
+          186880,
+          186880,
+          186880
+        ],
+        "seconds": 2.6109720000000003
+      },
+      {
+        "n": 16,
+        "gamma": 0.0,
+        "state_tol": 0.0,
+        "t": 0.001,
+        "kind": "step",
+        "accepted": true,
+        "h": 0.0002999999999999999,
+        "error": 1.5792130847046913e-06,
+        "compression": 1.0076564765705673e-07,
+        "bond": 40,
+        "reason": null,
+        "dimensions": [
+          null,
+          186880,
+          186880,
+          186880
+        ],
+        "seconds": 3.556487333
+      },
+      {
+        "n": 16,
+        "gamma": 0.0,
+        "state_tol": 0.0,
+        "t": 0.0015999999999999999,
+        "kind": "step",
+        "accepted": true,
+        "h": 0.0005999999999999998,
+        "error": 6.633505027139156e-06,
+        "compression": 2.6032870396954224e-07,
+        "bond": 40,
+        "reason": null,
+        "dimensions": [
+          null,
+          186880,
+          186880,
+          186880
+        ],
+        "seconds": 4.559907958
+      },
+      {
+        "n": 16,
+        "gamma": 0.0,
+        "state_tol": 0.0,
+        "t": 0.0027999999999999995,
+        "kind": "step",
+        "accepted": true,
+        "h": 0.0011999999999999997,
+        "error": 2.4087173194774943e-05,
+        "compression": 6.621207874903325e-07,
+        "bond": 40,
+        "reason": null,
+        "dimensions": [
+          null,
+          186880,
+          186880,
+          186880
+        ],
+        "seconds": 5.538320958
+      },
+      {
+        "n": 16,
+        "gamma": 0.0,
+        "state_tol": 0.0,
+        "t": 0.004535781853164404,
+        "kind": "step",
+        "accepted": true,
+        "h": 0.001735781853164404,
+        "error": 3.405973380516361e-05,
+        "compression": 1.186368850940895e-06,
+        "bond": 40,
+        "reason": null,
+        "dimensions": [
+          null,
+          186880,
+          186880,
+          186880
+        ],
+        "seconds": 6.554356291
+      },
+      {
+        "n": 16,
+        "gamma": 0.0,
+        "state_tol": 0.0,
+        "t": 0.006772736796651951,
+        "kind": "step",
+        "accepted": true,
+        "h": 0.002236954943487547,
+        "error": 3.824534063515372e-05,
+        "compression": 1.6201013972248992e-06,
+        "bond": 40,
+        "reason": null,
+        "dimensions": [
+          null,
+          186880,
+          186880,
+          186880
+        ],
+        "seconds": 7.5884603330000004
+      },
+      {
+        "n": 16,
+        "gamma": 0.0,
+        "state_tol": 0.0,
+        "t": 0.009546313846041102,
+        "kind": "step",
+        "accepted": true,
+        "h": 0.0027735770493891527,
+        "error": 4.210613666566326e-05,
+        "compression": 2.4259908503575354e-06,
+        "bond": 40,
+        "reason": null,
+        "dimensions": [
+          null,
+          186880,
+          186880,
+          186880
+        ],
+        "seconds": 8.598623916000001
+      },
+      {
+        "n": 16,
+        "gamma": 0.0,
+        "state_tol": 0.0,
+        "t": 0.01,
+        "kind": "step",
+        "accepted": true,
+        "h": 0.00045368615395889773,
+        "error": 1.4245514399258415e-07,
+        "compression": 3.212055910729744e-07,
+        "bond": 40,
+        "reason": null,
+        "dimensions": [
+          null,
+          186880,
+          186880,
+          186880
+        ],
+        "seconds": 9.649774957
+      }
+    ]
+  },
+  {
+    "adapter": {
+      "n": 16,
+      "gamma": 0.0,
+      "predictor": true,
+      "warm": true,
+      "metric": "identity",
+      "support": false,
+      "mode": "range",
+      "correction": {
+        "iterations": 0,
+        "rtol": 0.0001,
+        "trust": 0.15,
+        "range_start": true,
+        "damping": 0.0
+      },
+      "fast": true,
+      "audit_force": false,
+      "real_action": true,
+      "skip_unused_source": true,
+      "direct_round": true,
+      "state_tol": 1e-06,
+      "force_tol": 1e-07
+    },
+    "config": {
+      "atol": 0.0001,
+      "cap": 40,
+      "max_cap": 40,
+      "work_factor": 1.5,
+      "opening": 0.0001,
+      "step": 0.02,
+      "max_dt": 1.0,
+      "positivity": true,
+      "positivity_tol": 0.01,
+      "adaptive_bond": false,
+      "adaptive_time": true,
+      "time_first": true,
+      "reuse_endpoint_force": true,
+      "integrator": "bs32",
+      "seconds": 20,
+      "max_steps": 40,
+      "bond_fraction": 0.3,
+      "solver": {
+        "iterations": 24,
+        "rtol": 1e-05,
+        "damping": 0.0,
+        "restart": 24
+      }
+    },
+    "rows": [
+      {
+        "n": 16,
+        "gamma": 0.0,
+        "state_tol": 1e-06,
+        "t": 0.0,
+        "kind": "initial",
+        "accepted": true,
+        "h": null,
+        "error": null,
+        "compression": null,
+        "bond": 1,
+        "reason": null,
+        "dimensions": [],
+        "seconds": 0.0
+      },
+      {
+        "n": 16,
+        "gamma": 0.0,
+        "state_tol": 1e-06,
+        "t": 0.0001,
+        "kind": "opening",
+        "accepted": true,
+        "h": 0.0001,
+        "error": 0.0,
+        "compression": 4.004617794808064e-09,
+        "bond": 40,
+        "reason": null,
+        "dimensions": [],
+        "seconds": 0.3760348750000002
+      },
+      {
+        "n": 16,
+        "gamma": 0.0,
+        "state_tol": 1e-06,
+        "t": 0.00030000000000000003,
+        "kind": "step",
+        "accepted": true,
+        "h": 0.0002,
+        "error": 3.904041618821227e-06,
+        "compression": 8.158506463541702e-07,
+        "bond": 25,
+        "reason": null,
+        "dimensions": [
+          186880,
+          58360,
+          71376,
+          59000
+        ],
+        "seconds": 1.1882947500000007
+      },
+      {
+        "n": 16,
+        "gamma": 0.0,
+        "state_tol": 1e-06,
+        "t": 0.0007000000000000001,
+        "kind": "step",
+        "accepted": true,
+        "h": 0.0004,
+        "error": 8.043205558534803e-06,
+        "compression": 8.501773898636118e-07,
+        "bond": 29,
+        "reason": null,
+        "dimensions": [
+          null,
+          70956,
+          82812,
+          80392
+        ],
+        "seconds": 1.7429629579999997
+      },
+      {
+        "n": 16,
+        "gamma": 0.0,
+        "state_tol": 1e-06,
+        "t": 0.001,
+        "kind": "step",
+        "accepted": true,
+        "h": 0.0002999999999999999,
+        "error": 1.5663161100964876e-06,
+        "compression": 7.936246316470169e-07,
+        "bond": 29,
+        "reason": null,
+        "dimensions": [
+          null,
+          88008,
+          85648,
+          78544
+        ],
+        "seconds": 2.309454833
+      },
+      {
+        "n": 16,
+        "gamma": 0.0,
+        "state_tol": 1e-06,
+        "t": 0.0015999999999999999,
+        "kind": "step",
+        "accepted": true,
+        "h": 0.0005999999999999998,
+        "error": 6.641844277461113e-06,
+        "compression": 8.188739084962774e-07,
+        "bond": 30,
+        "reason": null,
+        "dimensions": [
+          null,
+          103920,
+          94344,
+          86424
+        ],
+        "seconds": 2.999791041
+      },
+      {
+        "n": 16,
+        "gamma": 0.0,
+        "state_tol": 1e-06,
+        "t": 0.0027999999999999995,
+        "kind": "step",
+        "accepted": true,
+        "h": 0.0011999999999999997,
+        "error": 2.407297757381612e-05,
+        "compression": 8.232708282263769e-07,
+        "bond": 40,
+        "reason": null,
+        "dimensions": [
+          null,
+          119832,
+          152816,
+          152540
+        ],
+        "seconds": 3.8769065830000002
+      },
+      {
+        "n": 16,
+        "gamma": 0.0,
+        "state_tol": 1e-06,
+        "t": 0.0045361229778319145,
+        "kind": "step",
+        "accepted": true,
+        "h": 0.0017361229778319154,
+        "error": 3.409830879514701e-05,
+        "compression": 1.0037630586012698e-06,
+        "bond": 40,
+        "reason": null,
+        "dimensions": [
+          null,
+          159424,
+          170580,
+          168996
+        ],
+        "seconds": 4.813107583000001
+      },
+      {
+        "n": 16,
+        "gamma": 0.0,
+        "state_tol": 1e-06,
+        "t": 0.0067726735085531595,
+        "kind": "step",
+        "accepted": true,
+        "h": 0.0022365505307212455,
+        "error": 3.822860050785556e-05,
+        "compression": 1.42247624172257e-06,
+        "bond": 40,
+        "reason": null,
+        "dimensions": [
+          null,
+          174336,
+          176536,
+          173344
+        ],
+        "seconds": 5.721590292000002
+      },
+      {
+        "n": 16,
+        "gamma": 0.0,
+        "state_tol": 1e-06,
+        "t": 0.009546153844041273,
+        "kind": "step",
+        "accepted": true,
+        "h": 0.0027734803354881135,
+        "error": 4.210690132409893e-05,
+        "compression": 2.1917342960662604e-06,
+        "bond": 40,
+        "reason": null,
+        "dimensions": [
+          null,
+          177860,
+          179320,
+          178348
+        ],
+        "seconds": 6.686849584000001
+      },
+      {
+        "n": 16,
+        "gamma": 0.0,
+        "state_tol": 1e-06,
+        "t": 0.01,
+        "kind": "step",
+        "accepted": true,
+        "h": 0.00045384615595872764,
+        "error": 1.4261611278705385e-07,
+        "compression": 4.979812548399889e-07,
+        "bond": 40,
+        "reason": null,
+        "dimensions": [
+          null,
+          175328,
+          174336,
+          174336
+        ],
+        "seconds": 7.712939417000001
+      }
+    ]
+  }
+]

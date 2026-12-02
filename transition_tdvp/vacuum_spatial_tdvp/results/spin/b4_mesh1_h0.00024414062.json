@@ -1,0 +1,158 @@
+{
+  "width": 4,
+  "mesh": 1.0,
+  "opening": 0.000244140625,
+  "stop": 32.0,
+  "steps": [
+    {
+      "stages": 0,
+      "steps": 0,
+      "negative_correction_max": 0.0,
+      "normalization_change_max": 0.0,
+      "discarded_source_norm_max": 0.0,
+      "min_trial_eigenvalue": 0.0,
+      "total_scaled_density_defect": 0.0,
+      "seconds": 0.0
+    },
+    {
+      "stages": 0,
+      "steps": 0,
+      "negative_correction_max": 0.0,
+      "normalization_change_max": 0.0,
+      "discarded_source_norm_max": 0.0,
+      "min_trial_eigenvalue": 0.0,
+      "total_scaled_density_defect": 1.9239639687666368e-15,
+      "seconds": 0.00022941700000000953
+    },
+    {
+      "stages": 4,
+      "steps": 1,
+      "negative_correction_max": 0.0,
+      "normalization_change_max": 3.4836177875696706e-07,
+      "discarded_source_norm_max": 0.0,
+      "min_trial_eigenvalue": 0.0,
+      "total_scaled_density_defect": 3.257275288136716e-06,
+      "seconds": 0.0005928749999999927
+    },
+    {
+      "stages": 12,
+      "steps": 3,
+      "negative_correction_max": 0.0,
+      "normalization_change_max": 3.4836177875696706e-07,
+      "discarded_source_norm_max": 0.0,
+      "min_trial_eigenvalue": 0.0,
+      "total_scaled_density_defect": 5.382595938760216e-06,
+      "seconds": 0.0010914169999999834
+    },
+    {
+      "stages": 28,
+      "steps": 7,
+      "negative_correction_max": 0.0,
+      "normalization_change_max": 3.4836177875696706e-07,
+      "discarded_source_norm_max": 0.0,
+      "min_trial_eigenvalue": 0.0,
+      "total_scaled_density_defect": 6.488204564342556e-06,
+      "seconds": 0.0021297919999999637
+    },
+    {
+      "stages": 60,
+      "steps": 15,
+      "negative_correction_max": 0.0,
+      "normalization_change_max": 3.4836177875696706e-07,
+      "discarded_source_norm_max": 0.0,
+      "min_trial_eigenvalue": 0.0,
+      "total_scaled_density_defect": 6.684354030565341e-06,
+      "seconds": 0.004170624999999983
+    },
+    {
+      "stages": 88,
+      "steps": 22,
+      "negative_correction_max": 0.0,
+      "normalization_change_max": 3.4836177875696706e-07,
+      "discarded_source_norm_max": 0.0,
+      "min_trial_eigenvalue": 0.0,
+      "total_scaled_density_defect": 6.713907820340373e-06,
+      "seconds": 0.005996208000000003
+    },
+    {
+      "stages": 128,
+      "steps": 32,
+      "negative_correction_max": 0.0,
+      "normalization_change_max": 3.4836177875696706e-07,
+      "discarded_source_norm_max": 0.0,
+      "min_trial_eigenvalue": 0.0,
+      "total_scaled_density_defect": 6.767531346357835e-06,
+      "seconds": 0.008740582999999968
+    },
+    {
+      "stages": 180,
+      "steps": 45,
+      "negative_correction_max": 0.0,
+      "normalization_change_max": 3.4836177875696706e-07,
+      "discarded_source_norm_max": 0.0,
+      "min_trial_eigenvalue": 0.0,
+      "total_scaled_density_defect": 6.784401423680723e-06,
+      "seconds": 0.013120791999999992
+    },
+    {
+      "stages": 256,
+      "steps": 64,
+      "negative_correction_max": 0.0,
+      "normalization_change_max": 3.4836177875696706e-07,
+      "discarded_source_norm_max": 0.0,
+      "min_trial_eigenvalue": 0.0,
+      "total_scaled_density_defect": 6.7860892639009574e-06,
+      "seconds": 0.018887875
+    },
+    {
+      "stages": 360,
+      "steps": 90,
+      "negative_correction_max": 0.0,
+      "normalization_change_max": 3.4836177875696706e-07,
+      "discarded_source_norm_max": 0.0,
+      "min_trial_eigenvalue": 0.0,
+      "total_scaled_density_defect": 6.7862053523005775e-06,
+      "seconds": 0.029007958
+    },
+    {
+      "stages": 508,
+      "steps": 127,
+      "negative_correction_max": 0.0,
+      "normalization_change_max": 3.4836177875696706e-07,
+      "discarded_source_norm_max": 0.0,
+      "min_trial_eigenvalue": 0.0,
+      "total_scaled_density_defect": 6.786205666553421e-06,
+      "seconds": 0.04314204199999999
+    },
+    {
+      "stages": 716,
+      "steps": 179,
+      "negative_correction_max": 0.0,
+      "normalization_change_max": 3.4836177875696706e-07,
+      "discarded_source_norm_max": 0.0,
+      "min_trial_eigenvalue": 0.0,
+      "total_scaled_density_defect": 6.786205798275122e-06,
+      "seconds": 0.05965216699999998
+    },
+    {
+      "stages": 1012,
+      "steps": 253,
+      "negative_correction_max": 0.0,
+      "normalization_change_max": 3.4836177875696706e-07,
+      "discarded_source_norm_max": 0.0,
+      "min_trial_eigenvalue": 0.0,
+      "total_scaled_density_defect": 6.786205918560038e-06,
+      "seconds": 0.07809804199999998
+    },
+    {
+      "stages": 1440,
+      "steps": 360,
+      "negative_correction_max": 0.0,
+      "normalization_change_max": 3.4836177875696706e-07,
+      "discarded_source_norm_max": 0.0,
+      "min_trial_eigenvalue": 0.0,
+      "total_scaled_density_defect": 6.786205918611645e-06,
+      "seconds": 0.10887866699999998
+    }
+  ]
+}

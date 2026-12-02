@@ -1,0 +1,148 @@
+{
+  "width": 8,
+  "mesh": 1.0,
+  "opening": 0.0009765625,
+  "stop": 32.0,
+  "steps": [
+    {
+      "stages": 0,
+      "steps": 0,
+      "negative_correction_max": 0.0,
+      "normalization_change_max": 0.0,
+      "discarded_source_norm_max": 0.0,
+      "min_trial_eigenvalue": 0.0,
+      "total_scaled_density_defect": 0.0,
+      "seconds": 0.0
+    },
+    {
+      "stages": 0,
+      "steps": 0,
+      "negative_correction_max": 0.0,
+      "normalization_change_max": 0.0,
+      "discarded_source_norm_max": 0.0,
+      "min_trial_eigenvalue": 0.0,
+      "total_scaled_density_defect": 9.046875560190941e-14,
+      "seconds": 0.008499707999999995
+    },
+    {
+      "stages": 8,
+      "steps": 2,
+      "negative_correction_max": 3.525063072723719e-08,
+      "normalization_change_max": 6.163351162769004e-07,
+      "discarded_source_norm_max": 2.68085399715491e-12,
+      "min_trial_eigenvalue": -3.525063072723719e-08,
+      "total_scaled_density_defect": 2.8042371740548097e-05,
+      "seconds": 0.06816662499999993
+    },
+    {
+      "stages": 24,
+      "steps": 6,
+      "negative_correction_max": 3.525063072723719e-08,
+      "normalization_change_max": 6.163351162769004e-07,
+      "discarded_source_norm_max": 2.68085399715491e-12,
+      "min_trial_eigenvalue": -3.525063072723719e-08,
+      "total_scaled_density_defect": 3.9340551296115434e-05,
+      "seconds": 0.18091616599999982
+    },
+    {
+      "stages": 56,
+      "steps": 14,
+      "negative_correction_max": 3.525063072723719e-08,
+      "normalization_change_max": 6.163351162769004e-07,
+      "discarded_source_norm_max": 2.68085399715491e-12,
+      "min_trial_eigenvalue": -3.525063072723719e-08,
+      "total_scaled_density_defect": 4.048806120502938e-05,
+      "seconds": 0.40760012499999965
+    },
+    {
+      "stages": 84,
+      "steps": 21,
+      "negative_correction_max": 3.525063072723719e-08,
+      "normalization_change_max": 6.163351162769004e-07,
+      "discarded_source_norm_max": 2.68085399715491e-12,
+      "min_trial_eigenvalue": -3.525063072723719e-08,
+      "total_scaled_density_defect": 4.067985788711738e-05,
+      "seconds": 0.6265356249999994
+    },
+    {
+      "stages": 124,
+      "steps": 31,
+      "negative_correction_max": 3.525063072723719e-08,
+      "normalization_change_max": 6.163351162769004e-07,
+      "discarded_source_norm_max": 2.68085399715491e-12,
+      "min_trial_eigenvalue": -3.525063072723719e-08,
+      "total_scaled_density_defect": 4.094420224553355e-05,
+      "seconds": 0.9242366660000001
+    },
+    {
+      "stages": 176,
+      "steps": 44,
+      "negative_correction_max": 3.525063072723719e-08,
+      "normalization_change_max": 6.163351162769004e-07,
+      "discarded_source_norm_max": 2.68085399715491e-12,
+      "min_trial_eigenvalue": -3.525063072723719e-08,
+      "total_scaled_density_defect": 4.100278364519655e-05,
+      "seconds": 1.3139056249999999
+    },
+    {
+      "stages": 252,
+      "steps": 63,
+      "negative_correction_max": 3.525063072723719e-08,
+      "normalization_change_max": 6.163351162769004e-07,
+      "discarded_source_norm_max": 2.68085399715491e-12,
+      "min_trial_eigenvalue": -3.525063072723719e-08,
+      "total_scaled_density_defect": 4.1006052309489605e-05,
+      "seconds": 1.8888898749999998
+    },
+    {
+      "stages": 356,
+      "steps": 89,
+      "negative_correction_max": 3.525063072723719e-08,
+      "normalization_change_max": 6.163351162769004e-07,
+      "discarded_source_norm_max": 2.68085399715491e-12,
+      "min_trial_eigenvalue": -3.525063072723719e-08,
+      "total_scaled_density_defect": 4.100629340384282e-05,
+      "seconds": 2.7180920829999997
+    },
+    {
+      "stages": 504,
+      "steps": 126,
+      "negative_correction_max": 3.525063072723719e-08,
+      "normalization_change_max": 6.163351162769004e-07,
+      "discarded_source_norm_max": 2.68085399715491e-12,
+      "min_trial_eigenvalue": -3.525063072723719e-08,
+      "total_scaled_density_defect": 4.100629413723665e-05,
+      "seconds": 3.8130752079999994
+    },
+    {
+      "stages": 712,
+      "steps": 178,
+      "negative_correction_max": 3.525063072723719e-08,
+      "normalization_change_max": 6.163351162769004e-07,
+      "discarded_source_norm_max": 2.68085399715491e-12,
+      "min_trial_eigenvalue": -3.525063072723719e-08,
+      "total_scaled_density_defect": 4.1006294409935836e-05,
+      "seconds": 5.3163941659999985
+    },
+    {
+      "stages": 1008,
+      "steps": 252,
+      "negative_correction_max": 3.525063072723719e-08,
+      "normalization_change_max": 6.163351162769004e-07,
+      "discarded_source_norm_max": 2.68085399715491e-12,
+      "min_trial_eigenvalue": -3.525063072723719e-08,
+      "total_scaled_density_defect": 4.100629477936656e-05,
+      "seconds": 7.380546665999999
+    },
+    {
+      "stages": 1436,
+      "steps": 359,
+      "negative_correction_max": 3.525063072723719e-08,
+      "normalization_change_max": 6.163351162769004e-07,
+      "discarded_source_norm_max": 2.68085399715491e-12,
+      "min_trial_eigenvalue": -3.525063072723719e-08,
+      "total_scaled_density_defect": 4.100629529768328e-05,
+      "seconds": 10.076492540999999
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "n": 12,
+  "t": 32.0,
+  "degree": 0,
+  "cap": 4,
+  "root_bond": 1,
+  "peak_bond": 1,
+  "lower": 1.0,
+  "upper": 1.0,
+  "cp_bound": 6.362171856298563e-54,
+  "seconds": 0.00037791600000003367,
+  "method": "dyadic stationary identity",
+  "arithmetic": "outward rational bound",
+  "rounding": 0.0,
+  "density_rms": 2.0063233106610834e-54,
+  "status": "returned",
+  "case": {
+    "n": 12,
+    "t": 32.0,
+    "degree": 2,
+    "cap": 4,
+    "check_square": true,
+    "spectral": "basic"
+  },
+  "elapsed": 0.0004261670000000328,
+  "process_peak_bytes": 54607872
+}

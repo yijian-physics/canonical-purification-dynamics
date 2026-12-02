@@ -1,0 +1,54 @@
+[
+  {
+    "model": "s120",
+    "arm": "S-II-P",
+    "record": "s120_N4_S-II-P_chi16_h0.0001_k4_adaptive_a0.44_w16_rtol1e-06_refresh.jsonl.gz",
+    "attained": 0.0014,
+    "requested": 0.0014,
+    "cp": 1.4745932166263167e-06,
+    "peak_cp": 1.4829460090555278e-06,
+    "max_score_change": 0.0,
+    "n_checked": 7,
+    "same_count": true,
+    "seconds": 3.849970042
+  },
+  {
+    "model": "s120",
+    "arm": "S-PCG",
+    "record": "s120_N4_S-PCG_chi16_h0.0001_k4_adaptive_a0.44_w16_rtol1e-06_refresh.jsonl.gz",
+    "attained": 0.0014,
+    "requested": 0.0014,
+    "cp": 1.4707795075093373e-06,
+    "peak_cp": 1.4798597582747198e-06,
+    "max_score_change": 0.0,
+    "n_checked": 7,
+    "same_count": true,
+    "seconds": 30.985976375
+  },
+  {
+    "model": "fermion",
+    "arm": "S-II-P",
+    "record": "fermion_N4_S-II-P_chi16_h0.0001_k4_adaptive_a0.44_w16_rtol1e-06_occupied.jsonl.gz",
+    "attained": 0.0014,
+    "requested": 0.0014,
+    "cp": 8.233967950101078e-06,
+    "peak_cp": 8.233967950101078e-06,
+    "max_score_change": 0.0,
+    "n_checked": 5,
+    "same_count": true,
+    "seconds": 2.9543099159999997
+  },
+  {
+    "model": "fermion",
+    "arm": "S-PCG",
+    "record": "fermion_N4_S-PCG_chi16_h0.0001_k4_adaptive_a0.44_w16_rtol1e-06.jsonl.gz",
+    "attained": 0.0014,
+    "requested": 0.0014,
+    "cp": 8.244501645042442e-06,
+    "peak_cp": 8.244501645042442e-06,
+    "max_score_change": 0.0,
+    "n_checked": 5,
+    "same_count": true,
+    "seconds": 5.347414790999999
+  }
+]

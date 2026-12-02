@@ -1,0 +1,147 @@
+{
+  "model": "pump",
+  "n": 6,
+  "cap": 64,
+  "mesh": 0.1,
+  "opening": 0.00390625,
+  "cutoff": 1e-08,
+  "scheme": "guarded",
+  "requested": 8.0,
+  "reached": 8.0,
+  "status": "complete",
+  "steps": 134,
+  "evolution_seconds": 4.824062208000001,
+  "scoring_seconds": 0.052316582999992534,
+  "records": [
+    {
+      "t": 0.0,
+      "steps": 0,
+      "signed": 0.0,
+      "negative": 0.0,
+      "norm": 1.0,
+      "bond": 64,
+      "projected_out": 0.0,
+      "discard": 0.0
+    },
+    {
+      "t": 0.00390625,
+      "steps": 0,
+      "signed": 3.251003148359214e-16,
+      "negative": 2.1210317797840045e-17,
+      "norm": 1.0,
+      "bond": 64,
+      "projected_out": 0.0,
+      "discard": 0.0
+    },
+    {
+      "t": 0.005,
+      "steps": 3,
+      "signed": 2.0408725747175408e-09,
+      "negative": 2.045073861258234e-17,
+      "norm": 1.0000000000000002,
+      "bond": 64,
+      "projected_out": 0.0,
+      "discard": 0.0
+    },
+    {
+      "t": 0.01,
+      "steps": 11,
+      "signed": 1.0802331757442232e-08,
+      "negative": 3.3473549680672446e-17,
+      "norm": 0.9999999999999999,
+      "bond": 64,
+      "projected_out": 0.0,
+      "discard": 0.0
+    },
+    {
+      "t": 0.025,
+      "steps": 21,
+      "signed": 3.1853535566242666e-08,
+      "negative": 2.9561305439867854e-17,
+      "norm": 1.0,
+      "bond": 64,
+      "projected_out": 0.0,
+      "discard": 0.0
+    },
+    {
+      "t": 0.05,
+      "steps": 29,
+      "signed": 7.492314183469768e-08,
+      "negative": 1.039575932339195e-16,
+      "norm": 1.0,
+      "bond": 64,
+      "projected_out": 0.0,
+      "discard": 0.0
+    },
+    {
+      "t": 0.1,
+      "steps": 37,
+      "signed": 1.8698382154866389e-07,
+      "negative": 6.29304825183025e-17,
+      "norm": 0.9999999999999999,
+      "bond": 64,
+      "projected_out": 0.0,
+      "discard": 0.0
+    },
+    {
+      "t": 0.25,
+      "steps": 47,
+      "signed": 6.834907525224236e-07,
+      "negative": 1.1510540528979888e-16,
+      "norm": 1.0,
+      "bond": 64,
+      "projected_out": 0.0,
+      "discard": 0.0
+    },
+    {
+      "t": 0.5,
+      "steps": 55,
+      "signed": 2.0289788023242755e-06,
+      "negative": 1.2391255884587604e-16,
+      "norm": 0.9999999999999999,
+      "bond": 64,
+      "projected_out": 0.0,
+      "discard": 0.0
+    },
+    {
+      "t": 1.0,
+      "steps": 63,
+      "signed": 4.659803993572788e-06,
+      "negative": 1.6177365239275934e-16,
+      "norm": 1.0,
+      "bond": 64,
+      "projected_out": 0.0,
+      "discard": 0.0
+    },
+    {
+      "t": 2.0,
+      "steps": 73,
+      "signed": 1.6163525526220506e-06,
+      "negative": 1.1075541248704292e-16,
+      "norm": 0.9999999999999999,
+      "bond": 64,
+      "projected_out": 0.0,
+      "discard": 0.0
+    },
+    {
+      "t": 4.0,
+      "steps": 93,
+      "signed": 2.931655958567702e-07,
+      "negative": 1.2690754956122617e-16,
+      "norm": 1.0,
+      "bond": 64,
+      "projected_out": 0.0,
+      "discard": 0.0
+    },
+    {
+      "t": 8.0,
+      "steps": 134,
+      "signed": 1.21228531084367e-07,
+      "negative": 7.551683464287425e-17,
+      "norm": 0.9999999999999998,
+      "bond": 64,
+      "projected_out": 0.0,
+      "discard": 0.0
+    }
+  ]
+}

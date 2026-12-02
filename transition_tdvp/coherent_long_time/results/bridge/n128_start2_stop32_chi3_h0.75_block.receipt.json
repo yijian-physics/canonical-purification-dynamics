@@ -1,0 +1,9 @@
+{
+  "file": "n128_start2_stop32_chi3_h0.75_block.npz",
+  "sha256": "899e2ebc56c84ccc57bdc0776c8d53f29c06af0482cdeb13723ed7d4db8b9a02",
+  "journal": "n128_start2_stop32_chi3_h0.75_block.json.gz",
+  "journal_sha256": "dbabe41e2844687be83647abba0227dd353acfff0bdf936680cca6d2ad61e64a",
+  "replayed_checkpoints": 43,
+  "max_checkpoint_bound": 6.526405024842358e-06,
+  "terminal_bound": 2.2903415130617775e-06
+}

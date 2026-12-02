@@ -1,0 +1,56 @@
+{
+  "n": 4,
+  "t": 0.02,
+  "degree": 32,
+  "cap": 16,
+  "method": "positive Chebyshev",
+  "lower": 5.429836994778597e-08,
+  "upper": 13.84790518194985,
+  "row_radius": 13.491882408697414,
+  "polynomial_lower": 0.036446749925339805,
+  "uniform_tail": 0.036446749925339805,
+  "rounding": 1.002771770849923e-16,
+  "normalization": 6.968976927512749e-05,
+  "density_rms": 0.002465879672846991,
+  "residual_bound": 0.04972731428804355,
+  "cp_bound": 0.03651643969461503,
+  "root_bond": 32,
+  "peak_bond": 1024,
+  "seconds": 0.05293562499999993,
+  "target": 0.001,
+  "status": "unresolved",
+  "proposals": [
+    {
+      "degree": 6,
+      "cap": 6,
+      "cp_bound": 0.1851825258523968,
+      "seconds": 0.228000459
+    },
+    {
+      "degree": 12,
+      "cap": 8,
+      "cp_bound": 0.10108149692953977,
+      "seconds": 0.014832334000000058
+    },
+    {
+      "degree": 20,
+      "cap": 12,
+      "cp_bound": 0.059081731948575224,
+      "seconds": 0.03503841699999999
+    },
+    {
+      "degree": 32,
+      "cap": 16,
+      "cp_bound": 0.03651643969461503,
+      "seconds": 0.05293562499999993
+    }
+  ],
+  "wall": 0.33093862499999993,
+  "require_positive": false,
+  "signed": 0.01067798521715185,
+  "density": 0.0005791702515003453,
+  "negative": 0.0,
+  "spectral_low": 6.303811068143198e-05,
+  "spectral_high": 13.722358758963543,
+  "worker_peak_bytes": 59506688
+}

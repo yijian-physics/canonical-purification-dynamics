@@ -1,0 +1,18 @@
+{
+  "raw_signed_upper": 8.401144291061294e-05,
+  "hermitian_norm_before": 0.9999999967090366,
+  "weight": 0.5000000016454818,
+  "signed_normalized_upper": 8.401144298473122e-05,
+  "bond": 256,
+  "tensor_bytes": 115630336,
+  "arithmetic": "real-arithmetic signed bound evaluated in binary64",
+  "n": 32,
+  "t": 8.0,
+  "raw_bond": 128,
+  "modal_upper": "8.2133857770442859291848213162848473432063403440363E-16",
+  "raw_archive": "../pump/n32_T8_physical.npz",
+  "raw_archive_sha256": "ab82f34e1b133f5c5253b29355102a73ddbe50058c2e4ad57ede5a9837dcd184",
+  "normalized_qr_norm": 0.9999999999999998,
+  "seconds": 0.04565579099999997,
+  "process_peak_bytes_through_verification": 346406912
+}

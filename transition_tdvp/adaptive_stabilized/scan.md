@@ -1,0 +1,81 @@
+# SWSSB accuracy across size, rate and bond
+
+At twelve sites and global root error target 0.001, the smallest successful tested endpoint bonds were 20, 24 and 20 at scrambling rates 0.15, 0.44 and 0.80. Independent Schmidt spectra require bonds of at least 18, 21 and 18. A direct normalized parity-preserving TT-SVD achieved the target at 20, 24 and 20 on the tested grid. At six sites the same error target required bond eight at all three rates. Enhanced finite-chain representation cost is visible in the spectra and trajectories, with a broad maximum that depends on the observable, size and time. [Measured bond thresholds](results/scan/bonds.csv) · [All final and peak errors](results/scan/endpoints.csv)
+
+![Endpoint and observation-path bond thresholds by size and scrambling rate](results/scan/bond_thresholds.png)
+
+Filled points give successful bonds. An open triangle at the largest tested cap means that no run on that grid met the error target. The dotted line marks 0.44. All panels use local tolerance 0.0001 and uniform odd preparation. The caps are discrete. A jump in a tested threshold can span several untested integer bonds.
+
+## Preparations and information available during evolution
+
+The periodic pair/three-site jump process begins in the uniform classical odd ensemble. The standard observation times are 0, 1, 2, 4, 6 and 8. A second set continues the same preparation until the first reference observation among 8, 16, 32, 64 and 128 with population L1 distance to stationarity at most 0.0001. This choice determines a requested observation time offline. The evolving root has access to the generator and observation schedule. A third preparation begins with the repository's 10% local absorbing-channel perturbation of the odd stationary state. Its observation times are 0, 0.25 and 0.5. The dynamical tasks are scored separately. [Physical generator and local preparation](../swssb.py) · [Run design](scan_runs.py)
+
+The main scan uses ten rates, 0.15, 0.30, 0.35, 0.40, 0.44, 0.48, 0.50, 0.55, 0.65 and 0.80, and four sizes, 6, 8, 10 and 12. The rates 0.40 and 0.48 were designated held out for the numerical safeguards. State bonds run from two through the exact maximum diagonal bond. After the initial powers-of-two scan obscured rate differences, we added intermediate integer caps across all ten rates without changing the integrator or safeguards. The supplementary local and near-stationary runs use 0.15, 0.44 and 0.80. The 588 specialization runs comprise 410 uniform rate/bond runs at the common tolerance, 100 time-refinement runs, 54 local perturbations and 24 near-stationary continuations. They all reached their requested times. The records include all 43,337 accepted and 6,756 rejected attempts and elapsed integration seconds per case. [Manifest](results/scan/manifest.csv) · [Observation and attempt records](results/scan/runs/)
+
+### Diagonal exact-force TDVP control
+
+The general S-PCG predictor, protected-support retraction and active witness are exercised independently. For the larger grid we use **Diag-E**, a root-only TDVP diagnostic specialized to the invariant algebra of diagonal real operators. It stores the signed diagonal and its two-state-per-site tensor train, projects the ambient force, and guards against negativity at trial midpoints and endpoints. It has no witness parameter. This exploits model information inaccessible in general dissipative quantum dynamics. All interleaved operator labels other than 00 and 11 have zero amplitude in this algebra. No diagonalization or PSD oracle enters a smooth update. The force computation and projector intermediates still store an entire vector with $2^N$ entries. [Specialized integrator](scan_tdvp.py)
+
+The pair absorption flips two bits when a move occurs. The three-site channel connects configurations of the same parity. The code also checks the even-row, odd-column block of the generator. Let $M$ be the column population generator and $x$ the diagonal of the current normalized root. On each resolved component,
+
+$$
+r=M(x\odot x),\qquad f_i=r_i/(2x_i).
+$$
+
+The numerical denominator threshold is $|x_i|>10^{-12}\max_j|x_j|$. The code measures the source on every discarded index. If its norm exceeds $10^{-10}$, it checks finite-channel rank growth from the checkpoint's numerical square. A confirmed event would take the principal scalar square root of that temporary physical population before storage. Every attempted stage in the 588 trajectories had zero discarded source. Every accepted path proceeded through smooth TDVP.
+
+The real left and right interface isometries of the current TT supply the same orthogonal two-site projector as the general code. At a site pair project the force onto the left and right interface spaces, leave the two sites free, and subtract the projection onto the next left interface for all pairs except the last. Summing the lifted blocks removes double counting. Subtract $x\langle x,f\rangle$ and retain odd support. The retraction SVD splits each prefix/suffix unfolding into its two allowed parity blocks, globally orders both blocks' singular values, and retains at most the total cap. Normalizing the last core leaves forbidden weights exactly zero. The signed midpoint and endpoint pass a negativity guard of $10^{-11}$ on both embedded paths. At six sites same-input tests match the repository’s coherence-permitting odd retraction and its dense two-site projected variation. A fixed step of 0.2 reproduces the critical bond-four endpoint error 0.052388. [Agreement tests](test_scan.py)
+
+Each trial compares one midpoint step with two half steps and keeps the finer root. It uses signed Frobenius discrepancy divided by three for a smooth step. If an endpoint retraction moves the trial by more than the greater of the requested tolerance and $10^{-7}$, or an opening is encountered, it uses the full discrepancy. Step lengths start at 0.2 and are capped at 0.4 with a minimum of $10^{-5}$, apart from clipping to reach observation times. A rejected step preserves the previous root. The estimator has no global-error guarantee. Every scored state had exactly zero forbidden weight, off-diagonal norm, and sign-identity residual in this representation. The largest observed absolute trace drift was $3.6\times 10^{-15}$. At twelve sites and $T=8$, the retained condition numbers of the diagonal force equation on the reference root were 2083, 107 and 7.81 at rates 0.15, 0.44 and 0.80. Conditioning was worst on the low-rate side, while the largest representation error occurred at an intermediate rate.
+
+### Independent reference and representation bounds
+
+The uniform preparation is invariant under translations. We independently exponentiate the classical generator on translation-orbit masses and expand with the actual orbit multiplicities. For the perturbed preparation we use the full sparse population generator. The stationary distribution solves the odd-sector stationary master equation. At four full-space cross-checks through $T=8$, the largest population L1 difference from the orbit calculation was $6.77\times10^{-15}$. The largest independently checked stationary residual was $2.30\times10^{-15}$. No independently propagated populations enter the Diag-E evolution. [Scoring and spectra](scan_reference.py) · [Reference checks](results/scan/reference_checks.json)
+
+The error is the Euclidean norm of the signed diagonal minus the positive square root of the reference populations. A cut SVD of this vector gives the nonzero Schmidt values of the doubled-chain root. The maximum discarded tail over cuts is a necessary error floor at each bond. Normalized, charge-preserving TT-SVD gives an achievable error on the same root and at the same total cap. The released reference records include raw and normalized TT-SVD errors, the entire spectrum and the entropy $-\sum_i s_i^2\log s_i^2$ at every cut. Each TT-SVD candidate in this reference grid had zero measured negative-part norm after normalization. The path floor and path threshold use the stated observations. [476 reference records with spectra](results/scan/reference.jsonl.gz)
+
+## How much difficulty remains after protecting the support?
+
+The table shows bond-four endpoint errors at time 8 for the uniform preparation. Every triplet gives the Schmidt floor, normalized TT-SVD error and measured Diag-E error, respectively.
+
+| Sites | Rate 0.15 | Rate 0.44 | Rate 0.80 |
+|---|---|---|---|
+| 6 | 0.02704 / 0.02704 / 0.02927 | 0.04469 / 0.04470 / 0.05279 | 0.02495 / 0.02495 / 0.02774 |
+| 8 | 0.03650 / 0.05479 / 0.05504 | 0.06456 / 0.08478 / 0.08729 | 0.03730 / 0.04827 / 0.05766 |
+| 10 | 0.04283 / 0.06400 / 0.06031 | 0.07899 / 0.10713 / 0.11121 | 0.04667 / 0.06588 / 0.07393 |
+| 12 | 0.04850 / 0.07027 / 0.06360 | 0.08830 / 0.12101 / 0.12561 | 0.05346 / 0.07468 / 0.08201 |
+
+The critical bond-four error is 1.18–1.42 times its necessary floor across these sizes, and is within 0.009 of direct compression on all four. The measured root sometimes improves on one-pass TT-SVD. In the ten-rate grid, the bond-four floor peaks at 0.50 for six and eight sites and 0.48 for ten and twelve sites. The actual bond-four dynamical error peaks at 0.48 for six sites and 0.50 for the three larger sizes. At stationarity the sampled floor maximum is at 0.50 for all four sizes. On twelve sites at $T=8$, the central-cut entropies at 0.15, 0.44 and 0.80 are 0.7290, 0.7849 and 0.7482 nats. The entropy maximum on that grid is at 0.55. Different tail thresholds probe different parts of the spectrum.
+
+At global tolerance 0.01 the eight-site endpoint needs bond eight at every rate. Its observation path needs bond ten at rates 0.30–0.44. At twelve sites the endpoint and path each need bond twelve from 0.40 through 0.65, while bond ten suffices at 0.15 and 0.80. At the tighter 0.001 endpoint target the tested bonds are 8/8/8 on six sites, 10/12/12 on eight, 16/20/16 on ten and 20/24/20 on twelve (at rates 0.15/0.44/0.80). A finite-size increase in required bond survives stability controls. The measured thresholds have finite rate and bond resolution.
+
+Time refinement distinguishes a saturated representation error from a missed temporal accuracy target. At eight sites and critical rate, tightening local tolerance from 0.001 to 0.000001 changes the bond-four endpoint from 0.087288 to 0.087312. At full diagonal bond sixteen, the same refinement lowers the peak sampled error from 0.000560 to 0.00000904. With common local tolerance 0.0001, 38 of 40 size/rate cells had no tested bond achieving the 0.0001 path target, although all trajectories finished. At full bond and rate 0.44, tightening to 0.00001 brought the twelve-site sampled peak from 0.000157 to 0.0000387. Endpoint accuracy alone hides early transient error.
+
+At twelve sites and critical rate, $T=8$ is still 0.15342 in population L1 norm from stationarity. The declared near-stationary criterion was first met at $T=64$, where bond-four error was 0.15275 and its floor was 0.09224. The corresponding bond-four errors were 0.08999 at rate 0.15 ($T=64$) and 0.09277 at 0.80 ($T=32$). These are later points on the uniform preparation. In the separate local-perturbation control ending at 0.5, twelve-site bond-four errors were 0.07207, 0.11448 and 0.07421. The three comparisons identify greater cost at intermediate rates under materially different initial or final conditions.
+
+## Conditional information and the finite ring
+
+In the full-exterior geometry $A$ is site 0, $B$ contains $w$ neighbors on each side and $C$ contains the whole remainder of the ring. Conditioning the uniform ensemble on odd total parity gives exactly $\log 2$ nats for every admissible buffer in this geometry, despite its bond-two root. The second geometry uses $A=\{0\}$, $B=\{1,\ldots,w\}$ and $C=\{w+1\}$ and traces out all exterior sites. Only widths leaving at least $w+1$ exterior sites are used. This keeps the other route around the ring longer than the tested arc. We report both $I(A:C\mid B)$ and $I(A:C)$ for this geometry. Both vanish at initial uniform odd preparation. [Reference profiles](results/scan/reference.jsonl.gz) · [Computed profiles at each observation](results/scan/runs/)
+
+![Bond-four errors and reference CMI for the two geometries](results/scan/representation_cmi.png)
+
+The twelve-site critical traced-exterior CMI at widths 0 through 4 is 0.005477, 0.001951, 0.001118, 0.001312 and 0.002264 nats. Its rise at the largest widths prevents an exponential-decay interpretation. The full-exterior values run from 0.5017 at width 0 to 0.3443 at 5. Neither provides a thermodynamic Markov-length estimate.
+
+As an exploratory descriptive test of local finite-window decay we require at least five positive values above $10^{-11}$, monotone decrease by a factor of at least ten across the whole window, log-linear $R^2\ge0.97$, and less than 25% change in fitted length upon removing either end. At $T=8$ only twelve sites and rate 0.80 pass. The slope over widths 0–4 gives 1.09 lattice spacings, with formal regression interval 0.90–1.38. Dropping the first or last width gives 1.16 or 0.98. These deterministic adjacent buffers are correlated. The regression interval describes residual scatter under the fitted form and carries no thermodynamic uncertainty interpretation. The near-critical data leave the screening length unresolved. [All tested windows and sensitivity](results/scan/cmi_windows.csv)
+
+## General S-PCG comparisons and reproducibility
+
+The general S-PCG cross-check permits coherences inside the odd block and uses a persistent active witness. At six sites and bond four its $T=8$ errors for rates 0.15, 0.44 and 0.80 were 0.029263, 0.052756 and 0.027738. The specialized values were 0.029266, 0.052785 and 0.027738. Both codes started at step 0.2 and clipped to the same observation times. Their force solvers, witness rules, retraction policy and controller safety factors differ. The six eight-site general checks also reached $T=8$. At rates 0.15, 0.44 and 0.80, the general bond-four endpoints were 0.055034, 0.087296 and 0.057663. At bond eight the endpoints were 0.003158, 0.006151 and 0.003581. The largest difference from the corresponding Diag-E final error was $2.07\times10^{-6}$. At criticality the bond-eight sampled peaks were 0.012454 (general) and 0.012545 (Diag-E), above a 0.01 path target despite smaller final errors. These comparisons check the scale of the error under independent implementations. On rings of at least eight sites, mixed-coherence rerounding uses sparse real-coordinate isometries with one or two entries in a column and the same column order as the original Hermitian charge basis. On an independent random eight-site complex Hermitian odd block at cap eight the dense and sparse retained operators differed by $1.92\times10^{-14}$ in Frobenius norm, and their eigenvalue vectors differed by $2.66\times10^{-15}$. Tests include a degenerate parity cut and a coherent rank-one root. [General-method endpoint comparison](results/scan/general.csv) · [General-method trial logs](results/scan/general/)
+
+From the repository root, set the single-thread environment for the numerical libraries. The general checks execute the full finite-system predictor and witness and cost substantially more than the diagonal-only sweep. The commands below recompute the trajectories. Omitting the refresh flag resumes missing cases and reuses complete records.
+
+```sh
+export VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+python3 -m pytest -q transition_tdvp/adaptive_stabilized/test_scan.py
+python3 -m transition_tdvp.adaptive_stabilized.scan_reference
+python3 -m transition_tdvp.adaptive_stabilized.scan_runs --workers 3 --refresh
+python3 -m transition_tdvp.adaptive_stabilized.scan_general --workers 2 --refresh
+python3 -m transition_tdvp.adaptive_stabilized.scan_analysis
+```
+
+Dynamics beyond twelve sites and a many-size critical scaling fit would require more sizes, finer rate sampling and scrutiny of finite-time equilibration. The most informative extension of the present scan is to measure the same fully specified endpoint and observation-path thresholds on larger even rings, under both preparations, with near-stationarity and local-time accuracy checked separately.

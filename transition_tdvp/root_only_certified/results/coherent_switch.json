@@ -1,0 +1,54 @@
+[
+  {
+    "arm": "S-PCG",
+    "start": 0.02,
+    "width": 0.01,
+    "previous_bound": 0.0011453379667292186,
+    "new_bound": 0.03384284217870457,
+    "poly_bound": 5.209166942782496e-10,
+    "signed_error": 0.0005616996434149469,
+    "negative_branch_error": 0.199501815107365,
+    "negative_norm": 0.09975052005294001,
+    "squared_branch_difference": 7.946478063025587e-16,
+    "incoming_rank": 8,
+    "new_rank": 16,
+    "local_density": 3.4863651512258464e-15,
+    "incoming_leak": 1.154891292648634e-15,
+    "compression": 5.882912829642891e-16,
+    "branch": {
+      "ok": true,
+      "lower": 0.0002864689575002939,
+      "eta": 0.05357498384270862,
+      "leak": 0.0,
+      "updates": 0,
+      "negative_upper": 0.0
+    },
+    "opened_bond": 16
+  },
+  {
+    "arm": "S-II-P",
+    "start": 0.02,
+    "width": 0.01,
+    "previous_bound": 0.0011453379740232442,
+    "new_bound": 0.0338428422864723,
+    "poly_bound": 5.209166918116706e-10,
+    "signed_error": 0.0005616996373563243,
+    "negative_branch_error": 0.1995018151073479,
+    "negative_norm": 0.09975052005293972,
+    "squared_branch_difference": 4.878358889205337e-16,
+    "incoming_rank": 8,
+    "new_rank": 16,
+    "local_density": 3.7935331676866845e-15,
+    "incoming_leak": 1.1322709349951903e-15,
+    "compression": 7.644956488481524e-16,
+    "branch": {
+      "ok": true,
+      "lower": 0.000286468957701746,
+      "eta": 0.05357497827864345,
+      "leak": 0.0,
+      "updates": 0,
+      "negative_upper": 0.0
+    },
+    "opened_bond": 16
+  }
+]

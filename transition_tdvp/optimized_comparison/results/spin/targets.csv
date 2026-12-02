@@ -1,0 +1,417 @@
+n,target,arm,observable,tol,classification,fastest_seconds,min_cap,fastest,rss_mib,score,peak_scope
+2,0.125,S-PCG,path,0.01,observed success,0.329109208,4,S-PCG_pilot_n2_c4_m1_t0.125_r0_bd3df7aff,49.34375,0.0009545408827476964,accepted steps
+2,0.125,S-PCG,path,0.001,observed success,0.329109208,4,S-PCG_pilot_n2_c4_m1_t0.125_r0_bd3df7aff,49.34375,0.0009545408827476964,accepted steps
+2,0.125,S-PCG,path,0.0001,measured failure,,,,,,
+2,0.125,S-PCG,path,1e-05,measured failure,,,,,,
+2,0.125,S-PCG,endpoint,0.01,observed success,0.329109208,4,S-PCG_pilot_n2_c4_m1_t0.125_r0_bd3df7aff,49.34375,0.00030956480115778033,accepted steps
+2,0.125,S-PCG,endpoint,0.001,observed success,0.329109208,4,S-PCG_pilot_n2_c4_m1_t0.125_r0_bd3df7aff,49.34375,0.00030956480115778033,accepted steps
+2,0.125,S-PCG,endpoint,0.0001,measured failure,,,,,,
+2,0.125,S-PCG,endpoint,1e-05,measured failure,,,,,,
+2,0.125,S-II-P,path,0.01,observed success,0.12320066600000001,4,S-II-P_pilot_n2_c4_m1_t0.125_r0_609b29e1b,49.3125,0.0009545408827482385,accepted steps
+2,0.125,S-II-P,path,0.001,observed success,0.12320066600000001,4,S-II-P_pilot_n2_c4_m1_t0.125_r0_609b29e1b,49.3125,0.0009545408827482385,accepted steps
+2,0.125,S-II-P,path,0.0001,measured failure,,,,,,
+2,0.125,S-II-P,path,1e-05,measured failure,,,,,,
+2,0.125,S-II-P,endpoint,0.01,observed success,0.12320066600000001,4,S-II-P_pilot_n2_c4_m1_t0.125_r0_609b29e1b,49.3125,0.00030956597202153784,accepted steps
+2,0.125,S-II-P,endpoint,0.001,observed success,0.12320066600000001,4,S-II-P_pilot_n2_c4_m1_t0.125_r0_609b29e1b,49.3125,0.00030956597202153784,accepted steps
+2,0.125,S-II-P,endpoint,0.0001,measured failure,,,,,,
+2,0.125,S-II-P,endpoint,1e-05,measured failure,,,,,,
+3,0.125,S-PCG,path,0.01,observed success,0.811920584,4,S-PCG_pilot_n3_c4_m1_t0.125_r0_089acbb0e,52.375,0.0014274162904693206,accepted steps
+3,0.125,S-PCG,path,0.001,observed success,1.2318686660000004,4,S-PCG_timing_n3_c4_m1_t0.125_r2_eeeaa9461,52.3125,0.00012477493631301743,accepted steps
+3,0.125,S-PCG,path,0.0001,measured failure,,,,,,
+3,0.125,S-PCG,path,1e-05,measured failure,,,,,,
+3,0.125,S-PCG,endpoint,0.01,observed success,0.811920584,4,S-PCG_pilot_n3_c4_m1_t0.125_r0_089acbb0e,52.375,0.0002553928093339497,accepted steps
+3,0.125,S-PCG,endpoint,0.001,observed success,0.811920584,4,S-PCG_pilot_n3_c4_m1_t0.125_r0_089acbb0e,52.375,0.0002553928093339497,accepted steps
+3,0.125,S-PCG,endpoint,0.0001,observed success,1.2318686660000004,4,S-PCG_timing_n3_c4_m1_t0.125_r2_eeeaa9461,52.3125,3.2819308619007566e-05,accepted steps
+3,0.125,S-PCG,endpoint,1e-05,measured failure,,,,,,
+3,0.125,S-II-P,path,0.01,observed success,0.24030333299999995,4,S-II-P_pilot_n3_c4_m1_t0.125_r0_1978b1e0e,52.546875,0.001377819452964355,accepted steps
+3,0.125,S-II-P,path,0.001,observed success,0.40741183299999983,4,S-II-P_timing_n3_c4_m1_t0.125_r2_ed360e3f8,52.40625,0.00012473883671257653,accepted steps
+3,0.125,S-II-P,path,0.0001,measured failure,,,,,,
+3,0.125,S-II-P,path,1e-05,measured failure,,,,,,
+3,0.125,S-II-P,endpoint,0.01,observed success,0.24030333299999995,4,S-II-P_pilot_n3_c4_m1_t0.125_r0_1978b1e0e,52.546875,0.000255547231591061,accepted steps
+3,0.125,S-II-P,endpoint,0.001,observed success,0.24030333299999995,4,S-II-P_pilot_n3_c4_m1_t0.125_r0_1978b1e0e,52.546875,0.000255547231591061,accepted steps
+3,0.125,S-II-P,endpoint,0.0001,observed success,0.40741183299999983,4,S-II-P_timing_n3_c4_m1_t0.125_r2_ed360e3f8,52.40625,3.281620875445204e-05,accepted steps
+3,0.125,S-II-P,endpoint,1e-05,measured failure,,,,,,
+3,32.0,S-PCG,path,0.01,observed success,5.334163125,4,S-PCG_matched_n3_c4_m1_t32_r0_8505df270,53.28125,0.00012477493631301743,accepted steps
+3,32.0,S-PCG,path,0.001,observed success,5.334163125,4,S-PCG_matched_n3_c4_m1_t32_r0_8505df270,53.28125,0.00012477493631301743,accepted steps
+3,32.0,S-PCG,path,0.0001,observed success,9.898202583,4,S-PCG_matched_n3_c4_m0.5_t32_r0_7306fd025,53.65625,4.427540017042875e-05,accepted steps
+3,32.0,S-PCG,path,1e-05,measured failure,,,,,,
+3,32.0,S-PCG,endpoint,0.01,observed success,5.334163125,4,S-PCG_matched_n3_c4_m1_t32_r0_8505df270,53.28125,5.658353888797458e-15,accepted steps
+3,32.0,S-PCG,endpoint,0.001,observed success,5.334163125,4,S-PCG_matched_n3_c4_m1_t32_r0_8505df270,53.28125,5.658353888797458e-15,accepted steps
+3,32.0,S-PCG,endpoint,0.0001,observed success,5.334163125,4,S-PCG_matched_n3_c4_m1_t32_r0_8505df270,53.28125,5.658353888797458e-15,accepted steps
+3,32.0,S-PCG,endpoint,1e-05,observed success,5.334163125,4,S-PCG_matched_n3_c4_m1_t32_r0_8505df270,53.28125,5.658353888797458e-15,accepted steps
+3,32.0,S-II-P,path,0.01,observed success,2.1768590829999996,4,S-II-P_matched_n3_c4_m1_t32_r0_1e8513bcd,53.28125,0.00012473883671257653,accepted steps
+3,32.0,S-II-P,path,0.001,observed success,2.1768590829999996,4,S-II-P_matched_n3_c4_m1_t32_r0_1e8513bcd,53.28125,0.00012473883671257653,accepted steps
+3,32.0,S-II-P,path,0.0001,observed success,3.8052741250000004,4,S-II-P_matched_n3_c4_m0.5_t32_r0_634e28ea0,54.125,4.4263836997670886e-05,accepted steps
+3,32.0,S-II-P,path,1e-05,measured failure,,,,,,
+3,32.0,S-II-P,endpoint,0.01,observed success,2.1768590829999996,4,S-II-P_matched_n3_c4_m1_t32_r0_1e8513bcd,53.28125,5.71309279540381e-15,accepted steps
+3,32.0,S-II-P,endpoint,0.001,observed success,2.1768590829999996,4,S-II-P_matched_n3_c4_m1_t32_r0_1e8513bcd,53.28125,5.71309279540381e-15,accepted steps
+3,32.0,S-II-P,endpoint,0.0001,observed success,2.1768590829999996,4,S-II-P_matched_n3_c4_m1_t32_r0_1e8513bcd,53.28125,5.71309279540381e-15,accepted steps
+3,32.0,S-II-P,endpoint,1e-05,observed success,2.1768590829999996,4,S-II-P_matched_n3_c4_m1_t32_r0_1e8513bcd,53.28125,5.71309279540381e-15,accepted steps
+4,0.125,S-PCG,path,0.01,observed success,2.019521666,8,S-PCG_repeat-isolated_n4_c16_m0.75_t0.125_r3_42a8b4f7b,68.921875,7.279649071146645e-07,accepted steps
+4,0.125,S-PCG,path,0.001,observed success,2.019521666,8,S-PCG_repeat-isolated_n4_c16_m0.75_t0.125_r3_42a8b4f7b,68.921875,7.279649071146645e-07,accepted steps
+4,0.125,S-PCG,path,0.0001,observed success,2.019521666,16,S-PCG_repeat-isolated_n4_c16_m0.75_t0.125_r3_42a8b4f7b,68.921875,7.279649071146645e-07,accepted steps
+4,0.125,S-PCG,path,1e-05,observed success,2.019521666,16,S-PCG_repeat-isolated_n4_c16_m0.75_t0.125_r3_42a8b4f7b,68.921875,7.279649071146645e-07,accepted steps
+4,0.125,S-PCG,endpoint,0.01,observed success,2.019521666,8,S-PCG_repeat-isolated_n4_c16_m0.75_t0.125_r3_42a8b4f7b,68.921875,2.1147454610961533e-07,accepted steps
+4,0.125,S-PCG,endpoint,0.001,observed success,2.019521666,8,S-PCG_repeat-isolated_n4_c16_m0.75_t0.125_r3_42a8b4f7b,68.921875,2.1147454610961533e-07,accepted steps
+4,0.125,S-PCG,endpoint,0.0001,observed success,2.019521666,16,S-PCG_repeat-isolated_n4_c16_m0.75_t0.125_r3_42a8b4f7b,68.921875,2.1147454610961533e-07,accepted steps
+4,0.125,S-PCG,endpoint,1e-05,observed success,2.019521666,16,S-PCG_repeat-isolated_n4_c16_m0.75_t0.125_r3_42a8b4f7b,68.921875,2.1147454610961533e-07,accepted steps
+4,0.125,S-II-P,path,0.01,observed success,0.558305167,8,S-II-P_pilot_n4_c16_m1_t0.125_r0_6ef5a8d6e,76.96875,0.002302046629972758,accepted steps
+4,0.125,S-II-P,path,0.001,observed success,1.316128125,8,S-II-P_train_n4_c16_m1_t0.125_r0_bf4d4397e,78.5625,0.00048247738303381515,accepted steps
+4,0.125,S-II-P,path,0.0001,observed success,2.152145417,16,S-II-P_repeat-isolated_n4_c16_m0.75_t0.125_r3_ead017eb1,68.390625,7.279649071146645e-07,accepted steps
+4,0.125,S-II-P,path,1e-05,observed success,2.152145417,16,S-II-P_repeat-isolated_n4_c16_m0.75_t0.125_r3_ead017eb1,68.390625,7.279649071146645e-07,accepted steps
+4,0.125,S-II-P,endpoint,0.01,observed success,0.558305167,8,S-II-P_pilot_n4_c16_m1_t0.125_r0_6ef5a8d6e,76.96875,0.00043154781256616296,accepted steps
+4,0.125,S-II-P,endpoint,0.001,observed success,0.558305167,8,S-II-P_pilot_n4_c16_m1_t0.125_r0_6ef5a8d6e,76.96875,0.00043154781256616296,accepted steps
+4,0.125,S-II-P,endpoint,0.0001,observed success,1.316128125,16,S-II-P_train_n4_c16_m1_t0.125_r0_bf4d4397e,78.5625,3.872357264414695e-05,accepted steps
+4,0.125,S-II-P,endpoint,1e-05,observed success,2.152145417,16,S-II-P_repeat-isolated_n4_c16_m0.75_t0.125_r3_ead017eb1,68.390625,2.1147454610961533e-07,accepted steps
+4,0.5,S-PCG,path,0.01,observed success,92.629986667,16,S-PCG_native-positive_n4_c16_m0.75_t0.5_r0_f69587314,47.09375,7.377335952863836e-07,accepted steps
+4,0.5,S-PCG,path,0.001,observed success,92.629986667,16,S-PCG_native-positive_n4_c16_m0.75_t0.5_r0_f69587314,47.09375,7.377335952863836e-07,accepted steps
+4,0.5,S-PCG,path,0.0001,observed success,92.629986667,16,S-PCG_native-positive_n4_c16_m0.75_t0.5_r0_f69587314,47.09375,7.377335952863836e-07,accepted steps
+4,0.5,S-PCG,path,1e-05,observed success,92.629986667,16,S-PCG_native-positive_n4_c16_m0.75_t0.5_r0_f69587314,47.09375,7.377335952863836e-07,accepted steps
+4,0.5,S-PCG,endpoint,0.01,observed success,92.629986667,16,S-PCG_native-positive_n4_c16_m0.75_t0.5_r0_f69587314,47.09375,8.528985167265955e-08,accepted steps
+4,0.5,S-PCG,endpoint,0.001,observed success,92.629986667,16,S-PCG_native-positive_n4_c16_m0.75_t0.5_r0_f69587314,47.09375,8.528985167265955e-08,accepted steps
+4,0.5,S-PCG,endpoint,0.0001,observed success,92.629986667,16,S-PCG_native-positive_n4_c16_m0.75_t0.5_r0_f69587314,47.09375,8.528985167265955e-08,accepted steps
+4,0.5,S-PCG,endpoint,1e-05,observed success,92.629986667,16,S-PCG_native-positive_n4_c16_m0.75_t0.5_r0_f69587314,47.09375,8.528985167265955e-08,accepted steps
+4,0.5,S-II-P,path,0.01,observed success,23.506584500000002,16,S-II-P_native-positive_n4_c16_m0.75_t0.5_r0_c43efe187,52.234375,7.313496410114568e-07,accepted steps
+4,0.5,S-II-P,path,0.001,observed success,23.506584500000002,16,S-II-P_native-positive_n4_c16_m0.75_t0.5_r0_c43efe187,52.234375,7.313496410114568e-07,accepted steps
+4,0.5,S-II-P,path,0.0001,observed success,23.506584500000002,16,S-II-P_native-positive_n4_c16_m0.75_t0.5_r0_c43efe187,52.234375,7.313496410114568e-07,accepted steps
+4,0.5,S-II-P,path,1e-05,observed success,23.506584500000002,16,S-II-P_native-positive_n4_c16_m0.75_t0.5_r0_c43efe187,52.234375,7.313496410114568e-07,accepted steps
+4,0.5,S-II-P,endpoint,0.01,observed success,23.506584500000002,16,S-II-P_native-positive_n4_c16_m0.75_t0.5_r0_c43efe187,52.234375,8.789257034021325e-08,accepted steps
+4,0.5,S-II-P,endpoint,0.001,observed success,23.506584500000002,16,S-II-P_native-positive_n4_c16_m0.75_t0.5_r0_c43efe187,52.234375,8.789257034021325e-08,accepted steps
+4,0.5,S-II-P,endpoint,0.0001,observed success,23.506584500000002,16,S-II-P_native-positive_n4_c16_m0.75_t0.5_r0_c43efe187,52.234375,8.789257034021325e-08,accepted steps
+4,0.5,S-II-P,endpoint,1e-05,observed success,23.506584500000002,16,S-II-P_native-positive_n4_c16_m0.75_t0.5_r0_c43efe187,52.234375,8.789257034021325e-08,accepted steps
+4,8,S-PCG,path,0.01,observed success,13.974399792,8,S-PCG_count_n4_c8_m1_t8_r0_3cc41b07e,55.421875,0.0004486524697468453,accepted steps
+4,8,S-PCG,path,0.001,observed success,13.974399792,8,S-PCG_count_n4_c8_m1_t8_r0_3cc41b07e,55.421875,0.0004486524697468453,accepted steps
+4,8,S-PCG,path,0.0001,measured failure,,,,,,
+4,8,S-PCG,path,1e-05,measured failure,,,,,,
+4,8,S-PCG,endpoint,0.01,observed success,13.974399792,8,S-PCG_count_n4_c8_m1_t8_r0_3cc41b07e,55.421875,1.0130391320891909e-14,accepted steps
+4,8,S-PCG,endpoint,0.001,observed success,13.974399792,8,S-PCG_count_n4_c8_m1_t8_r0_3cc41b07e,55.421875,1.0130391320891909e-14,accepted steps
+4,8,S-PCG,endpoint,0.0001,observed success,13.974399792,8,S-PCG_count_n4_c8_m1_t8_r0_3cc41b07e,55.421875,1.0130391320891909e-14,accepted steps
+4,8,S-PCG,endpoint,1e-05,observed success,13.974399792,8,S-PCG_count_n4_c8_m1_t8_r0_3cc41b07e,55.421875,1.0130391320891909e-14,accepted steps
+4,8,S-II-P,path,0.01,observed success,6.433290124999999,8,S-II-P_count_n4_c8_m1_t8_r0_ea953ddae,61.6875,0.00044868380095960844,accepted steps
+4,8,S-II-P,path,0.001,observed success,6.433290124999999,8,S-II-P_count_n4_c8_m1_t8_r0_ea953ddae,61.6875,0.00044868380095960844,accepted steps
+4,8,S-II-P,path,0.0001,measured failure,,,,,,
+4,8,S-II-P,path,1e-05,measured failure,,,,,,
+4,8,S-II-P,endpoint,0.01,observed success,6.433290124999999,8,S-II-P_count_n4_c8_m1_t8_r0_ea953ddae,61.6875,1.0133204268082687e-14,accepted steps
+4,8,S-II-P,endpoint,0.001,observed success,6.433290124999999,8,S-II-P_count_n4_c8_m1_t8_r0_ea953ddae,61.6875,1.0133204268082687e-14,accepted steps
+4,8,S-II-P,endpoint,0.0001,observed success,6.433290124999999,8,S-II-P_count_n4_c8_m1_t8_r0_ea953ddae,61.6875,1.0133204268082687e-14,accepted steps
+4,8,S-II-P,endpoint,1e-05,observed success,6.433290124999999,8,S-II-P_count_n4_c8_m1_t8_r0_ea953ddae,61.6875,1.0133204268082687e-14,accepted steps
+4,32.0,S-PCG,path,0.01,observed success,16.668593666,16,S-PCG_matched_n4_c16_m1_t32_r0_ef1f7dbb0,66.90625,0.00038911157565156465,accepted steps
+4,32.0,S-PCG,path,0.001,observed success,16.668593666,16,S-PCG_matched_n4_c16_m1_t32_r0_ef1f7dbb0,66.90625,0.00038911157565156465,accepted steps
+4,32.0,S-PCG,path,0.0001,observed success,23.986098666,16,S-PCG_spectral-range_n4_c16_m0.65_t32_r0_52258eff2,70.90625,4.882028073216488e-07,accepted steps
+4,32.0,S-PCG,path,1e-05,observed success,23.986098666,16,S-PCG_spectral-range_n4_c16_m0.65_t32_r0_52258eff2,70.90625,4.882028073216488e-07,accepted steps
+4,32.0,S-PCG,endpoint,0.01,observed success,16.668593666,16,S-PCG_matched_n4_c16_m1_t32_r0_ef1f7dbb0,66.90625,1.0715672325698178e-15,accepted steps
+4,32.0,S-PCG,endpoint,0.001,observed success,16.668593666,16,S-PCG_matched_n4_c16_m1_t32_r0_ef1f7dbb0,66.90625,1.0715672325698178e-15,accepted steps
+4,32.0,S-PCG,endpoint,0.0001,observed success,16.668593666,16,S-PCG_matched_n4_c16_m1_t32_r0_ef1f7dbb0,66.90625,1.0715672325698178e-15,accepted steps
+4,32.0,S-PCG,endpoint,1e-05,observed success,16.668593666,16,S-PCG_matched_n4_c16_m1_t32_r0_ef1f7dbb0,66.90625,1.0715672325698178e-15,accepted steps
+4,32.0,S-II-P,path,0.01,observed success,1.264673583,4,S-II-P_scaling_n4_c4_m2_t32_r0_6e473fc76,58.328125,0.00810196377951273,accepted steps
+4,32.0,S-II-P,path,0.001,observed success,5.105546375,16,S-II-P_matched_n4_c16_m1_t32_r0_6863ce8a2,76.109375,0.00017635345928942257,accepted steps
+4,32.0,S-II-P,path,0.0001,observed success,11.097599625,16,S-II-P_matched_n4_c16_m0.5_t32_r0_76e8dd761,76.109375,4.936548022884155e-05,accepted steps
+4,32.0,S-II-P,path,1e-05,observed success,24.407215375,16,S-II-P_spectral-range_n4_c16_m0.65_t32_r0_101d03c96,70.4375,4.882028073216488e-07,accepted steps
+4,32.0,S-II-P,endpoint,0.01,observed success,1.264673583,4,S-II-P_scaling_n4_c4_m2_t32_r0_6e473fc76,58.328125,9.009403658000638e-15,accepted steps
+4,32.0,S-II-P,endpoint,0.001,observed success,1.264673583,4,S-II-P_scaling_n4_c4_m2_t32_r0_6e473fc76,58.328125,9.009403658000638e-15,accepted steps
+4,32.0,S-II-P,endpoint,0.0001,observed success,1.264673583,4,S-II-P_scaling_n4_c4_m2_t32_r0_6e473fc76,58.328125,9.009403658000638e-15,accepted steps
+4,32.0,S-II-P,endpoint,1e-05,observed success,1.264673583,4,S-II-P_scaling_n4_c4_m2_t32_r0_6e473fc76,58.328125,9.009403658000638e-15,accepted steps
+5,0.125,S-PCG,path,0.01,observed success,14.793362584,4,S-PCG_restricted_n5_c4_m0.8_t0.125_r0_83ffca29b,52.25,0.0033744985602310695,accepted steps
+5,0.125,S-PCG,path,0.001,measured failure,,,,,,
+5,0.125,S-PCG,path,0.0001,measured failure,,,,,,
+5,0.125,S-PCG,path,1e-05,measured failure,,,,,,
+5,0.125,S-PCG,endpoint,0.01,observed success,14.793362584,4,S-PCG_restricted_n5_c4_m0.8_t0.125_r0_83ffca29b,52.25,0.0033744985602310695,accepted steps
+5,0.125,S-PCG,endpoint,0.001,measured failure,,,,,,
+5,0.125,S-PCG,endpoint,0.0001,measured failure,,,,,,
+5,0.125,S-PCG,endpoint,1e-05,measured failure,,,,,,
+5,0.125,S-II-P,path,0.01,observed success,17.003841167,4,S-II-P_restricted_n5_c4_m0.8_t0.125_r0_802d0708c,51.296875,0.003374854269180618,accepted steps
+5,0.125,S-II-P,path,0.001,measured failure,,,,,,
+5,0.125,S-II-P,path,0.0001,measured failure,,,,,,
+5,0.125,S-II-P,path,1e-05,measured failure,,,,,,
+5,0.125,S-II-P,endpoint,0.01,observed success,17.003841167,4,S-II-P_restricted_n5_c4_m0.8_t0.125_r0_802d0708c,51.296875,0.003374854269180618,accepted steps
+5,0.125,S-II-P,endpoint,0.001,measured failure,,,,,,
+5,0.125,S-II-P,endpoint,0.0001,measured failure,,,,,,
+5,0.125,S-II-P,endpoint,1e-05,measured failure,,,,,,
+5,32,S-PCG,path,0.01,observed success,72.24212287499999,16,S-PCG_heldout_n5_c16_m0.8_t32_r0_9e63edc4a,84.515625,9.822698087440723e-07,accepted steps
+5,32,S-PCG,path,0.001,observed success,72.24212287499999,16,S-PCG_heldout_n5_c16_m0.8_t32_r0_9e63edc4a,84.515625,9.822698087440723e-07,accepted steps
+5,32,S-PCG,path,0.0001,observed success,72.24212287499999,16,S-PCG_heldout_n5_c16_m0.8_t32_r0_9e63edc4a,84.515625,9.822698087440723e-07,accepted steps
+5,32,S-PCG,path,1e-05,observed success,72.24212287499999,16,S-PCG_heldout_n5_c16_m0.8_t32_r0_9e63edc4a,84.515625,9.822698087440723e-07,accepted steps
+5,32,S-PCG,endpoint,0.01,observed success,72.24212287499999,16,S-PCG_heldout_n5_c16_m0.8_t32_r0_9e63edc4a,84.515625,1.6101185646180627e-14,accepted steps
+5,32,S-PCG,endpoint,0.001,observed success,72.24212287499999,16,S-PCG_heldout_n5_c16_m0.8_t32_r0_9e63edc4a,84.515625,1.6101185646180627e-14,accepted steps
+5,32,S-PCG,endpoint,0.0001,observed success,72.24212287499999,16,S-PCG_heldout_n5_c16_m0.8_t32_r0_9e63edc4a,84.515625,1.6101185646180627e-14,accepted steps
+5,32,S-PCG,endpoint,1e-05,observed success,72.24212287499999,16,S-PCG_heldout_n5_c16_m0.8_t32_r0_9e63edc4a,84.515625,1.6101185646180627e-14,accepted steps
+5,32,S-II-P,path,0.01,observed success,72.924916667,16,S-II-P_heldout_n5_c16_m0.8_t32_r0_22cf6f73d,85.640625,9.822698087440723e-07,accepted steps
+5,32,S-II-P,path,0.001,observed success,72.924916667,16,S-II-P_heldout_n5_c16_m0.8_t32_r0_22cf6f73d,85.640625,9.822698087440723e-07,accepted steps
+5,32,S-II-P,path,0.0001,observed success,72.924916667,16,S-II-P_heldout_n5_c16_m0.8_t32_r0_22cf6f73d,85.640625,9.822698087440723e-07,accepted steps
+5,32,S-II-P,path,1e-05,observed success,72.924916667,16,S-II-P_heldout_n5_c16_m0.8_t32_r0_22cf6f73d,85.640625,9.822698087440723e-07,accepted steps
+5,32,S-II-P,endpoint,0.01,observed success,72.924916667,16,S-II-P_heldout_n5_c16_m0.8_t32_r0_22cf6f73d,85.640625,1.6865557998629502e-14,accepted steps
+5,32,S-II-P,endpoint,0.001,observed success,72.924916667,16,S-II-P_heldout_n5_c16_m0.8_t32_r0_22cf6f73d,85.640625,1.6865557998629502e-14,accepted steps
+5,32,S-II-P,endpoint,0.0001,observed success,72.924916667,16,S-II-P_heldout_n5_c16_m0.8_t32_r0_22cf6f73d,85.640625,1.6865557998629502e-14,accepted steps
+5,32,S-II-P,endpoint,1e-05,observed success,72.924916667,16,S-II-P_heldout_n5_c16_m0.8_t32_r0_22cf6f73d,85.640625,1.6865557998629502e-14,accepted steps
+6,0.125,S-PCG,path,0.01,censored,,,,,,
+6,0.125,S-PCG,path,0.001,censored,,,,,,
+6,0.125,S-PCG,path,0.0001,censored,,,,,,
+6,0.125,S-PCG,path,1e-05,censored,,,,,,
+6,0.125,S-PCG,endpoint,0.01,censored,,,,,,
+6,0.125,S-PCG,endpoint,0.001,censored,,,,,,
+6,0.125,S-PCG,endpoint,0.0001,censored,,,,,,
+6,0.125,S-PCG,endpoint,1e-05,censored,,,,,,
+6,0.125,S-II-P,path,0.01,measured failure,,,,,,
+6,0.125,S-II-P,path,0.001,measured failure,,,,,,
+6,0.125,S-II-P,path,0.0001,measured failure,,,,,,
+6,0.125,S-II-P,path,1e-05,measured failure,,,,,,
+6,0.125,S-II-P,endpoint,0.01,measured failure,,,,,,
+6,0.125,S-II-P,endpoint,0.001,measured failure,,,,,,
+6,0.125,S-II-P,endpoint,0.0001,measured failure,,,,,,
+6,0.125,S-II-P,endpoint,1e-05,measured failure,,,,,,
+6,0.5,S-PCG,path,0.01,observed success,17.656076834,24,S-PCG_reduced-state_n6_c24_m1.25_t0.5_r0_7c462f95a,162.734375,1.0635141023676786e-05,accepted steps
+6,0.5,S-PCG,path,0.001,observed success,17.656076834,24,S-PCG_reduced-state_n6_c24_m1.25_t0.5_r0_7c462f95a,162.734375,1.0635141023676786e-05,accepted steps
+6,0.5,S-PCG,path,0.0001,observed success,17.656076834,24,S-PCG_reduced-state_n6_c24_m1.25_t0.5_r0_7c462f95a,162.734375,1.0635141023676786e-05,accepted steps
+6,0.5,S-PCG,path,1e-05,measured failure,,,,,,
+6,0.5,S-PCG,endpoint,0.01,observed success,17.656076834,24,S-PCG_reduced-state_n6_c24_m1.25_t0.5_r0_7c462f95a,162.734375,1.0293274295171688e-06,accepted steps
+6,0.5,S-PCG,endpoint,0.001,observed success,17.656076834,24,S-PCG_reduced-state_n6_c24_m1.25_t0.5_r0_7c462f95a,162.734375,1.0293274295171688e-06,accepted steps
+6,0.5,S-PCG,endpoint,0.0001,observed success,17.656076834,24,S-PCG_reduced-state_n6_c24_m1.25_t0.5_r0_7c462f95a,162.734375,1.0293274295171688e-06,accepted steps
+6,0.5,S-PCG,endpoint,1e-05,observed success,17.656076834,24,S-PCG_reduced-state_n6_c24_m1.25_t0.5_r0_7c462f95a,162.734375,1.0293274295171688e-06,accepted steps
+6,0.5,S-II-P,path,0.01,observed success,9.661433333,6,S-II-P_count_n6_c6_m1_t0.5_r0_0439bb292,66.734375,0.004498141718680755,observation grid
+6,0.5,S-II-P,path,0.001,observed success,17.789338542,24,S-II-P_reduced-state_n6_c24_m1.25_t0.5_r0_fc42bd2c2,159.375,1.0635141023676786e-05,accepted steps
+6,0.5,S-II-P,path,0.0001,observed success,17.789338542,24,S-II-P_reduced-state_n6_c24_m1.25_t0.5_r0_fc42bd2c2,159.375,1.0635141023676786e-05,accepted steps
+6,0.5,S-II-P,path,1e-05,measured failure,,,,,,
+6,0.5,S-II-P,endpoint,0.01,observed success,9.661433333,6,S-II-P_count_n6_c6_m1_t0.5_r0_0439bb292,66.734375,0.00043399523497675936,observation grid
+6,0.5,S-II-P,endpoint,0.001,observed success,9.661433333,6,S-II-P_count_n6_c6_m1_t0.5_r0_0439bb292,66.734375,0.00043399523497675936,observation grid
+6,0.5,S-II-P,endpoint,0.0001,observed success,17.789338542,24,S-II-P_reduced-state_n6_c24_m1.25_t0.5_r0_fc42bd2c2,159.375,1.0293274295171688e-06,accepted steps
+6,0.5,S-II-P,endpoint,1e-05,observed success,17.789338542,24,S-II-P_reduced-state_n6_c24_m1.25_t0.5_r0_fc42bd2c2,159.375,1.0293274295171688e-06,accepted steps
+6,1,S-PCG,path,0.01,measured failure,,,,,,
+6,1,S-PCG,path,0.001,measured failure,,,,,,
+6,1,S-PCG,path,0.0001,measured failure,,,,,,
+6,1,S-PCG,path,1e-05,measured failure,,,,,,
+6,1,S-PCG,endpoint,0.01,measured failure,,,,,,
+6,1,S-PCG,endpoint,0.001,measured failure,,,,,,
+6,1,S-PCG,endpoint,0.0001,measured failure,,,,,,
+6,1,S-PCG,endpoint,1e-05,measured failure,,,,,,
+6,1,S-II-P,path,0.01,measured failure,,,,,,
+6,1,S-II-P,path,0.001,measured failure,,,,,,
+6,1,S-II-P,path,0.0001,measured failure,,,,,,
+6,1,S-II-P,path,1e-05,measured failure,,,,,,
+6,1,S-II-P,endpoint,0.01,measured failure,,,,,,
+6,1,S-II-P,endpoint,0.001,measured failure,,,,,,
+6,1,S-II-P,endpoint,0.0001,measured failure,,,,,,
+6,1,S-II-P,endpoint,1e-05,measured failure,,,,,,
+6,8,S-PCG,path,0.01,censored,,,,,,
+6,8,S-PCG,path,0.001,censored,,,,,,
+6,8,S-PCG,path,0.0001,censored,,,,,,
+6,8,S-PCG,path,1e-05,censored,,,,,,
+6,8,S-PCG,endpoint,0.01,censored,,,,,,
+6,8,S-PCG,endpoint,0.001,censored,,,,,,
+6,8,S-PCG,endpoint,0.0001,censored,,,,,,
+6,8,S-PCG,endpoint,1e-05,censored,,,,,,
+6,8,S-II-P,path,0.01,observed success,34.031869458,4,S-II-P_speed-guard_n6_c4_m1_t8_r0_2b8389442,42.59375,0.005396242716722825,observation grid
+6,8,S-II-P,path,0.001,measured failure,,,,,,
+6,8,S-II-P,path,0.0001,measured failure,,,,,,
+6,8,S-II-P,path,1e-05,measured failure,,,,,,
+6,8,S-II-P,endpoint,0.01,observed success,34.031869458,4,S-II-P_speed-guard_n6_c4_m1_t8_r0_2b8389442,42.59375,1.3497690512739473e-14,observation grid
+6,8,S-II-P,endpoint,0.001,observed success,34.031869458,4,S-II-P_speed-guard_n6_c4_m1_t8_r0_2b8389442,42.59375,1.3497690512739473e-14,observation grid
+6,8,S-II-P,endpoint,0.0001,observed success,34.031869458,4,S-II-P_speed-guard_n6_c4_m1_t8_r0_2b8389442,42.59375,1.3497690512739473e-14,observation grid
+6,8,S-II-P,endpoint,1e-05,observed success,34.031869458,4,S-II-P_speed-guard_n6_c4_m1_t8_r0_2b8389442,42.59375,1.3497690512739473e-14,observation grid
+6,32,S-PCG,path,0.01,observed success,23.057307167,16,S-PCG_state-cap_n6_c16_m1.25_t32_r0_83ddcea1d,147.546875,4.3655055607225585e-05,accepted steps
+6,32,S-PCG,path,0.001,observed success,23.057307167,16,S-PCG_state-cap_n6_c16_m1.25_t32_r0_83ddcea1d,147.546875,4.3655055607225585e-05,accepted steps
+6,32,S-PCG,path,0.0001,observed success,23.057307167,16,S-PCG_state-cap_n6_c16_m1.25_t32_r0_83ddcea1d,147.546875,4.3655055607225585e-05,accepted steps
+6,32,S-PCG,path,1e-05,observed success,44.308707875,64,S-PCG_efficient_n6_c64_m1.25_t32_r0_7f6f3558c,304.640625,2.5526104983911057e-06,accepted steps
+6,32,S-PCG,endpoint,0.01,observed success,23.057307167,16,S-PCG_state-cap_n6_c16_m1.25_t32_r0_83ddcea1d,147.546875,6.006637683990287e-15,accepted steps
+6,32,S-PCG,endpoint,0.001,observed success,23.057307167,16,S-PCG_state-cap_n6_c16_m1.25_t32_r0_83ddcea1d,147.546875,6.006637683990287e-15,accepted steps
+6,32,S-PCG,endpoint,0.0001,observed success,23.057307167,16,S-PCG_state-cap_n6_c16_m1.25_t32_r0_83ddcea1d,147.546875,6.006637683990287e-15,accepted steps
+6,32,S-PCG,endpoint,1e-05,observed success,23.057307167,16,S-PCG_state-cap_n6_c16_m1.25_t32_r0_83ddcea1d,147.546875,6.006637683990287e-15,accepted steps
+6,32,S-II-P,path,0.01,observed success,23.90904025,16,S-II-P_state-cap_n6_c16_m1.25_t32_r0_272c34756,147.9375,4.3655055607225585e-05,accepted steps
+6,32,S-II-P,path,0.001,observed success,23.90904025,16,S-II-P_state-cap_n6_c16_m1.25_t32_r0_272c34756,147.9375,4.3655055607225585e-05,accepted steps
+6,32,S-II-P,path,0.0001,observed success,23.90904025,16,S-II-P_state-cap_n6_c16_m1.25_t32_r0_272c34756,147.9375,4.3655055607225585e-05,accepted steps
+6,32,S-II-P,path,1e-05,observed success,45.396840875,64,S-II-P_efficient_n6_c64_m1.25_t32_r0_8fe4a0a05,301.203125,2.5526104983911057e-06,accepted steps
+6,32,S-II-P,endpoint,0.01,observed success,23.90904025,16,S-II-P_state-cap_n6_c16_m1.25_t32_r0_272c34756,147.9375,6.103710666863741e-15,accepted steps
+6,32,S-II-P,endpoint,0.001,observed success,23.90904025,16,S-II-P_state-cap_n6_c16_m1.25_t32_r0_272c34756,147.9375,6.103710666863741e-15,accepted steps
+6,32,S-II-P,endpoint,0.0001,observed success,23.90904025,16,S-II-P_state-cap_n6_c16_m1.25_t32_r0_272c34756,147.9375,6.103710666863741e-15,accepted steps
+6,32,S-II-P,endpoint,1e-05,observed success,23.90904025,16,S-II-P_state-cap_n6_c16_m1.25_t32_r0_272c34756,147.9375,6.103710666863741e-15,accepted steps
+7,0.00390625,S-PCG,path,0.01,observed success,63.94564045900001,64,S-PCG_size7-opening_n7_c64_m1.25_t0.00390625_r0_f8db6341d,774.4375,3.252743585508058e-07,accepted steps
+7,0.00390625,S-PCG,path,0.001,observed success,63.94564045900001,64,S-PCG_size7-opening_n7_c64_m1.25_t0.00390625_r0_f8db6341d,774.4375,3.252743585508058e-07,accepted steps
+7,0.00390625,S-PCG,path,0.0001,observed success,63.94564045900001,64,S-PCG_size7-opening_n7_c64_m1.25_t0.00390625_r0_f8db6341d,774.4375,3.252743585508058e-07,accepted steps
+7,0.00390625,S-PCG,path,1e-05,observed success,63.94564045900001,64,S-PCG_size7-opening_n7_c64_m1.25_t0.00390625_r0_f8db6341d,774.4375,3.252743585508058e-07,accepted steps
+7,0.00390625,S-PCG,endpoint,0.01,observed success,63.94564045900001,64,S-PCG_size7-opening_n7_c64_m1.25_t0.00390625_r0_f8db6341d,774.4375,3.252743585508058e-07,accepted steps
+7,0.00390625,S-PCG,endpoint,0.001,observed success,63.94564045900001,64,S-PCG_size7-opening_n7_c64_m1.25_t0.00390625_r0_f8db6341d,774.4375,3.252743585508058e-07,accepted steps
+7,0.00390625,S-PCG,endpoint,0.0001,observed success,63.94564045900001,64,S-PCG_size7-opening_n7_c64_m1.25_t0.00390625_r0_f8db6341d,774.4375,3.252743585508058e-07,accepted steps
+7,0.00390625,S-PCG,endpoint,1e-05,observed success,63.94564045900001,64,S-PCG_size7-opening_n7_c64_m1.25_t0.00390625_r0_f8db6341d,774.4375,3.252743585508058e-07,accepted steps
+7,0.00390625,S-II-P,path,0.01,observed success,64.0254625,64,S-II-P_size7-opening_n7_c64_m1.25_t0.00390625_r0_b2ca4575b,773.4375,3.252743585508058e-07,accepted steps
+7,0.00390625,S-II-P,path,0.001,observed success,64.0254625,64,S-II-P_size7-opening_n7_c64_m1.25_t0.00390625_r0_b2ca4575b,773.4375,3.252743585508058e-07,accepted steps
+7,0.00390625,S-II-P,path,0.0001,observed success,64.0254625,64,S-II-P_size7-opening_n7_c64_m1.25_t0.00390625_r0_b2ca4575b,773.4375,3.252743585508058e-07,accepted steps
+7,0.00390625,S-II-P,path,1e-05,observed success,64.0254625,64,S-II-P_size7-opening_n7_c64_m1.25_t0.00390625_r0_b2ca4575b,773.4375,3.252743585508058e-07,accepted steps
+7,0.00390625,S-II-P,endpoint,0.01,observed success,64.0254625,64,S-II-P_size7-opening_n7_c64_m1.25_t0.00390625_r0_b2ca4575b,773.4375,3.252743585508058e-07,accepted steps
+7,0.00390625,S-II-P,endpoint,0.001,observed success,64.0254625,64,S-II-P_size7-opening_n7_c64_m1.25_t0.00390625_r0_b2ca4575b,773.4375,3.252743585508058e-07,accepted steps
+7,0.00390625,S-II-P,endpoint,0.0001,observed success,64.0254625,64,S-II-P_size7-opening_n7_c64_m1.25_t0.00390625_r0_b2ca4575b,773.4375,3.252743585508058e-07,accepted steps
+7,0.00390625,S-II-P,endpoint,1e-05,observed success,64.0254625,64,S-II-P_size7-opening_n7_c64_m1.25_t0.00390625_r0_b2ca4575b,773.4375,3.252743585508058e-07,accepted steps
+7,0.125,S-PCG,path,0.01,censored,,,,,,
+7,0.125,S-PCG,path,0.001,censored,,,,,,
+7,0.125,S-PCG,path,0.0001,censored,,,,,,
+7,0.125,S-PCG,path,1e-05,censored,,,,,,
+7,0.125,S-PCG,endpoint,0.01,censored,,,,,,
+7,0.125,S-PCG,endpoint,0.001,censored,,,,,,
+7,0.125,S-PCG,endpoint,0.0001,censored,,,,,,
+7,0.125,S-PCG,endpoint,1e-05,censored,,,,,,
+7,0.125,S-II-P,path,0.01,censored,,,,,,
+7,0.125,S-II-P,path,0.001,censored,,,,,,
+7,0.125,S-II-P,path,0.0001,censored,,,,,,
+7,0.125,S-II-P,path,1e-05,censored,,,,,,
+7,0.125,S-II-P,endpoint,0.01,censored,,,,,,
+7,0.125,S-II-P,endpoint,0.001,censored,,,,,,
+7,0.125,S-II-P,endpoint,0.0001,censored,,,,,,
+7,0.125,S-II-P,endpoint,1e-05,censored,,,,,,
+8,0.125,S-PCG,path,0.01,censored,,,,,,
+8,0.125,S-PCG,path,0.001,censored,,,,,,
+8,0.125,S-PCG,path,0.0001,censored,,,,,,
+8,0.125,S-PCG,path,1e-05,censored,,,,,,
+8,0.125,S-PCG,endpoint,0.01,censored,,,,,,
+8,0.125,S-PCG,endpoint,0.001,censored,,,,,,
+8,0.125,S-PCG,endpoint,0.0001,censored,,,,,,
+8,0.125,S-PCG,endpoint,1e-05,censored,,,,,,
+8,0.125,S-II-P,path,0.01,observed success,42.472687832999995,6,S-II-P_native-counter_n8_c6_m0.8_t0.125_r0_4ff2b39f0,95.265625,0.007128105368257644,observation grid
+8,0.125,S-II-P,path,0.001,measured failure,,,,,,
+8,0.125,S-II-P,path,0.0001,measured failure,,,,,,
+8,0.125,S-II-P,path,1e-05,measured failure,,,,,,
+8,0.125,S-II-P,endpoint,0.01,observed success,42.472687832999995,6,S-II-P_native-counter_n8_c6_m0.8_t0.125_r0_4ff2b39f0,95.265625,0.007128105368257644,observation grid
+8,0.125,S-II-P,endpoint,0.001,measured failure,,,,,,
+8,0.125,S-II-P,endpoint,0.0001,measured failure,,,,,,
+8,0.125,S-II-P,endpoint,1e-05,measured failure,,,,,,
+8,0.5,S-PCG,path,0.01,censored,,,,,,
+8,0.5,S-PCG,path,0.001,censored,,,,,,
+8,0.5,S-PCG,path,0.0001,censored,,,,,,
+8,0.5,S-PCG,path,1e-05,censored,,,,,,
+8,0.5,S-PCG,endpoint,0.01,censored,,,,,,
+8,0.5,S-PCG,endpoint,0.001,censored,,,,,,
+8,0.5,S-PCG,endpoint,0.0001,censored,,,,,,
+8,0.5,S-PCG,endpoint,1e-05,censored,,,,,,
+8,0.5,S-II-P,path,0.01,observed success,38.384273042,6,S-II-P_count_n8_c6_m1_t0.5_r0_192143d3a,97.3125,0.007109826016572574,observation grid
+8,0.5,S-II-P,path,0.001,measured failure,,,,,,
+8,0.5,S-II-P,path,0.0001,measured failure,,,,,,
+8,0.5,S-II-P,path,1e-05,measured failure,,,,,,
+8,0.5,S-II-P,endpoint,0.01,observed success,38.384273042,6,S-II-P_count_n8_c6_m1_t0.5_r0_192143d3a,97.3125,0.000830539683234608,observation grid
+8,0.5,S-II-P,endpoint,0.001,observed success,38.384273042,6,S-II-P_count_n8_c6_m1_t0.5_r0_192143d3a,97.3125,0.000830539683234608,observation grid
+8,0.5,S-II-P,endpoint,0.0001,measured failure,,,,,,
+8,0.5,S-II-P,endpoint,1e-05,measured failure,,,,,,
+8,8,S-PCG,path,0.01,censored,,,,,,
+8,8,S-PCG,path,0.001,censored,,,,,,
+8,8,S-PCG,path,0.0001,censored,,,,,,
+8,8,S-PCG,path,1e-05,censored,,,,,,
+8,8,S-PCG,endpoint,0.01,censored,,,,,,
+8,8,S-PCG,endpoint,0.001,censored,,,,,,
+8,8,S-PCG,endpoint,0.0001,censored,,,,,,
+8,8,S-PCG,endpoint,1e-05,censored,,,,,,
+8,8,S-II-P,path,0.01,censored,,,,,,
+8,8,S-II-P,path,0.001,censored,,,,,,
+8,8,S-II-P,path,0.0001,censored,,,,,,
+8,8,S-II-P,path,1e-05,censored,,,,,,
+8,8,S-II-P,endpoint,0.01,censored,,,,,,
+8,8,S-II-P,endpoint,0.001,censored,,,,,,
+8,8,S-II-P,endpoint,0.0001,censored,,,,,,
+8,8,S-II-P,endpoint,1e-05,censored,,,,,,
+8,32.0,S-PCG,path,0.01,censored,,,,,,
+8,32.0,S-PCG,path,0.001,censored,,,,,,
+8,32.0,S-PCG,path,0.0001,censored,,,,,,
+8,32.0,S-PCG,path,1e-05,censored,,,,,,
+8,32.0,S-PCG,endpoint,0.01,censored,,,,,,
+8,32.0,S-PCG,endpoint,0.001,censored,,,,,,
+8,32.0,S-PCG,endpoint,0.0001,censored,,,,,,
+8,32.0,S-PCG,endpoint,1e-05,censored,,,,,,
+8,32.0,S-II-P,path,0.01,measured failure,,,,,,
+8,32.0,S-II-P,path,0.001,measured failure,,,,,,
+8,32.0,S-II-P,path,0.0001,measured failure,,,,,,
+8,32.0,S-II-P,path,1e-05,measured failure,,,,,,
+8,32.0,S-II-P,endpoint,0.01,measured failure,,,,,,
+8,32.0,S-II-P,endpoint,0.001,measured failure,,,,,,
+8,32.0,S-II-P,endpoint,0.0001,measured failure,,,,,,
+8,32.0,S-II-P,endpoint,1e-05,measured failure,,,,,,
+12,0.125,S-PCG,path,0.01,censored,,,,,,
+12,0.125,S-PCG,path,0.001,censored,,,,,,
+12,0.125,S-PCG,path,0.0001,censored,,,,,,
+12,0.125,S-PCG,path,1e-05,censored,,,,,,
+12,0.125,S-PCG,endpoint,0.01,censored,,,,,,
+12,0.125,S-PCG,endpoint,0.001,censored,,,,,,
+12,0.125,S-PCG,endpoint,0.0001,censored,,,,,,
+12,0.125,S-PCG,endpoint,1e-05,censored,,,,,,
+12,0.125,S-II-P,path,0.01,unresolved,,,,,,
+12,0.125,S-II-P,path,0.001,measured failure,,,,,,
+12,0.125,S-II-P,path,0.0001,measured failure,,,,,,
+12,0.125,S-II-P,path,1e-05,measured failure,,,,,,
+12,0.125,S-II-P,endpoint,0.01,unresolved,,,,,,
+12,0.125,S-II-P,endpoint,0.001,measured failure,,,,,,
+12,0.125,S-II-P,endpoint,0.0001,measured failure,,,,,,
+12,0.125,S-II-P,endpoint,1e-05,measured failure,,,,,,
+12,1,S-PCG,path,0.01,censored,,,,,,
+12,1,S-PCG,path,0.001,censored,,,,,,
+12,1,S-PCG,path,0.0001,censored,,,,,,
+12,1,S-PCG,path,1e-05,censored,,,,,,
+12,1,S-PCG,endpoint,0.01,censored,,,,,,
+12,1,S-PCG,endpoint,0.001,censored,,,,,,
+12,1,S-PCG,endpoint,0.0001,censored,,,,,,
+12,1,S-PCG,endpoint,1e-05,censored,,,,,,
+12,1,S-II-P,path,0.01,censored,,,,,,
+12,1,S-II-P,path,0.001,censored,,,,,,
+12,1,S-II-P,path,0.0001,censored,,,,,,
+12,1,S-II-P,path,1e-05,censored,,,,,,
+12,1,S-II-P,endpoint,0.01,censored,,,,,,
+12,1,S-II-P,endpoint,0.001,censored,,,,,,
+12,1,S-II-P,endpoint,0.0001,censored,,,,,,
+12,1,S-II-P,endpoint,1e-05,censored,,,,,,
+12,32.0,S-PCG,path,0.01,censored,,,,,,
+12,32.0,S-PCG,path,0.001,censored,,,,,,
+12,32.0,S-PCG,path,0.0001,censored,,,,,,
+12,32.0,S-PCG,path,1e-05,censored,,,,,,
+12,32.0,S-PCG,endpoint,0.01,censored,,,,,,
+12,32.0,S-PCG,endpoint,0.001,censored,,,,,,
+12,32.0,S-PCG,endpoint,0.0001,censored,,,,,,
+12,32.0,S-PCG,endpoint,1e-05,censored,,,,,,
+12,32.0,S-II-P,path,0.01,censored,,,,,,
+12,32.0,S-II-P,path,0.001,censored,,,,,,
+12,32.0,S-II-P,path,0.0001,censored,,,,,,
+12,32.0,S-II-P,path,1e-05,censored,,,,,,
+12,32.0,S-II-P,endpoint,0.01,censored,,,,,,
+12,32.0,S-II-P,endpoint,0.001,censored,,,,,,
+12,32.0,S-II-P,endpoint,0.0001,censored,,,,,,
+12,32.0,S-II-P,endpoint,1e-05,censored,,,,,,
+16,32.0,S-PCG,path,0.01,censored,,,,,,
+16,32.0,S-PCG,path,0.001,censored,,,,,,
+16,32.0,S-PCG,path,0.0001,censored,,,,,,
+16,32.0,S-PCG,path,1e-05,censored,,,,,,
+16,32.0,S-PCG,endpoint,0.01,censored,,,,,,
+16,32.0,S-PCG,endpoint,0.001,censored,,,,,,
+16,32.0,S-PCG,endpoint,0.0001,censored,,,,,,
+16,32.0,S-PCG,endpoint,1e-05,censored,,,,,,
+16,32.0,S-II-P,path,0.01,censored,,,,,,
+16,32.0,S-II-P,path,0.001,censored,,,,,,
+16,32.0,S-II-P,path,0.0001,censored,,,,,,
+16,32.0,S-II-P,path,1e-05,censored,,,,,,
+16,32.0,S-II-P,endpoint,0.01,censored,,,,,,
+16,32.0,S-II-P,endpoint,0.001,censored,,,,,,
+16,32.0,S-II-P,endpoint,0.0001,censored,,,,,,
+16,32.0,S-II-P,endpoint,1e-05,censored,,,,,,
+24,32.0,S-PCG,path,0.01,censored,,,,,,
+24,32.0,S-PCG,path,0.001,censored,,,,,,
+24,32.0,S-PCG,path,0.0001,censored,,,,,,
+24,32.0,S-PCG,path,1e-05,censored,,,,,,
+24,32.0,S-PCG,endpoint,0.01,censored,,,,,,
+24,32.0,S-PCG,endpoint,0.001,censored,,,,,,
+24,32.0,S-PCG,endpoint,0.0001,censored,,,,,,
+24,32.0,S-PCG,endpoint,1e-05,censored,,,,,,
+24,32.0,S-II-P,path,0.01,censored,,,,,,
+24,32.0,S-II-P,path,0.001,censored,,,,,,
+24,32.0,S-II-P,path,0.0001,censored,,,,,,
+24,32.0,S-II-P,path,1e-05,censored,,,,,,
+24,32.0,S-II-P,endpoint,0.01,censored,,,,,,
+24,32.0,S-II-P,endpoint,0.001,censored,,,,,,
+24,32.0,S-II-P,endpoint,0.0001,censored,,,,,,
+24,32.0,S-II-P,endpoint,1e-05,censored,,,,,,
+32,32.0,S-PCG,path,0.01,censored,,,,,,
+32,32.0,S-PCG,path,0.001,censored,,,,,,
+32,32.0,S-PCG,path,0.0001,censored,,,,,,
+32,32.0,S-PCG,path,1e-05,censored,,,,,,
+32,32.0,S-PCG,endpoint,0.01,censored,,,,,,
+32,32.0,S-PCG,endpoint,0.001,censored,,,,,,
+32,32.0,S-PCG,endpoint,0.0001,censored,,,,,,
+32,32.0,S-PCG,endpoint,1e-05,censored,,,,,,
+32,32.0,S-II-P,path,0.01,censored,,,,,,
+32,32.0,S-II-P,path,0.001,censored,,,,,,
+32,32.0,S-II-P,path,0.0001,censored,,,,,,
+32,32.0,S-II-P,path,1e-05,censored,,,,,,
+32,32.0,S-II-P,endpoint,0.01,censored,,,,,,
+32,32.0,S-II-P,endpoint,0.001,censored,,,,,,
+32,32.0,S-II-P,endpoint,0.0001,censored,,,,,,
+32,32.0,S-II-P,endpoint,1e-05,censored,,,,,,

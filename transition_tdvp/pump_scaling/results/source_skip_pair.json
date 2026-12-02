@@ -1,0 +1,11 @@
+{
+  "original": "num_predict_n8_g0_nosupport",
+  "optimized": "num_skip_n8_g0_nosupport",
+  "identical_accepted_times": true,
+  "identical_error_intervals": true,
+  "terminal_distance": 9.580446804743997e-16,
+  "original_seconds": 68.98491249300001,
+  "optimized_seconds": 8.014164991999998,
+  "original_matvecs": 184,
+  "optimized_matvecs": 0
+}

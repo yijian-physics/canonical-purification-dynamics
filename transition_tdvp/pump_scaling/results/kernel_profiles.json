@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-01",
+  "provenance": "Captured from single-thread Python microbenchmarks during this study; timings are shared-host wall times. Arrays and controls below specify the measured inputs. No independent physical reference was used in the rounding/frame benchmarks.",
+  "threads": {
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1,
+    "VECLIB_MAXIMUM_THREADS": 1
+  },
+  "root_rounding": {
+    "measurement": "Median of the last three of four calls per operation; same state used for old/new. Order was frame_old,frame_fast,round_old,round_fast,forcecut_old,forcecut_fast.",
+    "states_root": "transition_tdvp/unified_siip/results",
+    "input": "Last stored time in each NPZ. Force from unified_siip.pump.Adapter(n,gamma=1).force(x,t,16,24,SolverConfig(iterations=1,rtol=.001)). Raw state is X+.001F+.0007F+.0004F, represented as three sequential tn.add calls, bond88.",
+    "old_frame": "spcg_galerkin_scaling.charge_frame.make_space(x)",
+    "new_frame": "pump_scaling.kernels.make_space(x)",
+    "old_round": "unified_siip.pump.Adapter(n,gamma=1).retract(raw,16)",
+    "new_round": "pump_scaling.kernels.round_root(raw,16)",
+    "rows": [
+      {
+        "n": 8,
+        "snapshot": "pump_extended_lean_a0.0003_n8_g1.npz",
+        "frame_old_seconds": 0.002265375,
+        "frame_new_seconds": 0.001231792,
+        "round_old_seconds": 0.028263541,
+        "round_new_seconds": 0.004623792,
+        "rounded_root_distance": 7.757365836227975e-16,
+        "compression_distance_difference": 5.955700410381799e-21
+      },
+      {
+        "n": 12,
+        "snapshot": "pump_extended_lean_a0.001_n12_g1.npz",
+        "frame_old_seconds": 0.003729417,
+        "frame_new_seconds": 0.001919584,
+        "round_old_seconds": 0.070600833,
+        "round_new_seconds": 0.010722,
+        "rounded_root_distance": 1.559238570823537e-15,
+        "compression_distance_difference": 2.8333252085656346e-19
+      },
+      {
+        "n": 16,
+        "snapshot": "pump_lean_a0.001_n16_g1.npz",
+        "frame_old_seconds": 0.004928708,
+        "frame_new_seconds": 0.002538459,
+        "round_old_seconds": 0.117330708,
+        "round_new_seconds": 0.015877916,
+        "rounded_root_distance": 1.975577910885274e-15,
+        "compression_distance_difference": 5.590417451878382e-19
+      }
+    ]
+  },
+  "direct_tangent_rounding": {
+    "snapshot": "transition_tdvp/pump_scaling/results/fast_predict_n32_g0_t0.125.npz",
+    "frame": "kernels.make_space(x)",
+    "coordinates": "numpy.random.default_rng(33).normal(size=space.dimension)",
+    "n": 32,
+    "state_cap": 32,
+    "work_cap": 48,
+    "dimension": 319488,
+    "measurement": "Median of the last three of four calls, roundtrip followed by direct.",
+    "old_call": "round_force(space.decode(v),48)",
+    "new_call": "round_tangent(space,v,48)",
+    "roundtrip_seconds": 0.227175959,
+    "direct_seconds": 0.155670667,
+    "relative_output_difference": 3.385965693788846e-14
+  },
+  "opening": {
+    "measurement": "Single calls after the direct tangent microbenchmark. Separate vacuum-opening construction only; no smooth-stage reference is supplied.",
+    "n": 32,
+    "time": 0.0001,
+    "state_cap": 32,
+    "givens_work_cap": 48,
+    "dark_projection": false,
+    "givens": "offcritical_siip.pump.prepare(Config(n=32,gamma=g,cap=32,work=48,dark=False),1e-4)",
+    "schmidt": "schmidt_mpo(reference(32,1e-4,g),32), then normalize",
+    "rows": [
+      {
+        "gamma": 0.0,
+        "givens_seconds": 1.359686875,
+        "schmidt_seconds": 0.189001375,
+        "root_distance": 7.340609310610106e-08,
+        "givens_signed_bound": 1.8303280699519167e-07,
+        "schmidt_signed_export_upper": 1.2151333315814285e-07
+      },
+      {
+        "gamma": 1.0,
+        "givens_seconds": 0.645162084,
+        "schmidt_seconds": 0.211255166,
+        "root_distance": 8.465319180213455e-09,
+        "givens_signed_bound": 6.65388048220037e-11,
+        "schmidt_signed_export_upper": 1.050174106173876e-08
+      }
+    ],
+    "schmidt_timing_excludes_final_normalization": true,
+    "comparison_scope": "Root differences use normalized exported roots. Schmidt timing covers exporter only; Givens timing covers full prepare. These timings are diagnostic, not a matched end-to-end opening speedup."
+  }
+}

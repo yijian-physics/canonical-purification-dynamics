@@ -1,0 +1,13 @@
+{
+  "cases": 147,
+  "complete": 61,
+  "censored": 86,
+  "numerical_checkpoints_excluding_vacuum": 2369,
+  "native_intervals": 2369,
+  "unresolved_native_sign": 0,
+  "checked_backends": 4738,
+  "max_signed_error_minus_bound": -2.665814332887492e-08,
+  "max_density_error_minus_bound": -4.621373163696317e-16,
+  "mismatched_snapshot_hashes": [],
+  "strict_accepted_budget_violations": 0
+}

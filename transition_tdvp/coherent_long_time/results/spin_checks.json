@@ -1,0 +1,13 @@
+{
+  "runs": 359,
+  "small_scored": 141,
+  "error_violations_above_1e_10": 0,
+  "maximum_float_excess": 1.4400004551051042e-13,
+  "group_counts": {
+    "spin": 239,
+    "spin_gram": 68,
+    "spin_targets": 52
+  },
+  "selected_target_passes": 36,
+  "selected_target_misses": 16
+}

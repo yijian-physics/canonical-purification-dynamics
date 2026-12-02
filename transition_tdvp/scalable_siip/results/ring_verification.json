@@ -1,0 +1,9 @@
+{
+  "independent_full_endpoints": 72,
+  "cases": 83,
+  "completed": 83,
+  "accepted_steps": 4039,
+  "force_stages": 15656,
+  "outward_endpoints": 406,
+  "worst_full_replay_difference": 5.438150044719621e-16
+}

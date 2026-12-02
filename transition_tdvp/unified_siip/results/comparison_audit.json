@@ -1,0 +1,9 @@
+{
+  "trajectories": 182,
+  "completed": 136,
+  "groups": 37,
+  "passes": {
+    "0.001": 25,
+    "0.01": 29
+  }
+}

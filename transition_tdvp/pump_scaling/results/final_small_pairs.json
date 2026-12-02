@@ -1,0 +1,22 @@
+[
+  {
+    "case": "final_n8_g0",
+    "old_case": "num_long_n8_g0_support",
+    "complete": true,
+    "new_peak": 0.00089119068013657,
+    "old_peak": 0.0008911910002666963,
+    "new_seconds": 45.38568291800004,
+    "old_seconds": 111.13504021099999,
+    "terminal_root_distance": 1.0180409404299938e-05
+  },
+  {
+    "case": "final_n12_g0",
+    "old_case": "num_long_n12_g0_nosupport",
+    "complete": true,
+    "new_peak": 0.008089162109903066,
+    "old_peak": 0.008184582845057537,
+    "new_seconds": 16.972666081999947,
+    "old_seconds": 96.07397904299997,
+    "terminal_root_distance": 0.0013756471067846688
+  }
+]

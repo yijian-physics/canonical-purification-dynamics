@@ -1,0 +1,341 @@
+{
+  "counts": {
+    "masked_opening_paths": 28,
+    "openings_without_structural_mask": 44,
+    "stored_repair_proposals_checked": 11
+  },
+  "comparison": "Frobenius norm of H - P H P after the stated factor cut",
+  "inputs": [
+    {
+      "model": "fermion",
+      "n": 4,
+      "support": "dark",
+      "time": 0.0,
+      "width": 0.001,
+      "chi_x": 16,
+      "chi_h": 16,
+      "root_defect": 3.540407538091071e-16,
+      "factor_defect": 8.11081078891827e-16,
+      "trial_reasons": [],
+      "instances": 9,
+      "cases": [
+        "fermion_adaptive_opening",
+        "fermion_dav",
+        "fermion_eg",
+        "fermion_exact",
+        "fermion_fixed",
+        "fermion_gal",
+        "fermion_loose",
+        "fermion_pcg",
+        "fermion_tight"
+      ]
+    },
+    {
+      "model": "fermion",
+      "n": 4,
+      "support": "dark",
+      "time": 0.0,
+      "width": 0.0005,
+      "chi_x": 16,
+      "chi_h": 16,
+      "root_defect": 1.3313222730934095e-16,
+      "factor_defect": 1.6210539985453788e-15,
+      "trial_reasons": [],
+      "instances": 1,
+      "cases": [
+        "fermion_adaptive_opening"
+      ]
+    },
+    {
+      "model": "fermion",
+      "n": 4,
+      "support": "dark",
+      "time": 0.0,
+      "width": 0.00040268955879311526,
+      "chi_x": 16,
+      "chi_h": 16,
+      "root_defect": 1.6547231271356359e-16,
+      "factor_defect": 2.4610232388383713e-15,
+      "trial_reasons": [],
+      "instances": 1,
+      "cases": [
+        "fermion_adaptive_opening"
+      ]
+    },
+    {
+      "model": "fermion",
+      "n": 4,
+      "support": "dark",
+      "time": 0.0,
+      "width": 0.00020134477939655763,
+      "chi_x": 16,
+      "chi_h": 16,
+      "root_defect": 3.115569144985294e-15,
+      "factor_defect": 5.375635802189376e-16,
+      "trial_reasons": [],
+      "instances": 1,
+      "cases": [
+        "fermion_adaptive_opening"
+      ]
+    },
+    {
+      "model": "fermion",
+      "n": 4,
+      "support": "dark",
+      "time": 0.0,
+      "width": 0.00018897055604373195,
+      "chi_x": 16,
+      "chi_h": 16,
+      "root_defect": 2.4624213496014797e-15,
+      "factor_defect": 7.885144411146714e-16,
+      "trial_reasons": [],
+      "instances": 1,
+      "cases": [
+        "fermion_adaptive_opening"
+      ]
+    },
+    {
+      "model": "fermion",
+      "n": 4,
+      "support": "dark",
+      "time": 0.0,
+      "width": 9.448527802186597e-05,
+      "chi_x": 16,
+      "chi_h": 16,
+      "root_defect": 2.9343437831773693e-16,
+      "factor_defect": 5.727429525729124e-16,
+      "trial_reasons": [],
+      "instances": 1,
+      "cases": [
+        "fermion_adaptive_opening"
+      ]
+    },
+    {
+      "model": "fermion",
+      "n": 4,
+      "support": "dark",
+      "time": 0.0,
+      "width": 0.00010064716946131771,
+      "chi_x": 16,
+      "chi_h": 16,
+      "root_defect": 3.184951338713393e-16,
+      "factor_defect": 4.947495815937034e-16,
+      "trial_reasons": [],
+      "instances": 1,
+      "cases": [
+        "fermion_adaptive_opening"
+      ]
+    },
+    {
+      "model": "fermion",
+      "n": 4,
+      "support": "dark",
+      "time": 0.0,
+      "width": 5.032358473065886e-05,
+      "chi_x": 16,
+      "chi_h": 16,
+      "root_defect": 4.092078790727036e-15,
+      "factor_defect": 6.7861955955370404e-15,
+      "trial_reasons": [],
+      "instances": 1,
+      "cases": [
+        "fermion_adaptive_opening"
+      ]
+    },
+    {
+      "model": "fermion",
+      "n": 4,
+      "support": "dark",
+      "time": 0.0,
+      "width": 5.955238451085954e-05,
+      "chi_x": 16,
+      "chi_h": 16,
+      "root_defect": 6.493997429458044e-15,
+      "factor_defect": 9.954806529784106e-16,
+      "trial_reasons": [],
+      "instances": 1,
+      "cases": [
+        "fermion_adaptive_opening"
+      ]
+    },
+    {
+      "model": "fermion",
+      "n": 4,
+      "support": "dark",
+      "time": 0.0,
+      "width": 2.977619225542977e-05,
+      "chi_x": 16,
+      "chi_h": 16,
+      "root_defect": 8.750808579737903e-16,
+      "factor_defect": 1.8305187644702506e-15,
+      "trial_reasons": [],
+      "instances": 1,
+      "cases": [
+        "fermion_adaptive_opening"
+      ]
+    },
+    {
+      "model": "fermion",
+      "n": 4,
+      "support": "dark",
+      "time": 0.0,
+      "width": 3.8461215633139826e-05,
+      "chi_x": 16,
+      "chi_h": 16,
+      "root_defect": 1.9720634428854423e-15,
+      "factor_defect": 3.569003938097722e-15,
+      "trial_reasons": [],
+      "instances": 1,
+      "cases": [
+        "fermion_adaptive_opening"
+      ]
+    },
+    {
+      "model": "fermion",
+      "n": 4,
+      "support": "dark",
+      "time": 0.0,
+      "width": 1.9230607816569913e-05,
+      "chi_x": 16,
+      "chi_h": 16,
+      "root_defect": 3.1852386520921345e-16,
+      "factor_defect": 5.523479365691739e-16,
+      "trial_reasons": [],
+      "instances": 1,
+      "cases": [
+        "fermion_adaptive_opening"
+      ]
+    },
+    {
+      "model": "fermion",
+      "n": 4,
+      "support": "dark",
+      "time": 0.0,
+      "width": 2.6718666317061474e-05,
+      "chi_x": 16,
+      "chi_h": 16,
+      "root_defect": 5.414075305423148e-16,
+      "factor_defect": 1.3620582075507847e-15,
+      "trial_reasons": [],
+      "instances": 1,
+      "cases": [
+        "fermion_adaptive_opening"
+      ]
+    },
+    {
+      "model": "fermion",
+      "n": 4,
+      "support": "dark",
+      "time": 0.0,
+      "width": 1.3359333158530737e-05,
+      "chi_x": 16,
+      "chi_h": 16,
+      "root_defect": 1.5141698355462376e-16,
+      "factor_defect": 3.2243237493214397e-16,
+      "trial_reasons": [],
+      "instances": 1,
+      "cases": [
+        "fermion_adaptive_opening"
+      ]
+    },
+    {
+      "model": "fermion",
+      "n": 4,
+      "support": "dark",
+      "time": 0.0,
+      "width": 1.870306642194303e-05,
+      "chi_x": 16,
+      "chi_h": 16,
+      "root_defect": 3.17912929453785e-16,
+      "factor_defect": 7.409087818563902e-16,
+      "trial_reasons": [],
+      "instances": 1,
+      "cases": [
+        "fermion_adaptive_opening"
+      ]
+    },
+    {
+      "model": "fermion",
+      "n": 4,
+      "support": "dark",
+      "time": 0.0,
+      "width": 9.351533210971515e-06,
+      "chi_x": 16,
+      "chi_h": 16,
+      "root_defect": 6.334004387839196e-14,
+      "factor_defect": 7.187089407352801e-15,
+      "trial_reasons": [],
+      "instances": 1,
+      "cases": [
+        "fermion_adaptive_opening"
+      ]
+    },
+    {
+      "model": "fermion",
+      "n": 4,
+      "support": "dark",
+      "time": 0.0,
+      "width": 1.309214649536012e-05,
+      "chi_x": 16,
+      "chi_h": 16,
+      "root_defect": 1.6619267868154603e-16,
+      "factor_defect": 2.3277005470613104e-16,
+      "trial_reasons": [],
+      "instances": 1,
+      "cases": [
+        "fermion_adaptive_opening"
+      ]
+    },
+    {
+      "model": "fermion",
+      "n": 4,
+      "support": "dark",
+      "time": 0.0,
+      "width": 6.54607324768006e-06,
+      "chi_x": 16,
+      "chi_h": 16,
+      "root_defect": 3.2722818758185e-14,
+      "factor_defect": 3.2727087361014235e-15,
+      "trial_reasons": [],
+      "instances": 1,
+      "cases": [
+        "fermion_adaptive_opening"
+      ]
+    },
+    {
+      "model": "fermion",
+      "n": 4,
+      "support": "dark",
+      "time": 0.0,
+      "width": 0.001,
+      "chi_x": 2,
+      "chi_h": 2,
+      "root_defect": 0.020765893267063504,
+      "factor_defect": 0.10776441915541134,
+      "trial_reasons": [
+        "unresolved_opening_support",
+        "unresolved_opening_factor_support"
+      ],
+      "instances": 1,
+      "cases": [
+        "fermion_dark_c2"
+      ]
+    },
+    {
+      "model": "fermion",
+      "n": 5,
+      "support": "dark",
+      "time": 0.0,
+      "width": 0.001,
+      "chi_x": 16,
+      "chi_h": 16,
+      "root_defect": 2.89442437474174e-16,
+      "factor_defect": 6.470972662247549e-15,
+      "trial_reasons": [],
+      "instances": 1,
+      "cases": [
+        "fermion_n5"
+      ]
+    }
+  ]
+}

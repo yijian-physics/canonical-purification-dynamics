@@ -1,0 +1,50 @@
+[
+  {
+    "case": "four_fine",
+    "t": 0.0,
+    "bond": 1,
+    "max_score_discrepancy": 0.0
+  },
+  {
+    "case": "four_fine",
+    "t": 0.001,
+    "bond": 16,
+    "max_score_discrepancy": 0.0
+  },
+  {
+    "case": "four_fine",
+    "t": 0.125,
+    "bond": 16,
+    "max_score_discrepancy": 0.0
+  },
+  {
+    "case": "four_fine",
+    "t": 1.0,
+    "bond": 16,
+    "max_score_discrepancy": 0.0
+  },
+  {
+    "case": "four_fine",
+    "t": 16.0,
+    "bond": 16,
+    "max_score_discrepancy": 0.0
+  },
+  {
+    "case": "thirtytwo_early",
+    "t": 0.0,
+    "bond": 1,
+    "max_score_discrepancy": 0.0
+  },
+  {
+    "case": "thirtytwo_early",
+    "t": 0.001,
+    "bond": 4,
+    "max_score_discrepancy": 0.0
+  },
+  {
+    "case": "thirtytwo_early",
+    "t": 0.125,
+    "bond": 4,
+    "max_score_discrepancy": 0.0
+  }
+]
