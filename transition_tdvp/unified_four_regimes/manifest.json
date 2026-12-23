@@ -1,0 +1,457 @@
+{
+  "base": "2773b478e520921a130bcafce18ab8e98d2fb159",
+  "n": 9,
+  "order": [
+    0,
+    2,
+    4,
+    6
+  ],
+  "cases": {
+    "a": {
+      "V": 0.0,
+      "t": 0.01,
+      "p": 0.009950166250831947
+    },
+    "b": {
+      "V": 0.0,
+      "t": 0.6931471805599453,
+      "p": 0.5
+    },
+    "c": {
+      "V": 0.5,
+      "t": 0.01,
+      "p": 0.009950166250831947
+    },
+    "d": {
+      "V": 0.5,
+      "t": 0.6931471805599453,
+      "p": 0.5
+    }
+  },
+  "spin": "open chain, vacuum, no screening",
+  "basis": "site 0 most significant, MPO row * 2 + column",
+  "lift": {
+    "factory": "interacting_scaling.regression.lift.convert",
+    "controller": "interacting_scaling.policy.Local",
+    "settings": {
+      "m": 20,
+      "small": 4e-05,
+      "cut": 3e-05,
+      "eps": 3e-05
+    },
+    "resolved": {
+      "m": 20,
+      "small": 4e-05,
+      "cut": 3e-05,
+      "eps": 3e-05,
+      "width": 5,
+      "cap": 32,
+      "adapt": true,
+      "carry": true,
+      "reg": 1e-08
+    }
+  },
+  "siip": {
+    "controller": "study_b_prepared_siip.solver.expose",
+    "settings": {
+      "orbit": false,
+      "cap": 76,
+      "high": 128,
+      "incoming": 0.0019,
+      "cut": 0.0007,
+      "rtol": 0.005,
+      "iterations": 17,
+      "steps": 2,
+      "adaptive": true,
+      "tighten": true,
+      "seed": 0.0,
+      "local": 0.0027,
+      "scale": 1.0,
+      "first_only": false,
+      "increment": true
+    }
+  },
+  "base_sha256": {
+    "transition_tdvp/interacting_scaling/pilot.py": "fdfe44b6818b452d4eb2f03f3c35a4fc7025961cd6243bff8ab17bb56263fcc0",
+    "transition_tdvp/interacting_scaling/policy.py": "6754a9f04de9f5ddccb53d081eb498c4b86eb62c6381a25d1264dbb568669b20",
+    "transition_tdvp/interacting_scaling/policies.json": "d7a5a7b7e9f209a2d998cfa7e71aa0dbea60217d2c602fec2463b29b54fea71f",
+    "transition_tdvp/interacting_scaling/regression/lift.py": "47b7b8def686e4cf06d5c95754626d8e76a09e9b3cba4dd1646c2944519bb40d",
+    "transition_tdvp/interacting_scaling/probes/observe.py": "1d36b6372a14a6d28db440739bf01d88a537745871d81a6a35e3be10aebc882a",
+    "transition_tdvp/interacting_scaling/probes/baths.csv": "6491fcccc7469b5a9ea574a6cdea2551e1d17a92c028d2c0171f8a17331a8bc3",
+    "transition_tdvp/study_b_prepared_siip/driver.py": "ff2db25e72dcfb9dfbe1810bad378449bc35e9bfff42ef135b5edce725d59190",
+    "transition_tdvp/study_b_prepared_siip/solver.py": "5190e8dd7757ba8a3d7394dbac3eaaa270f5e40353b9d8489e813a6d85a83f4f",
+    "transition_tdvp/study_b_prepared_siip/bank/build.py": "9db55f3811ed9b1f3bcf38379ac334f94af92eaf90c55b10d7a46f60050dd1a2",
+    "transition_tdvp/study_b_prepared_siip/bank/cores.py": "e9afb9cef3a82c7d38db4e733aa9cd0303f62cd1a4e901f4c8e23fc386d7e48f",
+    "transition_tdvp/study_b_prepared_siip/bank/index.json": "e63794130cb59308c800af97b1bbe5109856142e657368b0515e2b3d560715b2",
+    "transition_tdvp/study_b_prepared_siip/bank/cores/l9v0.5k6.gz": "addce3e2b826edff3758a3264444f9747e36987b725feccc9464da60cfe1da2f",
+    "transition_tdvp/study_b_prepared_siip/runs/main/l9v0.5k6-projected.json.gz": "37a61cbe50ec3cea640460087771470df879504b5896d8e1fd97c8d9bb672854",
+    "transition_tdvp/dynamical_markov/model.py": "148a3f2fe716d77a52b90a6ab711ee886ab7ad67b7d0e1f66f48859cddcb2972",
+    "transition_tdvp/dynamical_markov/reference.py": "0b6aa92929faef3232bf92f8e20aeaa977da2e2da259fab23e7912a4197b2b76",
+    "transition_tdvp/compact_siip/ranked.py": "020c2f07e49dbdfab7bde9bacf4476aa4db5bb9dcebe8de2f6d5f070da113a9f",
+    "transition_tdvp/compact_siip/rank_tail.py": "b9873e5ca3b0bfa4645e998cbd804dec0b1b96f78fb23d4a128cc26df9f7137e",
+    "transition_tdvp/compact_siip/scaling.py": "038ec5e0ea601617889c14d3b7e88931732edc5b6bb98f856076ec7a0dfc2735",
+    "transition_tdvp/compact_siip/adaptive.py": "5ef7e1baf6ae285a88e5fa5da42c21d1e0aa7a9f1a402b79c95c6ea7ded68ddb",
+    "transition_tdvp/compact_siip/sweep_action.py": "cda58dca4a7d4314d6107be767882328f110ac9569510b7927fa755ce79dbbda",
+    "transition_tdvp/compact_siip/stream.py": "599544cbe91d9f63f6d64508a0253a224670201f63ae3f38298f73e3e0c14e72",
+    "transition_tdvp/compact_siip/tiles.py": "5cd22bdc8b377ef3e064fb9df4421a654252a8438104ccaf5df57f32b007a915",
+    "transition_tdvp/general_offcritical/solver.py": "6e8dacc151e2ec6c87dae128cd5e880152038845758ae836edabafaa10b275dd",
+    "transition_tdvp/adaptive_local_lift/solver.py": "0ebe4ec27ee0b1d10059e52632c6b4eb11e5e79ef7e0a79e1bec6252cb785773",
+    "transition_tdvp/predictor_drift_lift/response.py": "cd0c8f9af91c4dfa8d521a70aec0d80ccb34f01271c73a4f9f2f359f3a68d903",
+    "transition_tdvp/pump_scaling/kernels.py": "09365bb00ee4828700bdbee02d72698be10b839cd33696c4fc4433d45388e670",
+    "transition_tdvp/adaptive_spatial_siip/crossing_reference.py": "b1190b2f126ca25e5205541c42a7a4c96d05fd9c8f75c0828b6159bb6ef6a7a4",
+    "transition_tdvp/interacting_scaling/physical/direct.py": "54c40b3c76fedd3b6a82d90a99fe385004db9c0787848c1da25130e0911cff42",
+    "transition_tdvp/unified_four_regimes/physical.py": "d30b8ee07ff91a14e79feb2043e9e17c25020c4feb052c0c97390d851cb89285",
+    "transition_tdvp/unified_four_regimes/run.py": "5d0738abd8193caa0fda54501be6ebfc1f4c6b52d50beac2a94bf9030e7c42b1",
+    "transition_tdvp/unified_four_regimes/inputs.json": "f8a7b277225018b9b24e2528ce173d9622ea87f8f0536c556f30ba1a3ffaa9f7",
+    "factor_tdvp/tangent_solver.py": "243bd5a9078cff9e76d3e3ac112ce997ef4d0b991c5a162c7e414738f505091e"
+  },
+  "inputs": {
+    "states": {
+      "a": {
+        "v": 0.0,
+        "t": 0.01,
+        "p": 0.009950166250831947,
+        "key": "l9v0k1",
+        "hash": "55f2c1bfc9bc0ad94a603caff8c6369d648c54869a80d23443f5a31e972362cd",
+        "rho_hash": "681f48b978fec0aa1c0f9075c188082859b18376f08f9ba5f326de9ba7250cb3",
+        "origin": "reference.rho + matrix_to_mpo",
+        "bonds": [
+          4,
+          16,
+          64,
+          256,
+          256,
+          64,
+          16,
+          4
+        ],
+        "reconstruction": 3.1378400569996083e-15,
+        "density_residual": 2.6657618595384823e-15,
+        "offline_wall": 0.35054404200000006
+      },
+      "b": {
+        "v": 0.0,
+        "t": 0.6931471805599453,
+        "p": 0.5,
+        "key": "l9v0k6",
+        "hash": "eb90460079b65685e7f0676ac6d3fcfac947a84a25b36ca6e72cdd064ab2e01a",
+        "rho_hash": "cbe64eaf08b5f893c6dcb77ac0debb3fb2837e9a72ab69a0c9375dcc698c6cf9",
+        "origin": "reference.rho + matrix_to_mpo",
+        "bonds": [
+          4,
+          16,
+          64,
+          107,
+          97,
+          52,
+          16,
+          4
+        ],
+        "reconstruction": 7.082322586555082e-14,
+        "density_residual": 4.91159008194651e-15,
+        "offline_wall": 0.19125291700000002
+      },
+      "c": {
+        "v": 0.5,
+        "t": 0.01,
+        "p": 0.009950166250831947,
+        "key": "l9v0.5k1",
+        "hash": "c3bfec8485a3effda7072388cc56f2650cad820704a99facdcc6b3483053175c",
+        "rho_hash": "a9f743eec12a1d92d81a3aa5d94a12ec982c363550b2fdb64105137d0fe8717e",
+        "origin": "Study B bank",
+        "bonds": [
+          4,
+          16,
+          64,
+          256,
+          256,
+          64,
+          16,
+          4
+        ],
+        "reconstruction": 3.1459367789293215e-15,
+        "density_residual": 6.045109828114005e-15,
+        "offline_wall": 0.2684874999999999
+      },
+      "d": {
+        "v": 0.5,
+        "t": 0.6931471805599453,
+        "p": 0.5,
+        "key": "l9v0.5k6",
+        "hash": "b9ab11216fe46ddbfee70f8a36f80bd99adc1f88ccacc0c2cd07573406a7fe3e",
+        "rho_hash": "7d15f65e0ab82eca46a078ba04d374233ae4f3b1d4b01bab54e68eade5d6d452",
+        "origin": "Study B bank",
+        "bonds": [
+          4,
+          16,
+          64,
+          203,
+          187,
+          56,
+          16,
+          4
+        ],
+        "reconstruction": 5.329650772031461e-14,
+        "density_residual": 2.3698076798550746e-15,
+        "offline_wall": 0.17794445800000003
+      }
+    },
+    "distances": {
+      "ac": 0.0003030496091429518,
+      "bd": 0.4198277547868603
+    }
+  },
+  "units": {
+    "time": "s",
+    "peak_rss": "MiB",
+    "loss": "nats",
+    "raw": "signed Frobenius distance",
+    "csv_error": "percent"
+  },
+  "clocks": "cold wall and process CPU, initialization in point one, physical MPO output at every map, excludes common preparation, I/O and observer",
+  "grade": {
+    "guard": 2e-06,
+    "reference_radius": 0.0,
+    "strict_upper": 0.01,
+    "seconds": 360,
+    "rss_mib": 2048
+  },
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "python": "3.9.6 (default, Apr  7 2026, 02:38:40) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "threads": {
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "pairs": 4,
+  "jobs": [
+    {
+      "case": "a",
+      "pair": 1,
+      "position": 1,
+      "method": "lift",
+      "name": "a1-lift"
+    },
+    {
+      "case": "a",
+      "pair": 1,
+      "position": 2,
+      "method": "siip",
+      "name": "a1-siip"
+    },
+    {
+      "case": "a",
+      "pair": 2,
+      "position": 1,
+      "method": "siip",
+      "name": "a2-siip"
+    },
+    {
+      "case": "a",
+      "pair": 2,
+      "position": 2,
+      "method": "lift",
+      "name": "a2-lift"
+    },
+    {
+      "case": "a",
+      "pair": 3,
+      "position": 1,
+      "method": "lift",
+      "name": "a3-lift"
+    },
+    {
+      "case": "a",
+      "pair": 3,
+      "position": 2,
+      "method": "siip",
+      "name": "a3-siip"
+    },
+    {
+      "case": "a",
+      "pair": 4,
+      "position": 1,
+      "method": "siip",
+      "name": "a4-siip"
+    },
+    {
+      "case": "a",
+      "pair": 4,
+      "position": 2,
+      "method": "lift",
+      "name": "a4-lift"
+    },
+    {
+      "case": "b",
+      "pair": 1,
+      "position": 1,
+      "method": "lift",
+      "name": "b1-lift"
+    },
+    {
+      "case": "b",
+      "pair": 1,
+      "position": 2,
+      "method": "siip",
+      "name": "b1-siip"
+    },
+    {
+      "case": "b",
+      "pair": 2,
+      "position": 1,
+      "method": "siip",
+      "name": "b2-siip"
+    },
+    {
+      "case": "b",
+      "pair": 2,
+      "position": 2,
+      "method": "lift",
+      "name": "b2-lift"
+    },
+    {
+      "case": "b",
+      "pair": 3,
+      "position": 1,
+      "method": "lift",
+      "name": "b3-lift"
+    },
+    {
+      "case": "b",
+      "pair": 3,
+      "position": 2,
+      "method": "siip",
+      "name": "b3-siip"
+    },
+    {
+      "case": "b",
+      "pair": 4,
+      "position": 1,
+      "method": "siip",
+      "name": "b4-siip"
+    },
+    {
+      "case": "b",
+      "pair": 4,
+      "position": 2,
+      "method": "lift",
+      "name": "b4-lift"
+    },
+    {
+      "case": "c",
+      "pair": 1,
+      "position": 1,
+      "method": "lift",
+      "name": "c1-lift"
+    },
+    {
+      "case": "c",
+      "pair": 1,
+      "position": 2,
+      "method": "siip",
+      "name": "c1-siip"
+    },
+    {
+      "case": "c",
+      "pair": 2,
+      "position": 1,
+      "method": "siip",
+      "name": "c2-siip"
+    },
+    {
+      "case": "c",
+      "pair": 2,
+      "position": 2,
+      "method": "lift",
+      "name": "c2-lift"
+    },
+    {
+      "case": "c",
+      "pair": 3,
+      "position": 1,
+      "method": "lift",
+      "name": "c3-lift"
+    },
+    {
+      "case": "c",
+      "pair": 3,
+      "position": 2,
+      "method": "siip",
+      "name": "c3-siip"
+    },
+    {
+      "case": "c",
+      "pair": 4,
+      "position": 1,
+      "method": "siip",
+      "name": "c4-siip"
+    },
+    {
+      "case": "c",
+      "pair": 4,
+      "position": 2,
+      "method": "lift",
+      "name": "c4-lift"
+    },
+    {
+      "case": "d",
+      "pair": 1,
+      "position": 1,
+      "method": "lift",
+      "name": "d1-lift"
+    },
+    {
+      "case": "d",
+      "pair": 1,
+      "position": 2,
+      "method": "siip",
+      "name": "d1-siip"
+    },
+    {
+      "case": "d",
+      "pair": 2,
+      "position": 1,
+      "method": "siip",
+      "name": "d2-siip"
+    },
+    {
+      "case": "d",
+      "pair": 2,
+      "position": 2,
+      "method": "lift",
+      "name": "d2-lift"
+    },
+    {
+      "case": "d",
+      "pair": 3,
+      "position": 1,
+      "method": "lift",
+      "name": "d3-lift"
+    },
+    {
+      "case": "d",
+      "pair": 3,
+      "position": 2,
+      "method": "siip",
+      "name": "d3-siip"
+    },
+    {
+      "case": "d",
+      "pair": 4,
+      "position": 1,
+      "method": "siip",
+      "name": "d4-siip"
+    },
+    {
+      "case": "d",
+      "pair": 4,
+      "position": 2,
+      "method": "lift",
+      "name": "d4-lift"
+    }
+  ]
+}

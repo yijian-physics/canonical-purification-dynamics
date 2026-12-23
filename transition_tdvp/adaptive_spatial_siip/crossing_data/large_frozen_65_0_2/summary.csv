@@ -1,0 +1,2 @@
+n,opening,growth,step,ceiling,scale,exposure,cap,prune,opening_s,a_s,b_s,deterministic_s,total_s,a_steps,b_steps,a_forces,b_forces,a_solves,b_solves,a_leak,a_res,b_leak,b_res,stored,local_dim,rss_mib,backend,trial,peak,passed,observer_s
+65,0.001,0.4,0.055,0.22,0.12,9.0,12,1e-07,0.031180082999981096,8.687176874999977,18.141081499000023,0.015578075000263425,26.828258374,40,6848,160,27392,5120,27392,4.2146848510894035e-08,6.568709288569916e-15,4.712160915387242e-08,2.0498408211004942e-07,4,64,77.828125,frozen,2,0.0005154347441859647,True,19.015075957999983

@@ -1,5 +1,21 @@
 # Does canonical-purification TDVP fail near a transition?
 
+[**CMI loss and tensor complexity**](cmi_loss_complexity/REPORT.md) compares 576 interior probes, connected evolutions and controlled changes of basis. It separates the best possible local action from fitting error and the cost of ranked S-II-P.
+
+[**Adaptive local unitary lift**](adaptive_local_lift/REPORT.md) reaches the 1% target through both early bath layers on chains up to 65 spins. The comparison with ranked S-II-P separates gate support, fitting information and accumulated error through the interacting crossing.
+
+[**Rank-controlled spatial S-II-P**](rank_controlled_siip/REPORT.md) passes 15 of 22 larger transfer rows at the 1% signed-root target. The study separates physical rank growth, compression error and projected solver cost, with full interacting crossings verified through nine sites.
+
+[**Scaling spatial S-II-P at fixed signed-root accuracy**](scaling_adaptive_siip/REPORT.md) adds two 16-site ring passes, compares paired time and memory costs, and checks interacting motion through nine spins with independent early-time bounds through 65.
+
+The [S-II-P benchmarks across small and large CMI losses](loss_siip/REPORT.md) compare a shared projected solver with local unitary lifts on SWSSB, S120 and the fermion pump. They include distant-pair tests, signed trajectories to time 8, timings and solver failures.
+
+The [per-channel CMI loss study](cmi_loss_lift/REPORT.md) asks when a short unitary can update a state with long-range conditional correlations. It compares the ideal lift bound with measured gate and trajectory errors for SWSSB, the fermion pump and S120. [Research note (PDF)](cmi_loss_lift/local-unitary-lifts.pdf) · [Code and data](cmi_loss_lift/README.md)
+
+The [parity-conditioned SWSSB lift](swssb_conditional/REPORT.md) tests directional recovery windows, conditional information loss, and signed-root accuracy from 8 to 256 sites against optimal supported gates and S-II-P.
+
+[**Local unitary lift versus optimized S-II-P**](local_lift_comparison/REPORT.md) compares global signed-root accuracy through time 8 on the SWSSB ring, fermion pump and S120, including windows, bond caps and observer-free cost at a common 1% target.
+
 [**Consolidated physical-site S-II-P**](compact_siip/REPORT.md) measures signed-root trajectories through time 8 in the original and detuned models, including the 64-site gain pump. It compares force guesses, contractions and positive rank openings at a common 1% target.
 
 [**General S-II-P for off-critical chains**](general_offcritical/REPORT.md) evaluates a shared projected Sylvester solver on SWSSB, the vacuum fermion pump and dephased S120, plus a finite-range Liouvillian MPO on hundreds of sites.

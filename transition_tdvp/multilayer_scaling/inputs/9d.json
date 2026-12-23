@@ -1,0 +1,19 @@
+{
+  "source": "9d",
+  "hash": "b9ab11216fe46ddbfee70f8a36f80bd99adc1f88ccacc0c2cd07573406a7fe3e",
+  "bonds": [
+    4,
+    16,
+    64,
+    203,
+    187,
+    56,
+    16,
+    4
+  ],
+  "raw": 3.9424766765173555e-08,
+  "radius": 1.1847567904768357e-07,
+  "tol": null,
+  "observer": "transition_tdvp.multilayer_scaling.compact",
+  "details": {}
+}

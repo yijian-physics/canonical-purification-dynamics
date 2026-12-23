@@ -1,0 +1,22 @@
+{
+  "method": "control",
+  "sources": {
+    "rank_controlled_siip/kernels/frames.py": "bcd9001d6b3718372df1194c3089cc62c2507705b378b6089d9ab498895e9d7a",
+    "compact_siip/adaptive.py": "5ef7e1baf6ae285a88e5fa5da42c21d1e0aa7a9f1a402b79c95c6ea7ded68ddb",
+    "compact_siip/scaling.py": "038ec5e0ea601617889c14d3b7e88931732edc5b6bb98f856076ec7a0dfc2735",
+    "compact_siip/stream.py": "599544cbe91d9f63f6d64508a0253a224670201f63ae3f38298f73e3e0c14e72",
+    "compact_siip/sweep_action.py": "cda58dca4a7d4314d6107be767882328f110ac9569510b7927fa755ce79dbbda",
+    "compact_siip/tiles.py": "5cd22bdc8b377ef3e064fb9df4421a654252a8438104ccaf5df57f32b007a915",
+    "compact_siip/action.py": "bf38d2388269e77b71b2bfcfb2eb7a1308714d2bdbf3bad7cbee170e6f722a30",
+    "compact_siip/sweep_tiles.py": "b0dc99a861c7bd8426f0ec345229ef52b9e647966610fd5236fb9d557240a04c",
+    "compact_siip/real_action.py": "2f5040534c33c6cc02f633fc2cdc65398b831d56a1869405cef3d2cbe9c95876",
+    "compact_siip/source.py": "62ef4c1eef20c0c4317825cc5ec42a43791ee0b5cfa67633470b3a8c9ac9bc42",
+    "general_offcritical/solver.py": "6e8dacc151e2ec6c87dae128cd5e880152038845758ae836edabafaa10b275dd",
+    "loss_siip/pump.py": "f46563dcbff036cb2c17d1e5dd1a02bc117546d8693b8140d2bf78a6161d9742",
+    "pump_scaling/kernels.py": "09365bb00ee4828700bdbee02d72698be10b839cd33696c4fc4433d45388e670",
+    "rank_controlled_siip/kernels/precondition.py": "a5553572864e3f2d8e680f9104d860cf899deaad7d21689a994f6474f8677daa",
+    "rank_controlled_siip/kernels/pinched.py": "9409c7c6798f85870e30957a2bf3be8c0b0a2ba1170ac3895f1a4ab7d0043bc3",
+    "compact_siip/sweep_solve.py": "6e8f4e47ea6664cbd2e57657cc63aa3e1a39d2422402ae8d8cc9b710005e1d68",
+    "adaptive_spatial_siip/crossing.py": "33990da79c0b2d15f0cc8ccfc537b2dcd3f0500b8c2bd30299a1cb60692f5c63"
+  }
+}

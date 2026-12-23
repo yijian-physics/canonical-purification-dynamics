@@ -1,0 +1,12 @@
+# Calibration and validation protocol
+
+Starting point `b0d71d2048ab69ac10ef679a0f288f54547a2491` from `research/dynamical-markov-siip`. Use double precision, single-threaded BLAS and the same machine for controls. Production uses the defaults of `compact_siip.adaptive.Policy` without per-case overrides.
+
+**Version 1.** Calibration is restricted to five and seven spins in the new chain, with generic random tensor and contraction tests. Previously published static checks and prior control results are known, including the rank tests requested for nine sites. No observed ranks, residuals of the exact solution or observer scores enter the evolution. The growth limit is 80 per stored bond, double for velocities. The source contraction for long chains has a guard of six million estimated complex elements in its leading intermediate. Tolerances and iteration limits are in the dataclass. The timer is polled at solver boundaries. Observers run separately. Any subsequent calibration on validation cases must be declared.
+
+* Test `crossing_grid.py` with both couplings on five, seven and nine spins through 1.2, all positive B clocks, bridge probes at .001 and log 2 for five and seven spins, and opening and half-mix refinement. Intrinsic integration budgets are 120 s at zero coupling and 180, 360, 1200 s with interactions. Measure the two 8-unit extensions and the large-size grid, including three alternating 17/33/65 uncoupled replays and interacting attempts under 180/120/90 s limits.
+* Test `transfer_data/cases.json` with the six direct transfers (180 s each) and the 22 larger or variant controls (45 s, 75 s for long controls). Run three alternating timings on the direct transfers with both comparator types. Do not substitute any comparator in an accuracy result.
+* A held-out seven-site test uses nonuniform coefficients and complex rotated axes with random seed 7241. Check with a direct physical reference. Ablate compression, matched ranks, initial step, Krylov damping, time controls, predictor and contraction kernels. Retain failed designs.
+* At every accepted endpoint require signed Frobenius error plus reference uncertainty strictly below .01. Treat incomplete or unsupported rows as unverified. Assess preserved backends separately on 39 paths plus two failed controls.
+
+The first policy is identified by `solver-v1.sha256`. No archived experiments are inputs to a numerical update.

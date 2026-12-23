@@ -1,0 +1,6 @@
+{
+  "input":"join11",
+  "stage":"observer before solver",
+  "status":"ungraded",
+  "reason":"An initial marginal failed the trace-one assertion. The physical reduction expects its canonical center within the retained interval. Each reduction now first moves the gauge center to its edge. No solver ran on this attempt."
+}

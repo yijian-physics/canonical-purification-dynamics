@@ -1,0 +1,25 @@
+{
+  "times": [
+    0.5
+  ],
+  "seed": 60511,
+  "root_profile": "siip128early-c24",
+  "reference": "early-p128-c32h015625",
+  "samples_per_law": 131072,
+  "first_is_population": false,
+  "reached": 0.5,
+  "peak": 0.03800973080567187,
+  "rows": [
+    {
+      "t": 0.5,
+      "estimate": 0.03800973080567187,
+      "squared_estimate": 0.001444739635919641,
+      "squared_se": 0.00011796961892408849,
+      "two_se_lower": 0.03476780692064807,
+      "two_se_upper": 0.04099608363938948,
+      "samples": 262144,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    }
+  ]
+}

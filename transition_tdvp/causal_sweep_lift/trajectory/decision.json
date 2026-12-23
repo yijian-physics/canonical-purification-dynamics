@@ -1,0 +1,213 @@
+{
+  "arms": {
+    "joint": {
+      "adjacent_limit": 10,
+      "any_adjacent_limit": 9,
+      "any_single_gate_limit": 32,
+      "common": 130,
+      "first": {
+        "A": 49,
+        "B": 4,
+        "P": 1
+      },
+      "long_spin_passed": 0,
+      "low_path": [
+        67,
+        70
+      ],
+      "low_probe": [
+        80,
+        84
+      ],
+      "low_selected": [
+        76,
+        80
+      ],
+      "max_bond": 64,
+      "max_work": 64,
+      "observer_s": 56.48269747900017,
+      "passed": 130,
+      "rss": 87.90625,
+      "single_gate_limit": 37,
+      "solver_s": 42.373926717999964,
+      "spin_passed": 2,
+      "statuses": {
+        "loss": 54,
+        "pass": 130
+      },
+      "stops": 0,
+      "wall_s": 99.32917300000001,
+      "worst_long_endpoint": 0.09336268608809399,
+      "worst_long_peak": 0.09579117591771856
+    },
+    "joint_refined": {
+      "adjacent_limit": 10,
+      "any_adjacent_limit": 9,
+      "any_single_gate_limit": 32,
+      "common": 119,
+      "first": {
+        "A": 65
+      },
+      "long_spin_passed": 0,
+      "low_path": [
+        70,
+        70
+      ],
+      "low_probe": [
+        81,
+        84
+      ],
+      "low_selected": [
+        80,
+        80
+      ],
+      "max_bond": 64,
+      "max_work": 64,
+      "observer_s": 93.45320026200005,
+      "passed": 119,
+      "rss": 94.34375,
+      "single_gate_limit": 37,
+      "solver_s": 64.89081778800023,
+      "spin_passed": 3,
+      "statuses": {
+        "loss": 65,
+        "pass": 119
+      },
+      "stops": 0,
+      "wall_s": 158.68483833500002,
+      "worst_long_endpoint": 0.09061609708091169,
+      "worst_long_peak": 0.09117736943451815
+    },
+    "ranked": {
+      "common": 184,
+      "first": {},
+      "long_spin_passed": 4,
+      "low_probe": [
+        84,
+        84
+      ],
+      "max_bond": 40,
+      "max_work": 128,
+      "observer_s": 17.100658300999996,
+      "passed": 184,
+      "rss": 82.375,
+      "solver_s": 101.45219065800002,
+      "spin_passed": 8,
+      "statuses": {
+        "pass": 184
+      },
+      "stops": 0,
+      "wall_s": 118.90291120799999,
+      "worst_long_endpoint": 0.001606922927689307,
+      "worst_long_peak": 0.0024553247101102163
+    },
+    "sweep": {
+      "adjacent_limit": 10,
+      "any_adjacent_limit": 9,
+      "any_single_gate_limit": 32,
+      "common": 139,
+      "first": {
+        "A": 9,
+        "B": 25,
+        "P": 11
+      },
+      "long_spin_passed": 3,
+      "low_path": [
+        67,
+        70
+      ],
+      "low_probe": [
+        80,
+        84
+      ],
+      "low_selected": [
+        110,
+        114
+      ],
+      "max_bond": 64,
+      "max_work": 64,
+      "observer_s": 34.46813210300007,
+      "passed": 139,
+      "rss": 111.203125,
+      "single_gate_limit": 37,
+      "solver_s": 31.838401931999982,
+      "spin_passed": 5,
+      "statuses": {
+        "loss": 45,
+        "pass": 139
+      },
+      "stops": 0,
+      "wall_s": 66.471589208,
+      "worst_long_endpoint": 0.010653036125217733,
+      "worst_long_peak": 0.010960043258584849
+    },
+    "sweep_refined": {
+      "adjacent_limit": 10,
+      "any_adjacent_limit": 9,
+      "any_single_gate_limit": 32,
+      "common": 145,
+      "first": {
+        "B": 26,
+        "P": 13
+      },
+      "long_spin_passed": 4,
+      "low_path": [
+        70,
+        70
+      ],
+      "low_probe": [
+        84,
+        84
+      ],
+      "low_selected": [
+        114,
+        114
+      ],
+      "max_bond": 64,
+      "max_work": 64,
+      "observer_s": 64.49339651600008,
+      "passed": 145,
+      "rss": 125.421875,
+      "single_gate_limit": 37,
+      "solver_s": 59.70570375299989,
+      "spin_passed": 8,
+      "statuses": {
+        "loss": 39,
+        "pass": 145
+      },
+      "stops": 0,
+      "wall_s": 124.403160126,
+      "worst_long_endpoint": 0.002635808537602185,
+      "worst_long_peak": 0.0027193555838950813
+    }
+  },
+  "count": 184,
+  "paired": {
+    "sweep": {
+      "before": "joint",
+      "cost_ratio": 0.7513677489434887,
+      "gains": 9,
+      "lost": [],
+      "regressions": 0
+    },
+    "sweep_refined": {
+      "before": "joint_refined",
+      "cost_ratio": 0.92009479597036,
+      "gains": 26,
+      "lost": [],
+      "regressions": 0
+    }
+  },
+  "reproduction": {
+    "joint": {
+      "changed_export": 60,
+      "changed_grade": 0,
+      "max_delta_peak": 2.5582773746646303e-12
+    },
+    "ranked": {
+      "changed_export": 0,
+      "changed_grade": 0,
+      "max_delta_peak": 0.0
+    }
+  }
+}

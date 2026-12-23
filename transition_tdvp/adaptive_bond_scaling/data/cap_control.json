@@ -1,0 +1,134 @@
+[
+  {
+    "event": 1,
+    "op": "bath",
+    "digest": "99ebb2211084cc0280af07c408542f20d91b2fb8a00ee4423027006014ca74f9",
+    "discard": 0.0,
+    "raw": 1.2083993158580486e-05,
+    "radius": 2e-07,
+    "upper": 1.4283993158580485e-05,
+    "lower": 9.883993158580487e-06,
+    "point": "pass"
+  },
+  {
+    "event": 2,
+    "op": "bath",
+    "digest": "564f1a30a92f2955c3970600854c1c951b9e6bffc7ade9cc6e590ef8db775e90",
+    "discard": 2.3762288165192267e-06,
+    "raw": 0.001541502747732127,
+    "radius": 2e-07,
+    "upper": 0.001543702747732127,
+    "lower": 0.001539302747732127,
+    "point": "pass"
+  },
+  {
+    "event": 3,
+    "op": "bath",
+    "digest": "693fbec754caf17ca59e86018cacb32a160aebe37ff2147c56004395487bd9de",
+    "discard": 3.0941600646283713e-06,
+    "raw": 0.00233883763914488,
+    "radius": 2e-07,
+    "upper": 0.00234103763914488,
+    "lower": 0.00233663763914488,
+    "point": "pass"
+  },
+  {
+    "event": 4,
+    "op": "bath",
+    "digest": "64e334f5f4156186195ecf09caa0a7b749afb56724284990b97b6a4af4cd60fe",
+    "discard": 1.9056400532686521e-06,
+    "raw": 0.0027158025465974576,
+    "radius": 2e-07,
+    "upper": 0.0027180025465974576,
+    "lower": 0.0027136025465974577,
+    "point": "pass"
+  },
+  {
+    "event": 5,
+    "op": "bath",
+    "digest": "fbd6a0cea88618c136ce639289cfc3b91649868ff06670b661abd0f507315493",
+    "discard": 0.0,
+    "raw": 0.0027157798680238353,
+    "radius": 2e-07,
+    "upper": 0.0027179798680238352,
+    "lower": 0.0027135798680238354,
+    "point": "pass"
+  },
+  {
+    "event": 6,
+    "op": "kick",
+    "digest": "a4422bb0b05ef02275c4b5828a376d10a10870c59d2487590a1f286f43950050",
+    "discard": 0.0,
+    "raw": 0.0027157798680242846,
+    "radius": 2e-07,
+    "upper": 0.0027179798680242845,
+    "lower": 0.0027135798680242846,
+    "point": "pass"
+  },
+  {
+    "event": 7,
+    "op": "bath",
+    "digest": "0d06ac81d1d8c7f578d00277b54253fc7f67b6bdcbc7d7df12d5fb1bcbb04028",
+    "discard": 0.0,
+    "raw": 0.002715759190577844,
+    "radius": 2e-07,
+    "upper": 0.002717959190577844,
+    "lower": 0.0027135591905778442,
+    "point": "pass"
+  },
+  {
+    "event": 8,
+    "op": "bath",
+    "digest": "927418a294961c493b7992e2ce985806f90bc358bcfdee412873f3df3310fc46",
+    "discard": 9.944092720961487e-13,
+    "raw": 0.0027158621711056413,
+    "radius": 2e-07,
+    "upper": 0.002718062171105641,
+    "lower": 0.0027136621711056413,
+    "point": "pass"
+  },
+  {
+    "event": 9,
+    "op": "bath",
+    "digest": "6afd636614bf93ea463dc6260681dded4d08cc21c82cea84bb35911b091dde38",
+    "discard": 5.612136473142218e-14,
+    "raw": 0.0027158388856408583,
+    "radius": 2e-07,
+    "upper": 0.0027180388856408583,
+    "lower": 0.0027136388856408584,
+    "point": "pass"
+  },
+  {
+    "event": 10,
+    "op": "bath",
+    "digest": "db49f617719677b8f00f747aa6ca60eb255c4d3325895ddbda38e6f85ddd4427",
+    "discard": 5.01829022951048e-14,
+    "raw": 0.002715824160311301,
+    "radius": 2e-07,
+    "upper": 0.002718024160311301,
+    "lower": 0.002713624160311301,
+    "point": "pass"
+  },
+  {
+    "event": 11,
+    "op": "bath",
+    "digest": "dfb4b6a8f7ee31fa41a50ddf379f0db733f3af7eb6b8cc92807a79d091a5b051",
+    "discard": 0.0,
+    "raw": 0.0027158024275224925,
+    "radius": 2e-07,
+    "upper": 0.0027180024275224924,
+    "lower": 0.0027136024275224925,
+    "point": "pass"
+  },
+  {
+    "event": 12,
+    "op": "kick",
+    "digest": "b4395d529bf1c1af12a3c42d37e8d986a6b4ca93006487d384fc087c5dced58b",
+    "discard": 0.005980969409898545,
+    "raw": 0.07743825458071261,
+    "radius": 2e-07,
+    "upper": 0.07744045458071262,
+    "lower": 0.07743605458071261,
+    "point": "miss"
+  }
+]

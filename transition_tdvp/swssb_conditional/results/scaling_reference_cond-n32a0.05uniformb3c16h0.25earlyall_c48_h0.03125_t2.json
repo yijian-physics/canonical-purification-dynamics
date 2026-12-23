@@ -1,0 +1,136 @@
+{
+  "n": 32,
+  "alpha": 0.05,
+  "prep": "uniform",
+  "cap": 48,
+  "dt": 0.03125,
+  "time": 2.0,
+  "layout": "folded",
+  "seconds": 53.236959208,
+  "profile": "cond-n32a0.05uniformb3c16h0.25earlyall",
+  "rows": [
+    {
+      "t": 0.0,
+      "estimate": 0.0,
+      "squared_estimate": 0.0,
+      "squared_se": 0.0,
+      "two_se_lower": 0.0,
+      "two_se_upper": 0.0,
+      "samples": 32768,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 0.01,
+      "estimate": 4.576957409853135e-11,
+      "squared_estimate": 2.0948539131609517e-21,
+      "squared_se": 1.656845304512978e-23,
+      "two_se_lower": 4.5406134024718424e-11,
+      "two_se_upper": 4.6130150869590824e-11,
+      "samples": 32768,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 0.125,
+      "estimate": 0.0003311095013512198,
+      "squared_estimate": 1.0963350188505345e-07,
+      "squared_se": 8.372835548836749e-10,
+      "two_se_lower": 0.00032857104981310524,
+      "two_se_upper": 0.0003336286393504323,
+      "samples": 32768,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 0.375,
+      "estimate": 0.002754831877459875,
+      "squared_estimate": 7.5890986730691e-06,
+      "squared_se": 5.89026111547401e-08,
+      "two_se_lower": 0.0027333666879435733,
+      "two_se_upper": 0.00277613110197962,
+      "samples": 32768,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 0.5,
+      "estimate": 0.0025538881034890674,
+      "squared_estimate": 6.5223444451429855e-06,
+      "squared_se": 5.074539657402186e-08,
+      "two_se_lower": 0.0025339403410488855,
+      "two_se_upper": 0.002573681261984675,
+      "samples": 32768,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 0.75,
+      "estimate": 0.0036321824670793273,
+      "squared_estimate": 1.319274947415847e-05,
+      "squared_se": 1.0690620236203974e-07,
+      "two_se_lower": 0.0036026291884447936,
+      "two_se_upper": 0.0036614972181994825,
+      "samples": 32768,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 1.0,
+      "estimate": 0.004232573337709522,
+      "squared_estimate": 1.7914677059089523e-05,
+      "squared_se": 1.4957152229873804e-07,
+      "two_se_lower": 0.004197086372055268,
+      "two_se_upper": 0.004267765235306061,
+      "samples": 32768,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 1.25,
+      "estimate": 0.004805349984966195,
+      "squared_estimate": 2.309138847801461e-05,
+      "squared_se": 1.9449227749119138e-07,
+      "two_se_lower": 0.004764703970136259,
+      "two_se_upper": 0.004845655067480246,
+      "samples": 32768,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 1.5,
+      "estimate": 0.005549966458791426,
+      "squared_estimate": 3.0802127693709835e-05,
+      "squared_se": 2.615945066354372e-07,
+      "two_se_lower": 0.0055026301602450955,
+      "two_se_upper": 0.005596902420712792,
+      "samples": 32768,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 1.75,
+      "estimate": 0.006648682476642336,
+      "squared_estimate": 4.420497867521087e-05,
+      "squared_se": 4.0172885190184027e-07,
+      "two_se_lower": 0.00658798307309659,
+      "two_se_upper": 0.006708832713595902,
+      "samples": 32768,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 2.0,
+      "estimate": 0.00820489111172493,
+      "squared_estimate": 6.732023815526276e-05,
+      "squared_se": 7.412254207789164e-07,
+      "two_se_lower": 0.008114048762098052,
+      "two_se_upper": 0.008294738633424238,
+      "samples": 32768,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    }
+  ],
+  "population_cache": null,
+  "samples_per_source": 16384
+}

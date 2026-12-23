@@ -1,0 +1,122 @@
+{
+  "00": {
+    "bond": 1,
+    "error": 2e-12,
+    "partition": 1866.5750170756141,
+    "partition_direct": 1866.5750170756135,
+    "levels": [],
+    "norm_error": 6.661338147750939e-16,
+    "hermiticity": 2.478353113409331e-15,
+    "exact_error": 2.7825013222054613e-16
+  },
+  "01": {
+    "bond": 2,
+    "error": 2e-12,
+    "partition": 1866.6061723868313,
+    "partition_direct": 1866.6061723868297,
+    "levels": [],
+    "norm_error": 6.661338147750939e-16,
+    "hermiticity": 4.878770523986957e-16,
+    "exact_error": 6.699640269096625e-16
+  },
+  "10": {
+    "levels": [
+      {
+        "order": 4,
+        "steps": 2,
+        "tol": 1e-06,
+        "round_sum": 1.2986463961221256e-05,
+        "bond": 55,
+        "partition": 7404.773788279569,
+        "partition_direct": 7404.773788279569,
+        "exact_error": 2.5372141333172816e-05,
+        "partition_rel": 1.92666677634179e-05
+      },
+      {
+        "order": 4,
+        "steps": 3,
+        "tol": 3e-07,
+        "round_sum": 5.769997074023742e-06,
+        "bond": 71,
+        "partition": 7404.6590136593795,
+        "partition_direct": 7404.6590136593795,
+        "exact_error": 5.168463875721729e-06,
+        "partition_rel": 3.766284524919783e-06,
+        "root_change": 2.0270713216307838e-05,
+        "partition_change": 1.5500084603714548e-05
+      },
+      {
+        "order": 6,
+        "steps": 1,
+        "tol": 1e-07,
+        "round_sum": 3.2879981066237146e-06,
+        "bond": 91,
+        "partition": 7404.630447062855,
+        "partition_direct": 7404.630447062855,
+        "exact_error": 8.885469277550256e-07,
+        "partition_rel": 9.165195302696105e-08,
+        "root_change": 4.420161845759112e-06,
+        "partition_change": 3.857921947791887e-06
+      }
+    ],
+    "partition": 7404.630447062855,
+    "partition_direct": 7404.630447062855,
+    "bond": 46,
+    "error": 1.7334106868117827e-05,
+    "compression": 8.2937831765996e-06,
+    "error_type": "fine output shift plus twice adjacent root gap and 2e-7",
+    "norm_error": 8.881784197001252e-16,
+    "hermiticity": 2.651178645827302e-15,
+    "exact_error": 8.439226381498137e-06
+  },
+  "11": {
+    "levels": [
+      {
+        "order": 4,
+        "steps": 2,
+        "tol": 1e-06,
+        "round_sum": 1.2986463961221256e-05,
+        "bond": 104,
+        "partition": 7404.8229280259875,
+        "partition_direct": 7404.822928027939,
+        "exact_error": 2.5386701780479564e-05,
+        "partition_rel": 1.92658248452382e-05
+      },
+      {
+        "order": 4,
+        "steps": 3,
+        "tol": 3e-07,
+        "round_sum": 5.769997074023742e-06,
+        "bond": 132,
+        "partition": 7404.70815603229,
+        "partition_direct": 7404.708156032479,
+        "exact_error": 5.1794874312480815e-06,
+        "partition_rel": 3.7658991900446637e-06,
+        "root_change": 2.028334994330164e-05,
+        "partition_change": 1.5499627042059316e-05
+      },
+      {
+        "order": 6,
+        "steps": 1,
+        "tol": 1e-07,
+        "round_sum": 3.2879981066237146e-06,
+        "bond": 171,
+        "partition": 7404.679590989232,
+        "partition_direct": 7404.679590989248,
+        "exact_error": 8.940969136266076e-07,
+        "partition_rel": 9.180188753621366e-08,
+        "root_change": 4.4306561027270355e-06,
+        "partition_change": 3.857686549757489e-06
+      }
+    ],
+    "partition": 7404.679590989232,
+    "partition_direct": 7404.679590989248,
+    "bond": 91,
+    "error": 1.5837839712522136e-05,
+    "compression": 6.776527507068064e-06,
+    "error_type": "fine output shift plus twice adjacent root gap and 2e-7",
+    "norm_error": 4.440892098500626e-16,
+    "hermiticity": 5.139738144448544e-15,
+    "exact_error": 6.900647771965558e-06
+  }
+}

@@ -1,0 +1,8 @@
+{
+ "half":17,
+ "source":"n17v0.5k6",
+ "done":8,
+ "certificate":"sectors/k8.json",
+ "arms":["stock","new-off"],
+ "priority":"Complete 17+17 using the new physical certificate before optional relaxed-off on smaller cases."
+}

@@ -1,0 +1,27 @@
+{
+  "base": "b94ba1e3cd0db2ee7fab7600dba27ba12b0210a3",
+  "plan_sha256": "f1b45351ee9f79f8b50c41e54539e415b5fb86903942266ff2df957f9008fe17",
+  "observer_sha256": "4af6e0fdbe554611735434d8035f3f98ce3fcec47e21e95ed64e81ef0b245183",
+  "cases": {
+    "bweak": {
+      "log_sha256": "f38339e89273d4c7afc4fc8c49bdd9f7d099e3507f1c01d4173adddcea1aa04c",
+      "root_count": 30,
+      "ordered_hashes_sha256": "31a6a04fbb0ba34a75c24303864488fbb2a39f7cb4f0ba3e534bccb24edba8ee"
+    },
+    "bhalf": {
+      "log_sha256": "fc510d930f99e0ae852923be37139f7dd53addd522664c541e21637020063f6a",
+      "root_count": 30,
+      "ordered_hashes_sha256": "75925cdf0b4b1157f8ddaeb18cf520eef1e78bb7a77dabb2213a7d36f2d1df8d"
+    },
+    "dweak": {
+      "log_sha256": "6914e9417634ac5d76f7594aa7532b7477ac7bfea30d89cee98d5a4de39d239a",
+      "root_count": 30,
+      "ordered_hashes_sha256": "b5cdce9120c2d0e7f38caf4eb23a8120591741df608c6618077edfcceca55f99"
+    },
+    "dhalf": {
+      "log_sha256": "a1448b3d383b958c9d88c2b142b5ae5ab459291118087fb9be673785262c3467",
+      "root_count": 30,
+      "ordered_hashes_sha256": "68245739ca535e1591033cf20e3591b7b959e3c120fe8fc49b7d7bcd1384b7ba"
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "A": {
+    "V2": 28,
+    "single": 230,
+    "combined": 251,
+    "ranked": 515,
+    "4/6": 28,
+    "6/8": 29
+  },
+  "A_criteria": {
+    "no_resource_stops": true,
+    "time": true,
+    "low_gain": true,
+    "regressions": true,
+    "transfer": true
+  },
+  "A_connected": {
+    "ranked": {
+      "passed": 184,
+      "nonpass": 0,
+      "loss": 0,
+      "inconclusive": 0,
+      "stops": 0,
+      "first": {},
+      "low_probe": 84
+    },
+    "lift": {
+      "passed": 22,
+      "nonpass": 162,
+      "loss": 162,
+      "inconclusive": 0,
+      "stops": 0,
+      "first": {
+        "P": 25,
+        "B": 23,
+        "A": 114
+      },
+      "low_probe": 15
+    },
+    "combined": {
+      "passed": 92,
+      "nonpass": 92,
+      "loss": 92,
+      "inconclusive": 0,
+      "stops": 0,
+      "first": {
+        "A": 79,
+        "P": 5,
+        "B": 8
+      },
+      "low_probe": 76
+    },
+    "fit": {
+      "passed": 91,
+      "nonpass": 93,
+      "loss": 93,
+      "inconclusive": 0,
+      "stops": 0,
+      "first": {
+        "P": 1,
+        "A": 84,
+        "B": 8
+      },
+      "low_probe": 76
+    },
+    "correction": {
+      "passed": 25,
+      "nonpass": 159,
+      "loss": 159,
+      "inconclusive": 0,
+      "stops": 0,
+      "first": {
+        "P": 22,
+        "B": 23,
+        "A": 114
+      },
+      "low_probe": 18
+    }
+  },
+  "first_connected": {
+    "passed": 91,
+    "nonpass": 93,
+    "loss": 93,
+    "inconclusive": 0,
+    "stops": 0,
+    "first": {
+      "P": 6,
+      "A": 79,
+      "B": 8
+    },
+    "low_probe": 76
+  },
+  "B": {
+    "primary": [
+      80,
+      115,
+      240
+    ],
+    "regressions": 0,
+    "medians": {
+      "7": 0.03392614650000003,
+      "16": 0.1983526875,
+      "11": 0.00769187500000007,
+      "9": 0.2742075625000009,
+      "12": 0.12498697899999994
+    },
+    "met": true
+  },
+  "rotations2": {
+    "selected": 19,
+    "gains": 17,
+    "late": 17,
+    "ratio": 0.0088397835532096,
+    "V2": 6,
+    "combined": 36,
+    "met": true
+  },
+  "spin": {
+    "improvements": 6,
+    "peak_ratio": 0.9323810217497318,
+    "uncut_ratio": 0.930250664590612,
+    "cost_ratio": 1.4211795808381646,
+    "timing": true,
+    "cross": 5.92023177791014e-06,
+    "v2_cross": 0.00046110809666534777,
+    "anchor": 0.001640541986255722,
+    "anchor_split": 0.001600726677995045,
+    "fit_anchor": 0.0016932476341365167,
+    "rss_up": 3,
+    "ratios": [
+      0.7379297521472362,
+      0.6900689881010539,
+      0.9966137394575039,
+      0.9871167647326392,
+      0.9153184743014187,
+      0.949443569198045
+    ],
+    "history_wins": 5,
+    "history_ratio": 0.9906183822670516,
+    "met": true
+  },
+  "first_spin": {
+    "improvements": 6,
+    "peak_ratio": 0.9547045489906887,
+    "uncut_ratio": 0.9557153199529296,
+    "cost_ratio": 1.3480453619907427,
+    "timing": true,
+    "cross": 6.880116672777086e-06,
+    "v2_cross": 0.0003899458378397473,
+    "anchor": 0.0016742567679169558,
+    "anchor_split": 0.0016340894746234734,
+    "fit_anchor": 0.0016932476341365167,
+    "rss_up": 5,
+    "ratios": [
+      0.8750489098707782,
+      0.8560099267326456,
+      0.9984449530205796,
+      0.9985698823194076,
+      0.9446055342104414,
+      0.9648035637709361
+    ],
+    "met": false
+  },
+  "release": true
+}

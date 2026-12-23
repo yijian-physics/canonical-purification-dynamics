@@ -1,0 +1,40 @@
+{
+  "root": "cond-n32a0.05uniformstaged7-3c32-8-4c48h0.25-t12",
+  "reference": "cond-p32a0.05uniformc72h0.015625-t12",
+  "seed": 73709,
+  "rows": [
+    {
+      "t": 8.25,
+      "estimate": 0.009894782218982117,
+      "squared_estimate": 9.790671516108466e-05,
+      "squared_se": 6.025199904204274e-07,
+      "two_se_lower": 0.009833700990992345,
+      "two_se_upper": 0.009955488694279428,
+      "samples": 524288,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 8.5,
+      "estimate": 0.010130769539387456,
+      "squared_estimate": 0.00010263249146018073,
+      "squared_se": 6.549853647525722e-07,
+      "two_se_lower": 0.010065908837788845,
+      "two_se_upper": 0.010195217613650328,
+      "samples": 524288,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 8.75,
+      "estimate": 0.01035137447656384,
+      "squared_estimate": 0.0001071509535540573,
+      "squared_se": 6.976900019916114e-07,
+      "two_se_lower": 0.010283752892309017,
+      "two_se_upper": 0.010418557172566676,
+      "samples": 524288,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    }
+  ]
+}

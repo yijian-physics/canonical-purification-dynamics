@@ -1,0 +1,45 @@
+Root distances {'ac': 0.0003030496091429518, 'bd': 0.4198277547868603}
+a max root discrepancy 2.302021515665582e-08 CMI discrepancy 1.301736496372996e-14
+b max root discrepancy 1.2575598184635379e-08 CMI discrepancy 5.329070518200751e-15
+c max root discrepancy 1.804414458308329e-08 CMI discrepancy 1.021405182655144e-14
+d max root discrepancy 9.258040107498413e-09 CMI discrepancy 4.440892098500626e-15
+Root distances {'ac': 0.0003030496091429518, 'bd': 0.4198277547868603}
+Checked 32 cold runs, 16 physical maps, Study B peak 0.20741382175363499 %
+Archival PDF and PNG match
+a1-lift s 0.1479 first failure None errors % 1e-06 0.151793 0.170637 0.112015
+a1-siip s 0.2517 first failure None errors % 0.02618 0.062434 0.073255 0.080609
+a2-siip s 0.2407 first failure None errors % 0.02618 0.062434 0.073255 0.080609
+a2-lift s 0.1351 first failure None errors % 1e-06 0.151793 0.170637 0.112015
+a3-lift s 0.1348 first failure None errors % 1e-06 0.151793 0.170637 0.112015
+a3-siip s 0.24 first failure None errors % 0.02618 0.062434 0.073255 0.080609
+a4-siip s 0.2409 first failure None errors % 0.02618 0.062434 0.073255 0.080609
+a4-lift s 0.1349 first failure None errors % 1e-06 0.151793 0.170637 0.112015
+b1-lift s 0.1294 first failure 2 errors % 5e-06 22.084253 29.997979 15.484993
+b1-siip s 0.5354 first failure None errors % 0.044566 0.046826 0.025806 0.027784
+b2-siip s 0.5659 first failure None errors % 0.044566 0.046826 0.025806 0.027784
+b2-lift s 0.1069 first failure 2 errors % 5e-06 22.084253 29.997979 15.484993
+b3-lift s 0.1301 first failure 2 errors % 5e-06 22.084253 29.997979 15.484993
+b3-siip s 0.5235 first failure None errors % 0.044566 0.046826 0.025806 0.027784
+b4-siip s 0.5358 first failure None errors % 0.044566 0.046826 0.025806 0.027784
+b4-lift s 0.1061 first failure 2 errors % 5e-06 22.084253 29.997979 15.484993
+c1-lift s 0.1531 first failure None errors % 0.001173 0.151796 0.17064 0.112024
+c1-siip s 0.3348 first failure None errors % 0.026227 0.062456 0.073279 0.080632
+c2-siip s 0.312 first failure None errors % 0.026227 0.062456 0.073279 0.080632
+c2-lift s 0.1414 first failure None errors % 0.001173 0.151796 0.17064 0.112024
+c3-lift s 0.1409 first failure None errors % 0.001173 0.151796 0.17064 0.112024
+c3-siip s 0.2433 first failure None errors % 0.026227 0.062456 0.073279 0.080632
+c4-siip s 0.2509 first failure None errors % 0.026227 0.062456 0.073279 0.080632
+c4-lift s 0.1438 first failure None errors % 0.001173 0.151796 0.17064 0.112024
+d1-lift s 0.2134 first failure 2 errors % 0.56362 23.637691 31.127692 18.042133
+d1-siip s 1.8528 first failure None errors % 0.17832 0.205982 0.207214 0.181193
+d2-siip s 1.8675 first failure None errors % 0.17832 0.205982 0.207214 0.181193
+d2-lift s 0.206 first failure 2 errors % 0.56362 23.637691 31.127692 18.042133
+d3-lift s 0.2073 first failure 2 errors % 0.56362 23.637691 31.127692 18.042133
+d3-siip s 1.857 first failure None errors % 0.17832 0.205982 0.207214 0.181193
+d4-siip s 1.9885 first failure None errors % 0.17832 0.205982 0.207214 0.181193
+d4-lift s 0.2047 first failure 2 errors % 0.56362 23.637691 31.127692 18.042133
+Root distances {'ac': 0.0003030496091429518, 'bd': 0.4198277547868603}
+Checked 32 cold runs, 16 physical maps, Study B peak 0.20741382175363499 %
+128 output checks, 128 identical hashes. Maximum signed-distance change 0.0
+3 embedded TrueType fonts, no raster images in PDF, PNG 3240 x 2853 at 450 dpi
+Verified archival replay

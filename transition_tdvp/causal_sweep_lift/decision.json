@@ -1,0 +1,210 @@
+{
+  "criteria": {
+    "complete": true,
+    "cross": true,
+    "holdouts": true,
+    "isolated": true,
+    "long_spins": true,
+    "low": true,
+    "paired": true,
+    "recovered": true,
+    "replay": true
+  },
+  "geometry": {
+    "full_coordinates": 3396,
+    "mixes": 3432,
+    "unitary_bound": 2.3727145161474277e-13,
+    "uses": 3402
+  },
+  "paired": {
+    "A": {
+      "cost_ratio": 1.598495769540182,
+      "gains": 8,
+      "losses": 0,
+      "n": 576,
+      "passed": true,
+      "previous": 403,
+      "sweep": 411
+    },
+    "B": {
+      "cost_ratio": 0.9548913748422682,
+      "gains": 0,
+      "losses": 0,
+      "n": 240,
+      "passed": true,
+      "previous": 150,
+      "sweep": 150
+    },
+    "sweep": {
+      "cost_ratio": 0.7513677489434887,
+      "gains": 9,
+      "losses": 0,
+      "n": 184,
+      "passed": true,
+      "previous": 130,
+      "sweep": 139
+    },
+    "sweep_refined": {
+      "cost_ratio": 0.92009479597036,
+      "gains": 26,
+      "losses": 0,
+      "n": 184,
+      "passed": true,
+      "previous": 119,
+      "sweep": 145
+    }
+  },
+  "passed": true,
+  "refined": {
+    "adjacent_limit": 10,
+    "any_adjacent_limit": 9,
+    "any_single_gate_limit": 32,
+    "common": 145,
+    "first": {
+      "B": 26,
+      "P": 13
+    },
+    "long_spin_passed": 4,
+    "low_path": [
+      70,
+      70
+    ],
+    "low_probe": [
+      84,
+      84
+    ],
+    "low_selected": [
+      114,
+      114
+    ],
+    "max_bond": 64,
+    "max_work": 64,
+    "observer_s": 64.49339651600008,
+    "passed": 145,
+    "rss": 125.421875,
+    "single_gate_limit": 37,
+    "solver_s": 59.70570375299989,
+    "spin_passed": 8,
+    "statuses": {
+      "loss": 39,
+      "pass": 145
+    },
+    "stops": 0,
+    "wall_s": 124.403160126,
+    "worst_long_endpoint": 0.002635808537602185,
+    "worst_long_peak": 0.0027193555838950813
+  },
+  "sensitivity": [
+    {
+      "fraction": 0.5,
+      "gates": 1148,
+      "n": 5,
+      "passed": false,
+      "peak": 0.013180233184617675
+    },
+    {
+      "fraction": 0.75,
+      "gates": 1148,
+      "n": 5,
+      "passed": false,
+      "peak": 0.010299724199632519
+    },
+    {
+      "fraction": 0.5,
+      "gates": 1804,
+      "n": 7,
+      "passed": true,
+      "peak": 0.007084292520466087
+    },
+    {
+      "fraction": 0.75,
+      "gates": 1804,
+      "n": 7,
+      "passed": true,
+      "peak": 0.0051787845322130545
+    }
+  ],
+  "transfer": {
+    "previous": {
+      "maxima": {
+        "age": 3,
+        "cache_age": 0,
+        "cache_bytes": 0,
+        "filter_bytes": 4096,
+        "reach": 7,
+        "rss": 189.71875,
+        "scratch": 9056256,
+        "stored": 64,
+        "temporary": 64
+      },
+      "median_abs_cross": 0.003809918698925493,
+      "medians": {
+        "continuous": 0.06239063292095627,
+        "cross": 0.003809918698925493,
+        "gap": 0.007619112714033696,
+        "peak": 0.0627929037724521,
+        "rss_inc": 0.015675766183202846,
+        "seconds": 16.16850151050005,
+        "split": 0.06279071112266726,
+        "splitting": 0.0018552992329967108,
+        "uncut": 0.06333641385302069
+      },
+      "passed": 0,
+      "worst_peak": 0.07909933102724712
+    },
+    "sweep": {
+      "maxima": {
+        "age": 8,
+        "cache_age": 13,
+        "cache_bytes": 2048,
+        "filter_bytes": 256,
+        "reach": 7,
+        "rss": 161.46875,
+        "scratch": 14102528,
+        "stored": 64,
+        "temporary": 64
+      },
+      "median_abs_cross": 0.0003533344204280179,
+      "medians": {
+        "continuous": 0.0018829240864702238,
+        "cross": -0.0003533344204280179,
+        "gap": 4.061753238449494e-09,
+        "peak": 0.002290926784974231,
+        "rss_inc": 0.018707894980743968,
+        "seconds": 23.796332921000037,
+        "split": 0.0004980437274792575,
+        "splitting": 0.0018552992329967108,
+        "uncut": 0.0004980436979382328
+      },
+      "passed": 6,
+      "worst_peak": 0.0029237406172490607
+    },
+    "tiers": {
+      "maxima": {
+        "age": 8,
+        "cache_age": 13,
+        "cache_bytes": 2048,
+        "filter_bytes": 256,
+        "reach": 7,
+        "rss": 170.015625,
+        "scratch": 14102528,
+        "stored": 64,
+        "temporary": 64
+      },
+      "median_abs_cross": 0.00035100667270163404,
+      "medians": {
+        "continuous": 0.0018849387492295379,
+        "cross": -0.00035100667270163404,
+        "gap": 0.0016267350059547539,
+        "peak": 0.0022926531614007534,
+        "rss_inc": 0.018709303074081383,
+        "seconds": 20.49553883450016,
+        "split": 0.0006026392668896311,
+        "splitting": 0.0018552992329967108,
+        "uncut": 0.0016879750776294454
+      },
+      "passed": 6,
+      "worst_peak": 0.002937439320567033
+    }
+  }
+}

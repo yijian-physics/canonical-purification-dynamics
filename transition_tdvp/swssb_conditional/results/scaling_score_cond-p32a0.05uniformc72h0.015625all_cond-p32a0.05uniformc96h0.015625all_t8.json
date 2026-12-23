@@ -1,0 +1,25 @@
+{
+  "times": [
+    8.0
+  ],
+  "seed": 60511,
+  "root_profile": "cond-p32a0.05uniformc72h0.015625all",
+  "reference": "cond-p32a0.05uniformc96h0.015625all",
+  "samples_per_law": 65536,
+  "first_is_population": true,
+  "reached": 8.0,
+  "peak": 0.00043871838595596553,
+  "rows": [
+    {
+      "t": 8.0,
+      "estimate": 0.00043871838595596553,
+      "squared_estimate": 1.9247382217580753e-07,
+      "squared_se": 4.7155635801292534e-08,
+      "two_se_lower": 0.00031330903366041403,
+      "two_se_upper": 0.0005355231963028237,
+      "samples": 131072,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    }
+  ]
+}

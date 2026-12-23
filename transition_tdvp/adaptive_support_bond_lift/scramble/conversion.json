@@ -1,0 +1,176 @@
+{
+ "driver": "b0d61acbab5f8dc6e3bc4fee6ecc4898b77f239d073b1bf0e65cbdb1f70c8274",
+ "exports": [
+  {
+   "extra": 0,
+   "results": [
+    {
+     "seed": 512950,
+     "d": 0,
+     "setup_digest": "6d5d34337e906108247d0d20de23ec58f42cb98f17230fd74eecdad6bb063562",
+     "dense": "f76a0053b0d52179145f74bd7394719904216a85bb721dce31f9a50f4a4a7928",
+     "conversion": 4.440809121694395e-15
+    },
+    {
+     "seed": 512950,
+     "d": 16,
+     "setup_digest": "518b226d840d7a447be9dc23831d8818a4f6a44e0ad9d82660e6d335c20da6be",
+     "dense": "cc043b5de05081942399ec681062eb08f86b57f0a4022679c32a1df1cdeade09",
+     "conversion": 5.895771937396888e-15
+    }
+   ]
+  },
+  {
+   "extra": 1,
+   "results": [
+    {
+     "seed": 512950,
+     "d": 0,
+     "setup_digest": "6d5d34337e906108247d0d20de23ec58f42cb98f17230fd74eecdad6bb063562",
+     "dense": "f76a0053b0d52179145f74bd7394719904216a85bb721dce31f9a50f4a4a7928",
+     "conversion": 4.440809121694395e-15
+    },
+    {
+     "seed": 512950,
+     "d": 16,
+     "setup_digest": "518b226d840d7a447be9dc23831d8818a4f6a44e0ad9d82660e6d335c20da6be",
+     "dense": "cc043b5de05081942399ec681062eb08f86b57f0a4022679c32a1df1cdeade09",
+     "conversion": 5.895771937396888e-15
+    }
+   ]
+  },
+  {
+   "extra": 2,
+   "results": [
+    {
+     "seed": 512950,
+     "d": 0,
+     "setup_digest": "0bf2112a40e75c8fb3659efab06d18d6e74b8f881a2fde47d5c3446b031d548b",
+     "dense": "f76a0053b0d52179145f74bd7394719904216a85bb721dce31f9a50f4a4a7928",
+     "conversion": 4.5984609112450395e-15
+    },
+    {
+     "seed": 512950,
+     "d": 16,
+     "setup_digest": "98d83e98eb4f7087d22e7e73b7e50a3643beeb01abdd3801564b5d5d46f51229",
+     "dense": "cc043b5de05081942399ec681062eb08f86b57f0a4022679c32a1df1cdeade09",
+     "conversion": 5.490380624599099e-15
+    }
+   ]
+  },
+  {
+   "extra": 0,
+   "results": [
+    {
+     "seed": 512951,
+     "d": 0,
+     "setup_digest": "6d5d34337e906108247d0d20de23ec58f42cb98f17230fd74eecdad6bb063562",
+     "dense": "f76a0053b0d52179145f74bd7394719904216a85bb721dce31f9a50f4a4a7928",
+     "conversion": 4.440809121694395e-15
+    },
+    {
+     "seed": 512951,
+     "d": 16,
+     "setup_digest": "9f00b0f2d138c808fd738141ffb52cae3989625562ee266ed2c7d5dc0c435242",
+     "dense": "4a039fc4b4c5c92a0cc2c951eb2a8de8f820280ca847d425c6fbcb1346f03e90",
+     "conversion": 6.0628151774095396e-15
+    }
+   ]
+  },
+  {
+   "extra": 1,
+   "results": [
+    {
+     "seed": 512951,
+     "d": 0,
+     "setup_digest": "6d5d34337e906108247d0d20de23ec58f42cb98f17230fd74eecdad6bb063562",
+     "dense": "f76a0053b0d52179145f74bd7394719904216a85bb721dce31f9a50f4a4a7928",
+     "conversion": 4.440809121694395e-15
+    },
+    {
+     "seed": 512951,
+     "d": 16,
+     "setup_digest": "9f00b0f2d138c808fd738141ffb52cae3989625562ee266ed2c7d5dc0c435242",
+     "dense": "4a039fc4b4c5c92a0cc2c951eb2a8de8f820280ca847d425c6fbcb1346f03e90",
+     "conversion": 6.0628151774095396e-15
+    }
+   ]
+  },
+  {
+   "extra": 2,
+   "results": [
+    {
+     "seed": 512951,
+     "d": 0,
+     "setup_digest": "0bf2112a40e75c8fb3659efab06d18d6e74b8f881a2fde47d5c3446b031d548b",
+     "dense": "f76a0053b0d52179145f74bd7394719904216a85bb721dce31f9a50f4a4a7928",
+     "conversion": 4.5984609112450395e-15
+    },
+    {
+     "seed": 512951,
+     "d": 16,
+     "setup_digest": "652a363c7b8d9e4d9dfbe7cebb4dea5f78b4850b5b9c93cc6fe7c510749311e9",
+     "dense": "4a039fc4b4c5c92a0cc2c951eb2a8de8f820280ca847d425c6fbcb1346f03e90",
+     "conversion": 6.3345841975452894e-15
+    }
+   ]
+  },
+  {
+   "extra": 0,
+   "results": [
+    {
+     "seed": 512952,
+     "d": 0,
+     "setup_digest": "6d5d34337e906108247d0d20de23ec58f42cb98f17230fd74eecdad6bb063562",
+     "dense": "f76a0053b0d52179145f74bd7394719904216a85bb721dce31f9a50f4a4a7928",
+     "conversion": 4.440809121694395e-15
+    },
+    {
+     "seed": 512952,
+     "d": 16,
+     "setup_digest": "bb3469fe2d6bdc3e0acc82ec5fca8d555184797feff907dffc60ab5aba03cf6f",
+     "dense": "a87a3d5320e01eba67b11ea94b0cb6306039326c39c0ce1c54fc5a06f654958f",
+     "conversion": 7.019102844238097e-15
+    }
+   ]
+  },
+  {
+   "extra": 1,
+   "results": [
+    {
+     "seed": 512952,
+     "d": 0,
+     "setup_digest": "6d5d34337e906108247d0d20de23ec58f42cb98f17230fd74eecdad6bb063562",
+     "dense": "f76a0053b0d52179145f74bd7394719904216a85bb721dce31f9a50f4a4a7928",
+     "conversion": 4.440809121694395e-15
+    },
+    {
+     "seed": 512952,
+     "d": 16,
+     "setup_digest": "bb3469fe2d6bdc3e0acc82ec5fca8d555184797feff907dffc60ab5aba03cf6f",
+     "dense": "a87a3d5320e01eba67b11ea94b0cb6306039326c39c0ce1c54fc5a06f654958f",
+     "conversion": 7.019102844238097e-15
+    }
+   ]
+  },
+  {
+   "extra": 2,
+   "results": [
+    {
+     "seed": 512952,
+     "d": 0,
+     "setup_digest": "0bf2112a40e75c8fb3659efab06d18d6e74b8f881a2fde47d5c3446b031d548b",
+     "dense": "f76a0053b0d52179145f74bd7394719904216a85bb721dce31f9a50f4a4a7928",
+     "conversion": 4.5984609112450395e-15
+    },
+    {
+     "seed": 512952,
+     "d": 16,
+     "setup_digest": "94fd83a426ef77e8b893f8662f159207ebe9f94a8358b6f589baf2fb3f57c715",
+     "dense": "a87a3d5320e01eba67b11ea94b0cb6306039326c39c0ce1c54fc5a06f654958f",
+     "conversion": 7.045374278222227e-15
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+r9d lift 1 4 0.304 complete
+r9d siip 1 4 1.974 complete
+r9d {'lift': 2} [(4, 18.0421, 0.1812)]
+exact hashes r9d
+s11c-5 siip 1 25 0.317 complete
+s11c-5 lift 1 25 0.256 complete
+s11c-5 {'siip': 10, 'lift': 23} [(5, 0.0644, 0.0426), (10, 0.2952, 1.0266), (25, 1.1635, 3.5101)]
+exact hashes s11c-5
+s11c-20 lift 1 100 0.808 complete
+s11c-20 siip 1 100 1.262 complete
+s11c-20 {'siip': 16, 'lift': 68} [(5, 0.0615, 0.0269), (10, 0.1399, 0.4792), (25, 0.3671, 1.8761), (50, 0.7321, 3.73), (100, 1.4434, 6.2133)]
+exact hashes s11c-20
+r11c siip 1 5 0.06 complete
+r11c lift 1 5 0.044 complete
+r11c {} [(5, 0.1363, 0.088)]
+exact hashes r11c
+lift 0.23624192513416917
+siip 0.0016163962828127992

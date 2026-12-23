@@ -1,0 +1,30 @@
+Traceback (most recent call last):
+  File "runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "transition_tdvp/context_corrected_lift/isolated/campaign.py", line 205, in <module>
+    worker(a.out, a.shard, a.parts, a.arm, a.rep)
+  File "transition_tdvp/context_corrected_lift/isolated/campaign.py", line 161, in worker
+    ans = trial(row, seed, source, base, only, rep, i % 2)
+  File "transition_tdvp/context_corrected_lift/isolated/campaign.py", line 100, in trial
+    results[arm] = run(arm, y, j, ops)
+  File "transition_tdvp/context_corrected_lift/isolated/campaign.py", line 67, in run
+    l, w, g, _ = solver.step(old.Op("mix", j, 2, old.Q))
+  File "transition_tdvp/context_corrected_lift/solver.py", line 125, in step
+    return self.mix(op.j, d, op.arg, f)
+  File "transition_tdvp/context_corrected_lift/solver.py", line 129, in mix
+    return self.channel(j, d, [np.sqrt(1 - q) * np.eye(2**d), np.sqrt(q) * F])
+  File "transition_tdvp/context_corrected_lift/solver.py", line 156, in channel
+    g, x, Q = predict(y, j, d, K, l, w, R)
+  File "transition_tdvp/context_corrected_lift/solver.py", line 96, in predict
+    g = compact(X, rows(T, 0, w))
+  File "transition_tdvp/context_corrected_lift/solver.py", line 52, in compact
+    g = fit_unfolded(a[:, keep] * s[keep], T @ adj(b[keep, :]))
+  File "local_cp_large/procrustes.py", line 29, in fit_unfolded
+    basis, values, _ = np.linalg.svd(
+  File "numpy/linalg/_linalg.py", line 1796, in svd
+    u, s, vh = gufunc(a, signature=signature)
+  File "numpy/linalg/_linalg.py", line 113, in _raise_linalgerror_svd_nonconvergence
+    raise LinAlgError("SVD did not converge")
+numpy.linalg.LinAlgError: SVD did not converge

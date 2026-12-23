@@ -1,0 +1,10 @@
+{
+  "new": {"m":20,"small":0.00004,"cut":0.00003,"eps":0.00003},
+  "fast": {},
+  "quick": {"iterations":3,"steer":false},
+  "baseline":"make_lift",
+  "holdout":["new","quick","base","ranked-tuned"],
+  "primary_comparison":"new vs ranked-tuned at screened N7 V=.5 to T2",
+  "alternating":["lift","ranked","ranked","lift","lift","ranked"],
+  "primary_mesh":0.025
+}

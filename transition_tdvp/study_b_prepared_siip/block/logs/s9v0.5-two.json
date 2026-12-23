@@ -1,0 +1,114 @@
+{
+  "key": "s9v0.5",
+  "arm": "two",
+  "opts": {
+    "jacobi": false,
+    "steps": 2
+  },
+  "limit": 30.0,
+  "load": 0.07141637500000009,
+  "input": "2f62cd9bf983bdfa0bb3190a0dd6fb05bf752700f2c714b10cf1378e48a50ea8",
+  "wall": 9.771297458000001,
+  "cpu": 5.522666000000001,
+  "observer": 0.42474383399999915,
+  "rss": 345.453125,
+  "backend": "proper-block",
+  "calls": [
+    {
+      "left": 2,
+      "width": 3,
+      "dim": 65536,
+      "shape": [
+        16,
+        64,
+        8,
+        8
+      ],
+      "setup": 0.6279878750000005,
+      "krylov": 8.672677084,
+      "split": 0.2729100409999994,
+      "edge_hits": 0,
+      "edge_bytes": 5458208,
+      "edge_sites": 6,
+      "details": [
+        {
+          "iterations": 17,
+          "stop": "tolerance",
+          "relative": 0.00041188846461341264,
+          "update": 0.08205190740882243,
+          "projected": 0.1142729613726274,
+          "cache": 16777216
+        },
+        {
+          "iterations": 25,
+          "stop": "limit",
+          "relative": 0.0008074508272492499,
+          "update": 0.00621145274520395,
+          "projected": 0.005827507674750921,
+          "cache": 16777216
+        }
+      ],
+      "matvecs": 47,
+      "post": 3.9643952671422516e-05,
+      "normalized": 4.1781575492281554e-05,
+      "cut": 2.4908594493862124e-05,
+      "rank": 80,
+      "work_bond": 96,
+      "j": 2,
+      "cumulative": 9.771297458000001,
+      "rss": 345.453125
+    }
+  ],
+  "prefix": [
+    {
+      "raw": 3.966823752133378e-14,
+      "radius": 0.0,
+      "herm": 7.418445864127114e-15,
+      "defect": 1.0187983843367594e-14,
+      "upper": 2.0000000396682376e-06,
+      "digest": "2f62cd9bf983bdfa0bb3190a0dd6fb05bf752700f2c714b10cf1378e48a50ea8",
+      "role": "input",
+      "j": 2,
+      "u": 0.0,
+      "p": 0.0,
+      "bonds": [
+        4,
+        16,
+        34,
+        109,
+        160,
+        41,
+        16,
+        4
+      ],
+      "storage": 1858688
+    },
+    {
+      "raw": 0.0007063035812951343,
+      "radius": 0.0,
+      "herm": 0.0,
+      "defect": 0.00023082209465560038,
+      "upper": 0.0007083035812951344,
+      "digest": "3bcb3b57a4ed4ddef782cdae1fb8bbf56815ded96eda954db42e9f78b0eb7b8a",
+      "role": "mix",
+      "j": 2,
+      "u": 20.0,
+      "p": 0.5,
+      "bonds": [
+        4,
+        16,
+        24,
+        80,
+        64,
+        40,
+        16,
+        4
+      ],
+      "storage": 688640
+    }
+  ],
+  "peak": 0.0007083035812951344,
+  "status": "complete",
+  "shift": 0.00018114153219696635,
+  "source": "9b98a4d5db5364d0796bb64a15074939f4e7445f3b08f746105cff07f185d12b"
+}

@@ -1,0 +1,394 @@
+{
+  "w_at_least_five_choices": {
+    "n": 864,
+    "median_rho": 0.9761904761904763,
+    "best_fraction": 0.8020833333333334
+  },
+  "trajectory_ranks": [
+    {
+      "prep": "uniform",
+      "n": 15,
+      "median_rho": 0.8424242424242423
+    },
+    {
+      "prep": "pairs",
+      "n": 13,
+      "median_rho": 0.07142857142857144
+    }
+  ],
+  "probes": 11016,
+  "proper_rows": 1293,
+  "median_fixed_width_rho": 0.9999999999999999,
+  "fraction_gate_best": 0.8081979891724671,
+  "trajectories": 204,
+  "selection": [
+    {
+      "n": 12,
+      "alpha": 0.05,
+      "prep": "pairs",
+      "target": 0.01,
+      "measured_min_width": 11,
+      "candidates": 1,
+      "passing": 1,
+      "peak": {
+        "left": 4,
+        "right": 4,
+        "signed": 0.007692931692489237,
+        "passes": true
+      },
+      "max_loss": {
+        "left": 4,
+        "right": 4,
+        "signed": 0.007692931692489237,
+        "passes": true
+      },
+      "int_root_loss": {
+        "left": 4,
+        "right": 4,
+        "signed": 0.007692931692489237,
+        "passes": true
+      },
+      "max_one": {
+        "left": 4,
+        "right": 4,
+        "signed": 0.007692931692489237,
+        "passes": true
+      },
+      "int_one": {
+        "left": 4,
+        "right": 4,
+        "signed": 0.007692931692489237,
+        "passes": true
+      }
+    },
+    {
+      "n": 12,
+      "alpha": 0.05,
+      "prep": "pairs",
+      "target": 0.001,
+      "measured_min_width": null
+    },
+    {
+      "n": 12,
+      "alpha": 0.15,
+      "prep": "pairs",
+      "target": 0.01,
+      "measured_min_width": 11,
+      "candidates": 1,
+      "passing": 1,
+      "peak": {
+        "left": 4,
+        "right": 4,
+        "signed": 0.005522760967711066,
+        "passes": true
+      },
+      "max_loss": {
+        "left": 4,
+        "right": 4,
+        "signed": 0.005522760967711066,
+        "passes": true
+      },
+      "int_root_loss": {
+        "left": 4,
+        "right": 4,
+        "signed": 0.005522760967711066,
+        "passes": true
+      },
+      "max_one": {
+        "left": 4,
+        "right": 4,
+        "signed": 0.005522760967711066,
+        "passes": true
+      },
+      "int_one": {
+        "left": 4,
+        "right": 4,
+        "signed": 0.005522760967711066,
+        "passes": true
+      }
+    },
+    {
+      "n": 12,
+      "alpha": 0.15,
+      "prep": "pairs",
+      "target": 0.001,
+      "measured_min_width": null
+    },
+    {
+      "n": 12,
+      "alpha": 0.8,
+      "prep": "pairs",
+      "target": 0.01,
+      "measured_min_width": 11,
+      "candidates": 1,
+      "passing": 1,
+      "peak": {
+        "left": 4,
+        "right": 4,
+        "signed": 0.0015824785712014637,
+        "passes": true
+      },
+      "max_loss": {
+        "left": 4,
+        "right": 4,
+        "signed": 0.0015824785712014637,
+        "passes": true
+      },
+      "int_root_loss": {
+        "left": 4,
+        "right": 4,
+        "signed": 0.0015824785712014637,
+        "passes": true
+      },
+      "max_one": {
+        "left": 4,
+        "right": 4,
+        "signed": 0.0015824785712014637,
+        "passes": true
+      },
+      "int_one": {
+        "left": 4,
+        "right": 4,
+        "signed": 0.0015824785712014637,
+        "passes": true
+      }
+    },
+    {
+      "n": 12,
+      "alpha": 0.8,
+      "prep": "pairs",
+      "target": 0.001,
+      "measured_min_width": null
+    },
+    {
+      "n": 12,
+      "alpha": 0.05,
+      "prep": "uniform",
+      "target": 0.01,
+      "measured_min_width": 9,
+      "candidates": 7,
+      "passing": 1,
+      "peak": {
+        "left": 4,
+        "right": 2,
+        "signed": 0.008838980083726376,
+        "passes": true
+      },
+      "max_loss": {
+        "left": 3,
+        "right": 3,
+        "signed": 0.01815793782519215,
+        "passes": false
+      },
+      "int_root_loss": {
+        "left": 3,
+        "right": 3,
+        "signed": 0.01815793782519215,
+        "passes": false
+      },
+      "max_one": {
+        "left": 3,
+        "right": 3,
+        "signed": 0.01815793782519215,
+        "passes": false
+      },
+      "int_one": {
+        "left": 3,
+        "right": 3,
+        "signed": 0.01815793782519215,
+        "passes": false
+      }
+    },
+    {
+      "n": 12,
+      "alpha": 0.05,
+      "prep": "uniform",
+      "target": 0.001,
+      "measured_min_width": null
+    },
+    {
+      "n": 12,
+      "alpha": 0.15,
+      "prep": "uniform",
+      "target": 0.01,
+      "measured_min_width": 10,
+      "candidates": 8,
+      "passing": 5,
+      "peak": {
+        "left": 5,
+        "right": 2,
+        "signed": 0.005034884082596404,
+        "passes": true
+      },
+      "max_loss": {
+        "left": 4,
+        "right": 3,
+        "signed": 0.005057049638711214,
+        "passes": true
+      },
+      "int_root_loss": {
+        "left": 4,
+        "right": 3,
+        "signed": 0.005057049638711214,
+        "passes": true
+      },
+      "max_one": {
+        "left": 4,
+        "right": 3,
+        "signed": 0.005057049638711214,
+        "passes": true
+      },
+      "int_one": {
+        "left": 4,
+        "right": 3,
+        "signed": 0.005057049638711214,
+        "passes": true
+      }
+    },
+    {
+      "n": 12,
+      "alpha": 0.15,
+      "prep": "uniform",
+      "target": 0.001,
+      "measured_min_width": null
+    },
+    {
+      "n": 12,
+      "alpha": 0.8,
+      "prep": "uniform",
+      "target": 0.01,
+      "measured_min_width": 11,
+      "candidates": 1,
+      "passing": 1,
+      "peak": {
+        "left": 4,
+        "right": 4,
+        "signed": 0.0015601489667656867,
+        "passes": true
+      },
+      "max_loss": {
+        "left": 4,
+        "right": 4,
+        "signed": 0.0015601489667656867,
+        "passes": true
+      },
+      "int_root_loss": {
+        "left": 4,
+        "right": 4,
+        "signed": 0.0015601489667656867,
+        "passes": true
+      },
+      "max_one": {
+        "left": 4,
+        "right": 4,
+        "signed": 0.0015601489667656867,
+        "passes": true
+      },
+      "int_one": {
+        "left": 4,
+        "right": 4,
+        "signed": 0.0015601489667656867,
+        "passes": true
+      }
+    },
+    {
+      "n": 12,
+      "alpha": 0.8,
+      "prep": "uniform",
+      "target": 0.001,
+      "measured_min_width": null
+    },
+    {
+      "n": 16,
+      "alpha": 0.05,
+      "prep": "pairs",
+      "target": 0.01,
+      "measured_min_width": 15,
+      "candidates": 1,
+      "passing": 1,
+      "peak": {
+        "left": 6,
+        "right": 6,
+        "signed": 0.0032584924877028343,
+        "passes": true
+      },
+      "max_loss": {
+        "left": 6,
+        "right": 6,
+        "signed": 0.0032584924877028343,
+        "passes": true
+      },
+      "int_root_loss": {
+        "left": 6,
+        "right": 6,
+        "signed": 0.0032584924877028343,
+        "passes": true
+      },
+      "max_one": {
+        "left": 6,
+        "right": 6,
+        "signed": 0.0032584924877028343,
+        "passes": true
+      },
+      "int_one": {
+        "left": 6,
+        "right": 6,
+        "signed": 0.0032584924877028343,
+        "passes": true
+      }
+    },
+    {
+      "n": 16,
+      "alpha": 0.05,
+      "prep": "pairs",
+      "target": 0.001,
+      "measured_min_width": null
+    },
+    {
+      "n": 16,
+      "alpha": 0.05,
+      "prep": "uniform",
+      "target": 0.01,
+      "measured_min_width": 12,
+      "candidates": 10,
+      "passing": 2,
+      "peak": {
+        "left": 6,
+        "right": 3,
+        "signed": 0.007821253953685322,
+        "passes": true
+      },
+      "max_loss": {
+        "left": 5,
+        "right": 4,
+        "signed": 0.01272837536476592,
+        "passes": false
+      },
+      "int_root_loss": {
+        "left": 5,
+        "right": 4,
+        "signed": 0.01272837536476592,
+        "passes": false
+      },
+      "max_one": {
+        "left": 5,
+        "right": 4,
+        "signed": 0.01272837536476592,
+        "passes": false
+      },
+      "int_one": {
+        "left": 5,
+        "right": 4,
+        "signed": 0.01272837536476592,
+        "passes": false
+      }
+    },
+    {
+      "n": 16,
+      "alpha": 0.05,
+      "prep": "uniform",
+      "target": 0.001,
+      "measured_min_width": null
+    }
+  ]
+}

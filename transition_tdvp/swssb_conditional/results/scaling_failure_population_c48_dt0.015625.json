@@ -1,0 +1,16 @@
+{
+  "observer": "linear population TT",
+  "n": 32,
+  "alpha": 0.05,
+  "prep": "uniform",
+  "cap": 48,
+  "dt": 0.015625,
+  "time": 8,
+  "last_archived_time": 2,
+  "requested_next_clock": 4,
+  "failure": "numpy.linalg.LinAlgError: SVD did not converge",
+  "operation": "charge-separated TT block split",
+  "retry": "repeat from preparation with finite-matrix LAPACK gesvd fallback",
+  "recovery_journal": "scaling_reference_cond-n32a0.05uniformb3c16h0.25_c48_h0.015625_t8.json",
+  "recovered_through": 8.0
+}

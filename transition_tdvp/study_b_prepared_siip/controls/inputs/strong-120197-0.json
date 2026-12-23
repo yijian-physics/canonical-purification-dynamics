@@ -1,0 +1,57 @@
+{
+ "mode": "strong",
+ "n": 7,
+ "half": null,
+ "seed": 120197,
+ "depth": 0,
+ "V": 2,
+ "t": 0.5,
+ "bath_p": 0.15,
+ "j": 2,
+ "op": "XX",
+ "exposure": 0.125,
+ "probability": 0.11059960846429756,
+ "basis": "computational, big endian, paired row then column",
+ "input_radius": 6.771079628319503e-15,
+ "key": "strong-120197-0",
+ "prep_wall": 0.018012791000000306,
+ "prep_cpu": 0.01801300000000028,
+ "spectra": 0.0,
+ "window4": 0.0,
+ "geom": [
+  {
+   "w": 4,
+   "left": 1,
+   "loss": 0.062309832860719894
+  },
+  {
+   "w": 6,
+   "left": 0,
+   "loss": 0.010316601902155664
+  }
+ ],
+ "digest": "da9c0a88d2b6d5365a839230040f4c4459bd10abf3aa8e43c7500cf68e5537be",
+ "bonds": [
+  4,
+  16,
+  40,
+  40,
+  16,
+  4
+ ],
+ "rank": 40,
+ "drift": 2.2301825219878386e-16,
+ "guard": 2e-06,
+ "storage": 193024,
+ "effective": [
+  21.0,
+  40.0,
+  1.107010741341903
+ ],
+ "observe_wall": 0.0166360830000003,
+ "observe_cpu": 0.01663699999999979,
+ "save_wall": 0.0004717919999999154,
+ "save_cpu": 0.00047200000000025,
+ "archive_bytes": 194740,
+ "rss": 259.125
+}

@@ -1,0 +1,650 @@
+{
+  "logs/base-A5v0.5": {
+    "arm": "base",
+    "study": "A",
+    "n": 5,
+    "v": 0.5,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/base-A5v1.4": {
+    "arm": "base",
+    "study": "A",
+    "n": 5,
+    "v": 1.4,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/base-A65v0.5": {
+    "study": "A",
+    "n": 65,
+    "v": 0.5,
+    "limit": 20
+  },
+  "logs/base-A7v0.5": {
+    "arm": "base",
+    "study": "A",
+    "n": 7,
+    "v": 0.5,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/base-A7v1.4": {
+    "arm": "base",
+    "study": "A",
+    "n": 7,
+    "v": 1.4,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/base-A9v0.5": {
+    "arm": "base",
+    "study": "A",
+    "n": 9,
+    "v": 0.5,
+    "limit": 30,
+    "until": null,
+    "theta": 0
+  },
+  "logs/base-A9v1.4": {
+    "arm": "base",
+    "study": "A",
+    "n": 9,
+    "v": 1.4,
+    "limit": 30,
+    "until": null,
+    "theta": 0
+  },
+  "logs/base-B5v0.5": {
+    "study": "B",
+    "n": 5,
+    "v": 0.5
+  },
+  "logs/base-B5v1.4": {
+    "arm": "base",
+    "study": "B",
+    "n": 5,
+    "v": 1.4,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/base-B7v0.5": {
+    "study": "B",
+    "n": 7,
+    "v": 0.5
+  },
+  "logs/base-B7v1.4": {
+    "arm": "base",
+    "study": "B",
+    "n": 7,
+    "v": 1.4,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/base-s17v0.5": {
+    "arm": "base",
+    "n": 17,
+    "v": 0.5,
+    "limit": 20,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/base-s5v0.5": {
+    "arm": "base",
+    "n": 5,
+    "v": 0.5,
+    "limit": 180,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/base-s5v1.4": {
+    "arm": "base",
+    "n": 5,
+    "v": 1.4,
+    "limit": 180,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/base-s65v0.5": {
+    "arm": "base",
+    "n": 65,
+    "v": 0.5,
+    "limit": 20,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/base-s7v0.5": {
+    "n": 7,
+    "v": 0.5
+  },
+  "logs/base-s7v1.4": {
+    "arm": "base",
+    "n": 7,
+    "v": 1.4,
+    "limit": 180,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/base-s9v0.5": {
+    "arm": "base",
+    "n": 9,
+    "v": 0.5,
+    "limit": 60,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/blind-a": {
+    "arm": "tuned",
+    "study": "A",
+    "n": 7,
+    "v": 0.83,
+    "limit": 180,
+    "until": null,
+    "theta": 0.37
+  },
+  "logs/blind-b": {
+    "arm": "tuned",
+    "study": "B",
+    "n": 7,
+    "v": 0.83,
+    "limit": 180,
+    "until": null,
+    "theta": 0.37
+  },
+  "logs/blind": {
+    "arm": "tuned",
+    "n": 7,
+    "v": 0.83,
+    "limit": 180,
+    "until": 2,
+    "theta": 0.37
+  },
+  "logs/cA75": {
+    "arm": "coarse",
+    "study": "A",
+    "n": 7,
+    "v": 0.5,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/center-s7v0.5": {
+    "arm": "center",
+    "n": 7,
+    "v": 0.5,
+    "limit": 180,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/pA714": {
+    "arm": "tuned",
+    "study": "A",
+    "n": 7,
+    "v": 1.4,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/pA75": {
+    "arm": "tuned",
+    "study": "A",
+    "n": 7,
+    "v": 0.5,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/pB75": {
+    "arm": "tuned",
+    "study": "B",
+    "n": 7,
+    "v": 0.5,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tight-s17v0.5": {
+    "n": 17,
+    "v": 0.5,
+    "arm": "tight",
+    "limit": 180
+  },
+  "logs/tuned-A17v0": {
+    "arm": "tuned",
+    "study": "A",
+    "n": 17,
+    "v": 0,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tuned-A5v0.5": {
+    "arm": "tuned",
+    "study": "A",
+    "n": 5,
+    "v": 0.5,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tuned-A5v1.4": {
+    "arm": "tuned",
+    "study": "A",
+    "n": 5,
+    "v": 1.4,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tuned-A65v0": {
+    "arm": "tuned",
+    "study": "A",
+    "n": 65,
+    "v": 0,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tuned-A7v0": {
+    "arm": "tuned",
+    "study": "A",
+    "n": 7,
+    "v": 0,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tuned-A9v0.5": {
+    "arm": "tuned",
+    "study": "A",
+    "n": 9,
+    "v": 0.5,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tuned-B11v0.5": {
+    "arm": "tuned",
+    "study": "B",
+    "n": 11,
+    "v": 0.5,
+    "limit": 36,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tuned-B13v0.5": {
+    "arm": "tuned",
+    "study": "B",
+    "n": 13,
+    "v": 0.5,
+    "limit": 20,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tuned-B17v0.5": {
+    "arm": "tuned",
+    "study": "B",
+    "n": 17,
+    "v": 0.5,
+    "limit": 20,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tuned-B17v0": {
+    "arm": "tuned",
+    "study": "B",
+    "n": 17,
+    "v": 0,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tuned-B17v1.4": {
+    "arm": "tuned",
+    "study": "B",
+    "n": 17,
+    "v": 1.4,
+    "limit": 20,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tuned-B25v0.5": {
+    "arm": "tuned",
+    "study": "B",
+    "n": 25,
+    "v": 0.5,
+    "limit": 15,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tuned-B33v0.5": {
+    "arm": "tuned",
+    "study": "B",
+    "n": 33,
+    "v": 0.5,
+    "limit": 15,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tuned-B5v0.5": {
+    "arm": "tuned",
+    "study": "B",
+    "n": 5,
+    "v": 0.5,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tuned-B5v1.4": {
+    "arm": "tuned",
+    "study": "B",
+    "n": 5,
+    "v": 1.4,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tuned-B65v0.5": {
+    "arm": "tuned",
+    "study": "B",
+    "n": 65,
+    "v": 0.5,
+    "limit": 20,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tuned-B65v0": {
+    "arm": "tuned",
+    "study": "B",
+    "n": 65,
+    "v": 0,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tuned-B65v1.4": {
+    "arm": "tuned",
+    "study": "B",
+    "n": 65,
+    "v": 1.4,
+    "limit": 20,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tuned-B7v0": {
+    "arm": "tuned",
+    "study": "B",
+    "n": 7,
+    "v": 0,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tuned-B7v1.4": {
+    "arm": "tuned",
+    "study": "B",
+    "n": 7,
+    "v": 1.4,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tuned-B9v0.5": {
+    "arm": "tuned",
+    "study": "B",
+    "n": 9,
+    "v": 0.5,
+    "limit": 180,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tuned-B9v1.4": {
+    "arm": "tuned",
+    "study": "B",
+    "n": 9,
+    "v": 1.4,
+    "limit": 30,
+    "until": null,
+    "theta": 0
+  },
+  "logs/tuned-s13v0.5": {
+    "arm": "tuned",
+    "n": 13,
+    "v": 0.5,
+    "limit": 180,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/tuned-s13v1.4": {
+    "arm": "tuned",
+    "n": 13,
+    "v": 1.4,
+    "limit": 40,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/tuned-s17v0.5": {
+    "n": 17,
+    "v": 0.5,
+    "arm": "tuned",
+    "limit": 180
+  },
+  "logs/tuned-s17v0": {
+    "arm": "tuned",
+    "n": 17,
+    "v": 0,
+    "limit": 30,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/tuned-s17v1.4": {
+    "arm": "tuned",
+    "n": 17,
+    "v": 1.4,
+    "limit": 40,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/tuned-s25v0.5": {
+    "arm": "tuned",
+    "n": 25,
+    "v": 0.5,
+    "limit": 45,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/tuned-s25v1.4": {
+    "arm": "tuned",
+    "n": 25,
+    "v": 1.4,
+    "limit": 20,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/tuned-s33v0.5": {
+    "arm": "tuned",
+    "n": 33,
+    "v": 0.5,
+    "limit": 40,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/tuned-s33v1.4": {
+    "arm": "tuned",
+    "n": 33,
+    "v": 1.4,
+    "limit": 20,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/tuned-s5v0.5": {
+    "arm": "tuned",
+    "n": 5,
+    "v": 0.5,
+    "limit": 180,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/tuned-s5v1.4": {
+    "arm": "tuned",
+    "n": 5,
+    "v": 1.4,
+    "limit": 180,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/tuned-s65v0.5": {
+    "arm": "tuned",
+    "n": 65,
+    "v": 0.5,
+    "limit": 40,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/tuned-s65v1.4": {
+    "arm": "tuned",
+    "n": 65,
+    "v": 1.4,
+    "limit": 20,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/tuned-s7v0.5": {
+    "arm": "tuned",
+    "n": 7,
+    "v": 0.5,
+    "limit": 180,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/tuned-s7v0": {
+    "arm": "tuned",
+    "n": 7,
+    "v": 0,
+    "limit": 180,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/tuned-s7v1.4": {
+    "arm": "tuned",
+    "n": 7,
+    "v": 1.4,
+    "limit": 180,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/tuned-s9v0.5": {
+    "arm": "tuned",
+    "n": 9,
+    "v": 0.5,
+    "limit": 180,
+    "until": 2,
+    "theta": 0
+  },
+  "logs/tuned-s9v1.4": {
+    "arm": "tuned",
+    "n": 9,
+    "v": 1.4,
+    "limit": 180,
+    "until": 2,
+    "theta": 0
+  },
+  "pilots/tuned-s17": {
+    "arm": "tuned",
+    "n": 17,
+    "v": 0.5,
+    "limit": 20,
+    "until": 2,
+    "theta": 0
+  },
+  "pilots/tuned-s65": {
+    "arm": "tuned",
+    "n": 65,
+    "v": 0.5,
+    "limit": 20,
+    "until": 2,
+    "theta": 0
+  },
+  "pilots/tuned-s7v0.5": {
+    "n": 7,
+    "v": 0.5,
+    "arm": "tuned"
+  },
+  "pilots/tuned-s9": {
+    "arm": "tuned",
+    "n": 9,
+    "v": 0.5,
+    "limit": 20,
+    "until": 2,
+    "theta": 0
+  },
+  "repeats/0-base": {
+    "arm": "base",
+    "n": 7,
+    "v": 0.5,
+    "limit": 180,
+    "until": 2,
+    "theta": 0
+  },
+  "repeats/0-tuned": {
+    "arm": "tuned",
+    "n": 7,
+    "v": 0.5,
+    "limit": 180,
+    "until": 2,
+    "theta": 0
+  },
+  "repeats/1-base": {
+    "arm": "base",
+    "n": 7,
+    "v": 0.5,
+    "limit": 180,
+    "until": 2,
+    "theta": 0
+  },
+  "repeats/1-tuned": {
+    "arm": "tuned",
+    "n": 7,
+    "v": 0.5,
+    "limit": 180,
+    "until": 2,
+    "theta": 0
+  },
+  "repeats/2-base": {
+    "arm": "base",
+    "n": 7,
+    "v": 0.5,
+    "limit": 180,
+    "until": 2,
+    "theta": 0
+  },
+  "repeats/2-tuned": {
+    "arm": "tuned",
+    "n": 7,
+    "v": 0.5,
+    "limit": 180,
+    "until": 2,
+    "theta": 0
+  },
+  "timing/pair0": {
+    "n": 7,
+    "v": 0.5,
+    "arm": "tuned"
+  },
+  "timing/pair1": {
+    "n": 7,
+    "v": 0.5,
+    "arm": "tuned"
+  },
+  "timing/pair2": {
+    "n": 7,
+    "v": 0.5,
+    "arm": "tuned"
+  }
+}

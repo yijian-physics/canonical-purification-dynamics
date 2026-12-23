@@ -1,0 +1,3 @@
+# Supplemental step controls
+
+The first pass lost the two order-one phase tests in spin preparation, before either probe. The original .05 spin step ceiling uses one physical split step for each. To separate splitting from gate-finding limitations, repeat **both** transient cases with the same numerical policy and 2, 4, 8 and 16 equal physical Strang steps, checking both p=0 and p=.5. Include the original single-step results. The only change is the adapter step ceiling. The continuous ranked solver has no such parameter and its original trajectory is unchanged. Apply the same budgets and prefix checks. This is retrospective sensitivity analysis, separate from the main coverage counts and unsuitable for timing claims.

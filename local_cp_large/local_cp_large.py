@@ -11,7 +11,6 @@ from __future__ import annotations
 import argparse
 import copy
 import csv
-from dataclasses import dataclass
 import json
 import os
 from pathlib import Path
@@ -24,29 +23,14 @@ from scipy.linalg import eigh, expm
 import cluster_dephasing as base
 import ising_cp_study as previous
 
+if __package__:
+    from .procrustes import CompactGate, apply_compact, fit_unfolded, normalize_center
+else:
+    from procrustes import CompactGate, apply_compact, fit_unfolded, normalize_center
+
 
 def trace_distance(a,b):
     return float(np.sum(np.abs(np.linalg.eigvalsh((a-b+(a-b).conj().T)/2)))/2)
-
-
-def normalize_center(state):
-    norm=float(np.linalg.norm(state.tensors[state.center]))
-    state.tensors[state.center]/=norm
-    return norm
-
-
-@dataclass
-class CompactGate:
-    basis: np.ndarray
-    rotation: np.ndarray
-    residual: float
-
-    def act(self,block):
-        left,physical,right=block.shape
-        flat=block.transpose(1,0,2).reshape(physical,-1)
-        coordinates=self.basis.conj().T@flat
-        flat=flat+self.basis@(self.rotation@coordinates-coordinates)
-        return flat.reshape(physical,left,right).transpose(1,0,2)
 
 
 def fit_gate(physical,sites,core_start,width,kraus):
@@ -58,34 +42,7 @@ def fit_gate(physical,sites,core_start,width,kraus):
     target=previous.small_positive_root(noisy)
     unfold=lambda x:previous.branch.unfold(base.to_interleaved(x,length),length,core_start,width)
     initial,desired=unfold(source),unfold(target)
-    basis,values,_=np.linalg.svd(np.column_stack([initial,desired]),full_matrices=False)
-    basis=basis[:,values>1e-13*values[0]]
-    a,b=basis.conj().T@initial,basis.conj().T@desired
-    u,_,vh=np.linalg.svd(b@a.conj().T+1e-12*np.eye(len(a)),full_matrices=False)
-    rotation=u@vh
-    residual=np.linalg.norm(initial+basis@(rotation@a-a)-desired)
-    return CompactGate(basis,rotation,float(residual))
-
-
-def apply_compact(state,start,width,gate):
-    state.move_center(start)
-    block=state.tensors[start]
-    for tensor in state.tensors[start+1:start+width]:
-        block=np.tensordot(block,tensor,axes=(-1,0))
-    left,right=block.shape[0],block.shape[-1]
-    block=gate.act(block.reshape(left,4**width,right))
-    discarded=[]
-    for offset in range(width-1):
-        u,s,vh=np.linalg.svd(block.reshape(left*4,-1),full_matrices=False)
-        rank=min(state.max_bond,max(1,int(np.sum(s>1e-13*s[0]))))
-        discarded.append(float(np.sum(s[rank:]**2)))
-        state.tensors[start+offset]=u[:,:rank].reshape(left,4,rank)
-        block=s[:rank,None]*vh[:rank]
-        left=rank
-    state.tensors[start+width-1]=block.reshape(left,4,right)
-    state.center=start+width-1
-    normalize_center(state)
-    return discarded
+    return fit_unfolded(initial,desired)
 
 
 def doubled_marginal(state,start,length):

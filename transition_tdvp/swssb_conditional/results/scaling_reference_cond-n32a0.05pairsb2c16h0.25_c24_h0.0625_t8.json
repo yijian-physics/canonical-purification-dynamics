@@ -1,0 +1,91 @@
+{
+  "n": 32,
+  "alpha": 0.05,
+  "prep": "pairs",
+  "cap": 24,
+  "dt": 0.0625,
+  "time": 8.0,
+  "seconds": 15.139091917,
+  "profile": "cond-n32a0.05pairsb2c16h0.25",
+  "rows": [
+    {
+      "t": 0.0,
+      "estimate": 0.0,
+      "squared_estimate": 0.0,
+      "squared_se": 0.0,
+      "two_se_lower": 0.0,
+      "two_se_upper": 0.0,
+      "samples": 16384,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 0.01,
+      "estimate": 0.0009268600079113871,
+      "squared_estimate": 8.590694742654966e-07,
+      "squared_se": 4.64757063179781e-07,
+      "two_se_lower": 0.0,
+      "two_se_upper": 0.0013373793779721066,
+      "samples": 16384,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 0.125,
+      "estimate": 0.05835110516387153,
+      "squared_estimate": 0.0034048514738451944,
+      "squared_se": 0.00048395059255166927,
+      "two_se_lower": 0.04936547668909778,
+      "two_se_upper": 0.06612679229290147,
+      "samples": 16384,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 0.5,
+      "estimate": 0.34797515508885485,
+      "squared_estimate": 0.12108670855911258,
+      "squared_se": 0.0035154365360262653,
+      "two_se_lower": 0.33772153542091454,
+      "two_se_upper": 0.3579351640048308,
+      "samples": 16384,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 1.0,
+      "estimate": 0.5723085923438497,
+      "squared_estimate": 0.3275371248705987,
+      "squared_se": 0.0053564799897026115,
+      "two_se_lower": 0.5628713573199416,
+      "two_se_upper": 0.581592713890059,
+      "samples": 16384,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 2.0,
+      "estimate": 0.6893097629908244,
+      "squared_estimate": 0.4751479493544664,
+      "squared_se": 0.00611523730863325,
+      "two_se_lower": 0.6803803897359182,
+      "two_se_upper": 0.6981249343575496,
+      "samples": 16384,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 4.0,
+      "estimate": 0.7492758556837339,
+      "squared_estimate": 0.5614143079105917,
+      "squared_se": 0.007363307695342577,
+      "two_se_lower": 0.7393833190706337,
+      "two_se_upper": 0.7590394741390443,
+      "samples": 16384,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    }
+  ],
+  "population_cache": "cond-p32a0.05pairsc24h0.0625",
+  "samples_per_source": 8192
+}

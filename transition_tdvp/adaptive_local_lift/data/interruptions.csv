@@ -1,0 +1,3 @@
+driver,group,n,V,arm,end,last_printed_clock,solver_s_at_clock,observer_s_at_clock,status
+connected,grid,65,0.0,new,1.2,0.01,0.780,1.166,unscored LinAlgError in solver.split (SVD did not converge)
+replay,final,65,0.0,new,1.2,0.01,0.535,1.089,unscored LinAlgError in solver.split (SVD did not converge)

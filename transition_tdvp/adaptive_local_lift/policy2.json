@@ -1,0 +1,12 @@
+{
+  "w": 4,
+  "r": 6,
+  "cap": 32,
+  "fixed": false,
+  "cut": 2e-05,
+  "budget": 0.002,
+  "check": true,
+  "compare": true,
+  "conservative": false,
+  "impurity": 0.03
+}

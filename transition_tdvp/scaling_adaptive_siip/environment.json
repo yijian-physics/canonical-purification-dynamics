@@ -1,0 +1,49 @@
+{
+  "base": "33327cc9c4e3f408e7463afcfb8513d8debcef3d",
+  "python": "3.9.6",
+  "system": "Darwin",
+  "macOS": "26.5.1",
+  "machine": "arm64",
+  "packages": {
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "matplotlib": "3.9.4",
+    "pytest": "8.4.2"
+  },
+  "thread_count": {
+    "OPENBLAS_NUM_THREADS": 1,
+    "MKL_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1,
+    "VECLIB_MAXIMUM_THREADS": 1
+  },
+  "seed_rotated": [
+    7241,
+    197863
+  ],
+  "seed_legacy": 0,
+  "policy": {
+    "cap": 80,
+    "opening": 0.001,
+    "join": 0.001,
+    "tol": 2.5e-05,
+    "iterations": 48,
+    "rtol": 2e-05,
+    "motion": 0.2,
+    "curvature": 0.001,
+    "local": true,
+    "shift": 0.0,
+    "optimized": true,
+    "implicit": true,
+    "newton": 6,
+    "seed": 0.65,
+    "stream": true,
+    "incremental": true,
+    "cache": true,
+    "algebra": true,
+    "select": 0.0,
+    "inexact": 5e-07,
+    "transport": false,
+    "workspace": 6000000,
+    "rss_mib": 2048
+  }
+}

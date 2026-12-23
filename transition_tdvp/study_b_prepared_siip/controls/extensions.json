@@ -1,0 +1,6 @@
+{
+  "added_after_baselines":true,
+  "legacy_exterior":{"V":0,"t":0.2,"bath_p":0.5,"depths":[0,8],"seeds":[120215,120216,120217],"methods":["stock","new"],"reason":"Preserve historical orientation of input columns. QR on the otherwise equivalent isometry can introduce an exterior phase, even at depth zero. Keep both controls."},
+  "supplementary_tuned":["join5","join7"],
+  "paired":{"key":"join7","methods":["relaxed-off","new-off"],"alternating":[[0,1],[1,0],[0,1]],"selection":"Fastest passing historical forced generic setting at this size before candidate measurements."}
+}

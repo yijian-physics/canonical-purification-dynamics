@@ -1,0 +1,5 @@
+# Scrambling and adaptive context
+
+Rerun all 616 published cold exposures, every clustered seed and depth, unchanged. Compare to the previous predictor with signed feedback on fresh matched input tensors. Rerun rank-controlled S-II-P on the 240 primary rows. Compare with all three archived controls separately. Preserve the 4 s solver budget including retries, the 2048 MiB process watchdog, single-thread BLAS, conversion and join allowances, signed scoring at all accepted checkpoints, and all stopped cases. No comparisons of solver speed from these concurrent runs.
+
+Verify the original fixed windows, attempted and selected geometries, and every actual query union for scramble contact. Any intersecting nominal preservation sequence loses that label at the affected depths. Keep the farther controls separate. Report improvements and regressions on the V=3 change and preservation transfer panels by seed. These published probes test sensitivity to context and cost. They give no independent evidence about warm drift control.

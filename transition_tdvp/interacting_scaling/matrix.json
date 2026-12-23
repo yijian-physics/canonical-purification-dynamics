@@ -1,0 +1,101 @@
+{
+  "base": "c8ff45db81a8631198c339e37548b2a58a13e7e2",
+  "sizes": [
+    5,
+    7,
+    9,
+    13,
+    17,
+    25,
+    33,
+    65
+  ],
+  "optional": [
+    11
+  ],
+  "V": [
+    0,
+    0.5,
+    1.4
+  ],
+  "initial": "vacuum",
+  "profiles": [
+    "sweep",
+    "lift",
+    "ranked",
+    "tuned"
+  ],
+  "A": [
+    0.001,
+    0.01,
+    0.2,
+    0.25,
+    0.5,
+    1,
+    1.2,
+    2
+  ],
+  "stretch": 3,
+  "physical_h": 0.025,
+  "windows": [
+    4,
+    6,
+    8
+  ],
+  "primary": 6,
+  "placement": "centered_clamped",
+  "control7": {
+    "V": [
+      0.45,
+      1.4
+    ],
+    "h": 0.0025,
+    "T": 0.25
+  },
+  "B": [
+    0.001,
+    0.01,
+    0.2,
+    0.5931471805599453,
+    0.6831471805599453,
+    0.6921471805599453,
+    0.6931471805599453,
+    0.6941471805599453,
+    0.7031471805599453,
+    0.7931471805599453,
+    1,
+    1.2
+  ],
+  "bridge": {
+    "halves": [
+      5,
+      7
+    ],
+    "clocks": [
+      0.2,
+      0.6831471805599453,
+      0.6931471805599453,
+      0.7031471805599453,
+      1.2
+    ]
+  },
+  "interior": "12 high-loss originals plus extension",
+  "scramble": "matched partition",
+  "exposure": 0.125,
+  "holdout": {
+    "n": 7,
+    "V": 0.83,
+    "theta": 0.37,
+    "rotation": "exp(-i theta Z/2)",
+    "T": 2
+  },
+  "solver": 180,
+  "observer": 420,
+  "rss": 2048,
+  "threads": 1,
+  "repeats": 3,
+  "threshold": 0.01,
+  "guard": 2e-06,
+  "small": 0.0001,
+  "large": 0.1
+}

@@ -1,0 +1,30 @@
+{
+  "scaling_reference_cond-n32a0.05uniformb3c16h0.25earlyall_c48_h0.03125_t2.json": {
+    "method": "lift",
+    "n": 32,
+    "alpha": 0.05,
+    "prep": "uniform",
+    "cap": 16,
+    "horizon": 1.0,
+    "layout": "moving",
+    "left": 3,
+    "right": 3,
+    "dt": 0.25,
+    "actions": 384,
+    "steps": 6,
+    "peak": 0.004232573337709522
+  },
+  "scaling_reference_siip32early-c24_c48_h0.03125_t2.json": {
+    "method": "siip",
+    "n": 32,
+    "alpha": 0.05,
+    "prep": "uniform",
+    "cap": 24,
+    "horizon": 1.0,
+    "atol": 0.0008,
+    "iterations": 160,
+    "actions": 1854,
+    "steps": 12,
+    "peak": 0.0015209559164900987
+  }
+}

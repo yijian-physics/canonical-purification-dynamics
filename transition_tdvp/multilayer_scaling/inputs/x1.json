@@ -1,0 +1,24 @@
+{
+  "source": "x1",
+  "hash": "92a3426252f8d38d7b9a83647af55467deb0a153e71714f9e0380088bfef33b8",
+  "bonds": [
+    4,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    4
+  ],
+  "raw": 9.538401227963424e-07,
+  "radius": 8.312236342142193e-08,
+  "tol": 2e-06,
+  "observer": "transition_tdvp.multilayer_scaling.compact",
+  "details": {
+    "compact_cut": 2.7762007767645543e-09,
+    "physical_cut": 9.305264364140845e-07
+  }
+}

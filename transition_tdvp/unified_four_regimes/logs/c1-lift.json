@@ -1,0 +1,332 @@
+{
+  "case": "c",
+  "pair": 1,
+  "position": 1,
+  "method": "lift",
+  "name": "c1-lift",
+  "pid": 27490,
+  "start_ns": 1797847309856883000,
+  "end_ns": 1797847310292487000,
+  "thread_env": {
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "common": {
+    "hash": "c3bfec8485a3effda7072388cc56f2650cad820704a99facdcc6b3483053175c",
+    "bonds": [
+      4,
+      16,
+      64,
+      256,
+      256,
+      64,
+      16,
+      4
+    ],
+    "raw": 3.1459367789293215e-15,
+    "radius": 0.0,
+    "upper": 2.0000000031459366e-06,
+    "norm": 0.9999999999999905,
+    "skew": 3.910377140463212e-15
+  },
+  "converted": {
+    "hash": "4dffdeb2ff2e6c9b6a2a321bb16e032bf1677c050a3a639581e432bfffd68ff2",
+    "bonds": [
+      4,
+      16,
+      64,
+      256,
+      256,
+      64,
+      16,
+      4
+    ],
+    "raw": 4.771438087660987e-15,
+    "radius": 0.0,
+    "upper": 2.000000004771438e-06,
+    "norm": 0.9999999999999869,
+    "skew": 0.0
+  },
+  "roundtrip": 3.973923747671361e-15,
+  "setup": {
+    "wall": 0.07580304199999999,
+    "cpu": 0.075407,
+    "rss": 136.6875
+  },
+  "calls": [
+    {
+      "k": 1,
+      "j": 0,
+      "p": 0.009950166250831947,
+      "input": "4dffdeb2ff2e6c9b6a2a321bb16e032bf1677c050a3a639581e432bfffd68ff2",
+      "mem_in": null,
+      "mem_out": {
+        "left": 0,
+        "width": 5,
+        "age": 0,
+        "hash": "16e62980ad4cf256d0aef52a830fe58159b750cf930db10f68d7f498b51a07cf"
+      },
+      "elapsed": 0.09935566699999998,
+      "cpu_sum": 0.09895999999999994,
+      "info": {
+        "canon": 0.0008088749999999312,
+        "cols": 256,
+        "retained": 4,
+        "omitted": 7.127351729088704e-06,
+        "gate_rank": 8,
+        "full": false,
+        "fit": 0.006218791000000001,
+        "feedback": {
+          "accepted": false,
+          "age": 0
+        },
+        "left": 0,
+        "width": 5,
+        "rank": 256,
+        "defect": 6.3500944962428636e-15,
+        "displacement": 1.1742496855241051e-05,
+        "movement": 0.09824080640069802,
+        "split": 0.014480583000000102,
+        "moment_bytes": 2097152
+      },
+      "wall": 0.023552624999999994,
+      "cpu": 0.023552999999999935,
+      "rss": 140.359375,
+      "backend": "Local",
+      "left": 0,
+      "width": 5,
+      "output": "1a3461d7c3d7578f45c23ec684211d77a7540b05c78aca16ff35197c55d4dc3b",
+      "check": {
+        "hash": "1a3461d7c3d7578f45c23ec684211d77a7540b05c78aca16ff35197c55d4dc3b",
+        "bonds": [
+          4,
+          4,
+          4,
+          4,
+          256,
+          64,
+          16,
+          4
+        ],
+        "raw": 1.1728478265563963e-05,
+        "radius": 0.0,
+        "upper": 1.3728478265563962e-05,
+        "norm": 1.0000000000000162,
+        "skew": 0.0
+      },
+      "diagnostic": false
+    },
+    {
+      "k": 2,
+      "j": 2,
+      "p": 0.009950166250831947,
+      "input": "1a3461d7c3d7578f45c23ec684211d77a7540b05c78aca16ff35197c55d4dc3b",
+      "mem_in": {
+        "left": 0,
+        "width": 5,
+        "age": 0,
+        "hash": "16e62980ad4cf256d0aef52a830fe58159b750cf930db10f68d7f498b51a07cf"
+      },
+      "mem_out": {
+        "left": 1,
+        "width": 5,
+        "age": 1,
+        "hash": "a5f63ffa0a1d95976e87fcf3376095bf4b1e175444d1f01e72e560219a563263"
+      },
+      "elapsed": 0.137722833,
+      "cpu_sum": 0.13737699999999986,
+      "info": {
+        "canon": 0.001454917,
+        "cols": 256,
+        "retained": 16,
+        "omitted": 7.127507496747582e-06,
+        "gate_rank": 32,
+        "full": false,
+        "fit": 0.015437792000000061,
+        "feedback": {
+          "accepted": true,
+          "age": 1
+        },
+        "left": 1,
+        "width": 5,
+        "rank": 64,
+        "defect": 1.1935991093968463e-14,
+        "displacement": 2.288419286861159e-05,
+        "movement": 0.0982763984958858,
+        "split": 0.015182291999999986,
+        "moment_bytes": 2097152
+      },
+      "wall": 0.03836716600000001,
+      "cpu": 0.03841699999999992,
+      "rss": 145.25,
+      "backend": "Local",
+      "left": 1,
+      "width": 5,
+      "output": "a2e603a2e5f31d1efdfb9ab8e59958177c342c51169b9f45e7f88cb1940e2041",
+      "check": {
+        "hash": "a2e603a2e5f31d1efdfb9ab8e59958177c342c51169b9f45e7f88cb1940e2041",
+        "bonds": [
+          4,
+          7,
+          10,
+          11,
+          8,
+          64,
+          16,
+          4
+        ],
+        "raw": 0.0015179648534019577,
+        "radius": 0.0,
+        "upper": 0.0015199648534019578,
+        "norm": 1.0000000000000093,
+        "skew": 0.0
+      },
+      "diagnostic": false
+    },
+    {
+      "k": 3,
+      "j": 4,
+      "p": 0.009950166250831947,
+      "input": "a2e603a2e5f31d1efdfb9ab8e59958177c342c51169b9f45e7f88cb1940e2041",
+      "mem_in": {
+        "left": 1,
+        "width": 5,
+        "age": 1,
+        "hash": "a5f63ffa0a1d95976e87fcf3376095bf4b1e175444d1f01e72e560219a563263"
+      },
+      "mem_out": {
+        "left": 3,
+        "width": 5,
+        "age": 0,
+        "hash": "01420db21a04a73f41080bfcc68ee991f179d2a3aebda6242061109db71ab732"
+      },
+      "elapsed": 0.14617966599999999,
+      "cpu_sum": 0.1458339999999999,
+      "info": {
+        "canon": 0.0003373749999999731,
+        "cols": 40,
+        "retained": 20,
+        "omitted": 3.694176982116077e-05,
+        "gate_rank": 40,
+        "full": false,
+        "fit": 0.0041421249999999965,
+        "feedback": {
+          "accepted": false,
+          "age": 0
+        },
+        "left": 3,
+        "width": 5,
+        "rank": 14,
+        "defect": 1.7364699201127185e-14,
+        "displacement": 2.4667525158439656e-05,
+        "movement": 0.09955736942152148,
+        "split": 0.00301620800000002,
+        "moment_bytes": 327680
+      },
+      "wall": 0.008456832999999997,
+      "cpu": 0.008457000000000048,
+      "rss": 145.53125,
+      "backend": "Local",
+      "left": 3,
+      "width": 5,
+      "output": "d36ae37c7c0fb934cb880765295e28a1252d4e76a171a285c99f33d7f55bba25",
+      "check": {
+        "hash": "d36ae37c7c0fb934cb880765295e28a1252d4e76a171a285c99f33d7f55bba25",
+        "bonds": [
+          4,
+          7,
+          10,
+          12,
+          14,
+          11,
+          8,
+          4
+        ],
+        "raw": 0.0017064044271094118,
+        "radius": 0.0,
+        "upper": 0.0017084044271094118,
+        "norm": 1.0000000000000075,
+        "skew": 0.0
+      },
+      "diagnostic": false
+    },
+    {
+      "k": 4,
+      "j": 6,
+      "p": 0.009950166250831947,
+      "input": "d36ae37c7c0fb934cb880765295e28a1252d4e76a171a285c99f33d7f55bba25",
+      "mem_in": {
+        "left": 3,
+        "width": 5,
+        "age": 0,
+        "hash": "01420db21a04a73f41080bfcc68ee991f179d2a3aebda6242061109db71ab732"
+      },
+      "mem_out": {
+        "left": 4,
+        "width": 5,
+        "age": 1,
+        "hash": "194a653e4ff83e11d9de661c53b59d5059e8f54bcdd827e3d4dd344838669cb5"
+      },
+      "elapsed": 0.14994904099999995,
+      "cpu_sum": 0.14960299999999982,
+      "info": {
+        "canon": 0.0002682910000000316,
+        "cols": 12,
+        "retained": 10,
+        "omitted": 2.396543150804332e-05,
+        "gate_rank": 20,
+        "full": false,
+        "fit": 0.0021282080000000203,
+        "feedback": {
+          "accepted": true,
+          "age": 1
+        },
+        "left": 4,
+        "width": 5,
+        "rank": 13,
+        "defect": 1.0673649497783097e-14,
+        "displacement": 2.1274714955856603e-05,
+        "movement": 0.09952406811225453,
+        "split": 0.0011250839999999984,
+        "moment_bytes": 98304
+      },
+      "wall": 0.0037693749999999637,
+      "cpu": 0.0037689999999999113,
+      "rss": 145.640625,
+      "backend": "Local",
+      "left": 4,
+      "width": 5,
+      "output": "2522fd03b9e98d52767eed9cd2ab2bf26ab4bf6f9456d04df376abff9ee03527",
+      "check": {
+        "hash": "2522fd03b9e98d52767eed9cd2ab2bf26ab4bf6f9456d04df376abff9ee03527",
+        "bonds": [
+          4,
+          7,
+          10,
+          12,
+          13,
+          11,
+          8,
+          4
+        ],
+        "raw": 0.0011202386412164336,
+        "radius": 0.0,
+        "upper": 0.0011222386412164337,
+        "norm": 1.0000000000000053,
+        "skew": 0.0
+      },
+      "diagnostic": false
+    }
+  ],
+  "wall": 0.14994904099999995,
+  "cpu": 0.14960299999999982,
+  "rss": 145.640625,
+  "worker_rss": 298.71875,
+  "common_load": 0.030858499999999955,
+  "observer": 0.23587512499999996,
+  "first_failure": null,
+  "completed": 4,
+  "passed": true
+}

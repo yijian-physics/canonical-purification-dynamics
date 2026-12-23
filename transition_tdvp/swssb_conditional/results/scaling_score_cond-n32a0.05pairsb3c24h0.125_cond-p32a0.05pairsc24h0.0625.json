@@ -1,0 +1,76 @@
+{
+  "root_profile": "cond-n32a0.05pairsb3c24h0.125",
+  "reference": "cond-p32a0.05pairsc24h0.0625",
+  "samples_per_law": 16384,
+  "first_is_population": false,
+  "reached": 2.0,
+  "peak": 0.6859838588349917,
+  "rows": [
+    {
+      "t": 0.0,
+      "estimate": 0.0,
+      "squared_estimate": 0.0,
+      "squared_se": 0.0,
+      "two_se_lower": 0.0,
+      "two_se_upper": 0.0,
+      "samples": 32768,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 0.01,
+      "estimate": 0.00011414575507922939,
+      "squared_estimate": 1.3029253402607424e-08,
+      "squared_se": 4.9004543445778775e-09,
+      "two_se_lower": 5.681852438643289e-05,
+      "two_se_upper": 0.00015109653236180896,
+      "samples": 32768,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 0.125,
+      "estimate": 0.0338526916023896,
+      "squared_estimate": 0.0011460047287264992,
+      "squared_se": 0.00016516075113661498,
+      "two_se_lower": 0.02856016852984711,
+      "two_se_upper": 0.038422990916894134,
+      "samples": 32768,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 0.5,
+      "estimate": 0.2733180114014632,
+      "squared_estimate": 0.07470273535645039,
+      "squared_se": 0.0020505860423111794,
+      "two_se_lower": 0.26570954682101283,
+      "two_se_upper": 0.28072033670732294,
+      "samples": 32768,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 1.0,
+      "estimate": 0.5064105563932155,
+      "squared_estimate": 0.25645165162648614,
+      "squared_se": 0.003672542224222522,
+      "two_se_lower": 0.49910576752632413,
+      "two_se_upper": 0.513611464119456,
+      "samples": 32768,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    },
+    {
+      "t": 2.0,
+      "estimate": 0.6859838588349917,
+      "squared_estimate": 0.47057385458214585,
+      "squared_se": 0.004858114125639228,
+      "two_se_lower": 0.6788649544135177,
+      "two_se_upper": 0.6930296406600689,
+      "samples": 32768,
+      "material_clipped_conditionals": 0,
+      "zero_prefixes": 0
+    }
+  ]
+}

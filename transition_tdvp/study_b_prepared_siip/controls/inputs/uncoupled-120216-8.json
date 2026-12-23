@@ -1,0 +1,67 @@
+{
+ "mode": "uncoupled",
+ "n": 11,
+ "half": null,
+ "seed": 120216,
+ "depth": 8,
+ "V": 0,
+ "t": 0.2,
+ "bath_p": 0.5,
+ "j": 2,
+ "op": "XX",
+ "exposure": 0.125,
+ "probability": 0.11059960846429756,
+ "basis": "computational, big endian, paired row then column",
+ "input_radius": 1.073886087899165e-14,
+ "key": "uncoupled-120216-8",
+ "prep_wall": 0.006551541999999966,
+ "prep_cpu": 0.0065509999999999735,
+ "isometry": 3.6625267320058017e-16,
+ "spectra": 0.0,
+ "window4": 0.0,
+ "geom": [
+  {
+   "w": 4,
+   "left": 1,
+   "loss": -8.881784197001252e-16
+  },
+  {
+   "w": 6,
+   "left": 0,
+   "loss": -4.440892098500626e-16
+  },
+  {
+   "w": 8,
+   "left": 0,
+   "loss": -1.3322676295501878e-15
+  }
+ ],
+ "digest": "ee97417586d19261ce8817e02ec3a6dc11a4c2781175b688f79618522d2f6e1e",
+ "bonds": [
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  16,
+  64,
+  16,
+  4
+ ],
+ "rank": 64,
+ "drift": 2.6645361414262163e-15,
+ "guard": 2e-06,
+ "storage": 144896,
+ "effective": [
+  54.0,
+  64.0,
+  2.640788254868122
+ ],
+ "observe_wall": 0.03019504099999981,
+ "observe_cpu": 0.03019599999999989,
+ "save_wall": 0.0007241669999999978,
+ "save_cpu": 0.000724000000000169,
+ "archive_bytes": 147582,
+ "rss": 259.125
+}

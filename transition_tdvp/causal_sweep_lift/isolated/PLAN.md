@@ -1,0 +1,3 @@
+# Isolated Test A
+
+Use all 902 published predictor-drift inputs as replay cases. Compare the unchanged joint lift in previous and fresh runs, the new frozen lift, the archived original Adaptive and the archived ranked method. A fresh ranked rerun, if resources allow, must stay separate. Keep the same preparation, input hash, probe, 1% guard, timing and resource checks, including all stops. Replay the original training and rotation extensions separately. Use the old joint as the primary comparator. Highlight the 47 context reductions, eight old losses and the main low subset. A proposal that performs extra work must pay for it. The scope is cold action and selection. Long-path grades are evaluated independently.

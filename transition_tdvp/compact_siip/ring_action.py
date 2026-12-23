@@ -21,6 +21,7 @@ class ChargeAction:
 
     def __init__(self, frame, scaled):
         self.frame = frame
+        self.final_charge = int(frame.x.q[-1][0])
         self.tiles = []
         self.updates = []
         self.outputs = []
@@ -74,8 +75,9 @@ class ChargeAction:
     def __call__(self, v):
         for core, flat, indices in self.updates:
             core.ravel()[flat] = v[indices]
-        # The global odd sector ends at parity one and starts at zero.
-        right = [np.zeros((0, 0, 0)), np.ones((1, 1, 1))]
+        # Select the physical parity of the state at its right boundary.
+        right = [np.zeros((0, 0, 0)), np.zeros((0, 0, 0))]
+        right[self.final_charge] = np.ones((1, 1, 1))
         tails = [None] * (len(self.tiles) - 1)
         for j in reversed(range(1, len(self.tiles))):
             parts = {}

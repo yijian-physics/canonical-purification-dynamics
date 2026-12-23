@@ -1,0 +1,90 @@
+{
+  "case": 11,
+  "force": 2,
+  "hashes": {
+    "stream_bench.py": "fff3e94663a249c5d0a6f0e0cc3b3d24e9b68e8a8b8ec9941ec4d9196ef21721",
+    "source.py": "62ef4c1eef20c0c4317825cc5ec42a43791ee0b5cfa67633470b3a8c9ac9bc42",
+    "stream.py": "599544cbe91d9f63f6d64508a0253a224670201f63ae3f38298f73e3e0c14e72",
+    "adaptive.py": "5ef7e1baf6ae285a88e5fa5da42c21d1e0aa7a9f1a402b79c95c6ea7ded68ddb",
+    "kernels.py": "09365bb00ee4828700bdbee02d72698be10b839cd33696c4fc4433d45388e670",
+    "transfer_scale.py": "476b196c77b4e453ae73c4c803cac3650919d05e92e120d783900d39f07b5472"
+  },
+  "old": {
+    "seconds": 2.6849351670000003,
+    "traced_bytes": 717387356,
+    "rss_mib": 708.5625,
+    "sha256": "2b1496785e52cb26f86265bce63d242085a78f01fe42d3a3f3e9c953591f928f",
+    "entries": 154836,
+    "dimension": 154836,
+    "ranks": [
+      1,
+      4,
+      16,
+      43,
+      70,
+      77,
+      71,
+      44,
+      16,
+      4,
+      1
+    ],
+    "generator": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1
+    ],
+    "expanded_bytes": 229012416
+  },
+  "stream": {
+    "seconds": 2.737437958,
+    "traced_bytes": 98081365,
+    "rss_mib": 284.578125,
+    "limit": 6000000,
+    "stream_calls": 1,
+    "stream_peak": 5986944,
+    "stream_cache": 2917441,
+    "stream_recompute": 9,
+    "stream_slices": 53,
+    "stream_peak_site": 6,
+    "stream_peak_width": 51,
+    "stream_peak_rank": 71,
+    "sha256": "2b1496785e52cb26f86265bce63d242085a78f01fe42d3a3f3e9c953591f928f",
+    "entries": 154836,
+    "dimension": 154836,
+    "ranks": [
+      1,
+      4,
+      16,
+      43,
+      70,
+      77,
+      71,
+      44,
+      16,
+      4,
+      1
+    ],
+    "generator": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1
+    ],
+    "expanded_bytes": 229012416,
+    "error": 4.475456009604364e-16
+  }
+}

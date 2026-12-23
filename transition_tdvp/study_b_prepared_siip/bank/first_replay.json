@@ -1,0 +1,13 @@
+{
+  "rows": [
+    {
+      "key": "s9v0.5",
+      "hash": "cc739db01d1ed0c36eaf0ab0e869a8afd2a546dd367adef6c72b84ccb8bdde9e",
+      "signed_difference": 8.002312981781372e-15,
+      "same_cores": false
+    }
+  ],
+  "wall": 0.06078454100000008,
+  "cpu": 0.05462,
+  "rss": 82.75
+}

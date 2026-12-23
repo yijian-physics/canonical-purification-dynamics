@@ -1,0 +1,26 @@
+{
+  "source": "cond-p32a0.05uniformc96h0.03125",
+  "destination": "cond-p32a0.05uniformc96h0.03125-t12",
+  "n": 32,
+  "alpha": 0.05,
+  "prep": "uniform",
+  "cap": 96,
+  "dt": 0.03125,
+  "start": 8.0,
+  "horizon": 12.0,
+  "grid": 1.0,
+  "validation": 0.5,
+  "checked_to": 1.0,
+  "validation_density_tt_difference": 5.577021357964437e-14,
+  "validation_canonical_defect": 1.7763568394002505e-15,
+  "start_canonical_defect": 1.3322676295501878e-15,
+  "clocks": [
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    12.0
+  ],
+  "seconds": 189.304451917,
+  "cpu_s": 171.821826
+}

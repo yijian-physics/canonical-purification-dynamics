@@ -1,0 +1,33 @@
+{
+  "source": "17c",
+  "hash": "58173a31d5056de00a63cd0a0620862d31704785e73aa8383c1da529e8ee20c6",
+  "bonds": [
+    4,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    4,
+    4,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    4
+  ],
+  "raw": 1.1391002096931555e-06,
+  "radius": 1.2648482486642416e-05,
+  "tol": 2e-05,
+  "observer": "transition_tdvp.multilayer_scaling.extended",
+  "details": {
+    "compact_cut": 0.0,
+    "physical_cut": 1.1391002096931557e-06,
+    "cuts": 1,
+    "vector_bound": 8.908422980528036e-06,
+    "block_root_error": 5.006988822351544e-08
+  }
+}

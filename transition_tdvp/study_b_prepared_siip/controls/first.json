@@ -1,0 +1,9 @@
+{
+  "input":"join9",
+  "arm":"stock",
+  "stage":"observer",
+  "status":"ungraded",
+  "reason":"Independent reconstruction after the first call produced a different TT digest. The timing and score were never serialized. A check of the two normalized amplitudes found distance 1.06e-14. The solver bank has never been altered. A fresh replay verifies exact file digests on load and after each solve, then compares physical amplitudes to the independent reference.",
+  "solver_digest_prefix":"7926d2",
+  "repeat_digest_prefix":"cb8bb0"
+}

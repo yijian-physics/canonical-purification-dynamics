@@ -1,0 +1,304 @@
+{
+  "case": "d",
+  "pair": 1,
+  "position": 1,
+  "method": "lift",
+  "name": "d1-lift",
+  "pid": 27511,
+  "start_ns": 1797847317849967000,
+  "end_ns": 1797847318433715000,
+  "thread_env": {
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "common": {
+    "hash": "b9ab11216fe46ddbfee70f8a36f80bd99adc1f88ccacc0c2cd07573406a7fe3e",
+    "bonds": [
+      4,
+      16,
+      64,
+      203,
+      187,
+      56,
+      16,
+      4
+    ],
+    "raw": 5.329650772031461e-14,
+    "radius": 0.0,
+    "upper": 2.0000000532965077e-06,
+    "norm": 0.9999999999999997,
+    "skew": 1.130087118587377e-14
+  },
+  "converted": {
+    "hash": "8aab80369034f84fab6cd1549d395c6a1181b76d04728a7f2bb5b6778b42929c",
+    "bonds": [
+      4,
+      16,
+      64,
+      256,
+      256,
+      64,
+      16,
+      4
+    ],
+    "raw": 5.2963698631566325e-14,
+    "radius": 0.0,
+    "upper": 2.0000000529636987e-06,
+    "norm": 0.9999999999999978,
+    "skew": 0.0
+  },
+  "roundtrip": 6.093808628977588e-15,
+  "setup": {
+    "wall": 0.05981212499999994,
+    "cpu": 0.059309000000000056,
+    "rss": 114.53125
+  },
+  "calls": [
+    {
+      "k": 1,
+      "j": 0,
+      "p": 0.5,
+      "input": "8aab80369034f84fab6cd1549d395c6a1181b76d04728a7f2bb5b6778b42929c",
+      "mem_in": null,
+      "mem_out": {
+        "left": 0,
+        "width": 5,
+        "age": 0,
+        "hash": "d044e8e01b3d1eae4cddd40d2cb0a2c488cbd763c2780126c0dbb0dda09c89ba"
+      },
+      "elapsed": 0.118030417,
+      "cpu_sum": 0.11750100000000008,
+      "info": {
+        "canon": 0.0008146670000001022,
+        "cols": 256,
+        "retained": 20,
+        "omitted": 0.006050900991369938,
+        "gate_rank": 40,
+        "full": false,
+        "fit": 0.013414915999999999,
+        "feedback": {
+          "accepted": false,
+          "age": 0
+        },
+        "left": 0,
+        "width": 5,
+        "rank": 256,
+        "defect": 1.6729100830427952e-14,
+        "displacement": 0.0028178703583564284,
+        "movement": 0.5805217702915793,
+        "split": 0.035908209000000024,
+        "moment_bytes": 2097152
+      },
+      "wall": 0.05821829200000006,
+      "cpu": 0.05819200000000002,
+      "rss": 119.84375,
+      "backend": "Local",
+      "left": 0,
+      "width": 5,
+      "output": "b5c82c52191c76c6cac3ba32bd21c38300ac7f0664390e3c90fa5f1332099f12",
+      "check": {
+        "hash": "b5c82c52191c76c6cac3ba32bd21c38300ac7f0664390e3c90fa5f1332099f12",
+        "bonds": [
+          4,
+          16,
+          32,
+          32,
+          256,
+          64,
+          16,
+          4
+        ],
+        "raw": 0.005636204322733233,
+        "radius": 0.0,
+        "upper": 0.005638204322733233,
+        "norm": 1.0000000000000007,
+        "skew": 0.0
+      },
+      "diagnostic": false
+    },
+    {
+      "k": 2,
+      "j": 2,
+      "p": 0.5,
+      "input": "b5c82c52191c76c6cac3ba32bd21c38300ac7f0664390e3c90fa5f1332099f12",
+      "mem_in": {
+        "left": 0,
+        "width": 5,
+        "age": 0,
+        "hash": "d044e8e01b3d1eae4cddd40d2cb0a2c488cbd763c2780126c0dbb0dda09c89ba"
+      },
+      "mem_out": null,
+      "elapsed": 0.181311834,
+      "cpu_sum": 0.18084200000000017,
+      "info": {
+        "canon": 0.0017704160000000524,
+        "cols": 256,
+        "retained": 20,
+        "omitted": 0.10395453960139824,
+        "gate_rank": 40,
+        "full": false,
+        "fit": 0.01856583300000003,
+        "feedback": {
+          "accepted": true,
+          "age": 1
+        },
+        "left": 1,
+        "width": 5,
+        "rank": 64,
+        "defect": 1.731714167981844e-14,
+        "displacement": 0.01235667125431826,
+        "movement": 0.5971464147791163,
+        "split": 0.03527212499999999
+      },
+      "wall": 0.063281417,
+      "cpu": 0.06334100000000009,
+      "rss": 127.90625,
+      "backend": "Local",
+      "left": 1,
+      "width": 5,
+      "output": "75db129e00f795bb787435aa4f7766de0001db5ac43f00ab9ba95c1ecba38b99",
+      "check": {
+        "hash": "75db129e00f795bb787435aa4f7766de0001db5ac43f00ab9ba95c1ecba38b99",
+        "bonds": [
+          4,
+          16,
+          32,
+          32,
+          32,
+          64,
+          16,
+          4
+        ],
+        "raw": 0.23637691298811364,
+        "radius": 0.0,
+        "upper": 0.23637891298811364,
+        "norm": 0.9999999999999992,
+        "skew": 0.0
+      },
+      "diagnostic": false
+    },
+    {
+      "k": 3,
+      "j": 4,
+      "p": 0.5,
+      "input": "75db129e00f795bb787435aa4f7766de0001db5ac43f00ab9ba95c1ecba38b99",
+      "mem_in": null,
+      "mem_out": null,
+      "elapsed": 0.20753429299999998,
+      "cpu_sum": 0.20706800000000014,
+      "info": {
+        "canon": 0.0005560420000000343,
+        "cols": 128,
+        "retained": 20,
+        "omitted": 0.09619716636358458,
+        "gate_rank": 40,
+        "full": false,
+        "fit": 0.006799916999999933,
+        "feedback": {
+          "accepted": false,
+          "age": 0
+        },
+        "left": 3,
+        "width": 5,
+        "rank": 32,
+        "defect": 1.5868959405870612e-14,
+        "displacement": 0.032916955191752195,
+        "movement": 0.7207071329272275,
+        "split": 0.01522987500000006
+      },
+      "wall": 0.026222458999999976,
+      "cpu": 0.02622599999999997,
+      "rss": 127.9375,
+      "backend": "Local",
+      "left": 3,
+      "width": 5,
+      "output": "68c290e4c38767b99ff95ea36a9b87362d5dfdb037a9de62b938928d6dc27949",
+      "check": {
+        "hash": "68c290e4c38767b99ff95ea36a9b87362d5dfdb037a9de62b938928d6dc27949",
+        "bonds": [
+          4,
+          16,
+          32,
+          32,
+          32,
+          32,
+          16,
+          4
+        ],
+        "raw": 0.31127691637309474,
+        "radius": 0.0,
+        "upper": 0.31127891637309474,
+        "norm": 0.9999999999999986,
+        "skew": 0.0
+      },
+      "diagnostic": true
+    },
+    {
+      "k": 4,
+      "j": 6,
+      "p": 0.5,
+      "input": "68c290e4c38767b99ff95ea36a9b87362d5dfdb037a9de62b938928d6dc27949",
+      "mem_in": null,
+      "mem_out": null,
+      "elapsed": 0.21679870900000003,
+      "cpu_sum": 0.21632900000000022,
+      "info": {
+        "canon": 0.0002790000000000292,
+        "cols": 32,
+        "retained": 20,
+        "omitted": 0.03373419444583448,
+        "gate_rank": 40,
+        "full": false,
+        "fit": 0.004108916999999934,
+        "feedback": {
+          "accepted": false,
+          "age": 0
+        },
+        "left": 4,
+        "width": 5,
+        "rank": 32,
+        "defect": 1.525757917389912e-14,
+        "displacement": 0.01906568386609806,
+        "movement": 0.7307397355768327,
+        "split": 0.00396574999999999
+      },
+      "wall": 0.009264416000000053,
+      "cpu": 0.009261000000000075,
+      "rss": 128.046875,
+      "backend": "Local",
+      "left": 4,
+      "width": 5,
+      "output": "8535b42560a506975e4d6c159fb8b8a301c78bbef99511a8cc883585bd9725b3",
+      "check": {
+        "hash": "8535b42560a506975e4d6c159fb8b8a301c78bbef99511a8cc883585bd9725b3",
+        "bonds": [
+          4,
+          16,
+          32,
+          32,
+          32,
+          32,
+          16,
+          4
+        ],
+        "raw": 0.18042132511791467,
+        "radius": 0.0,
+        "upper": 0.18042332511791467,
+        "norm": 0.9999999999999986,
+        "skew": 0.0
+      },
+      "diagnostic": true
+    }
+  ],
+  "wall": 0.21679870900000003,
+  "cpu": 0.21632900000000022,
+  "rss": 128.046875,
+  "worker_rss": 292.546875,
+  "common_load": 0.020722000000000018,
+  "observer": 0.3301964580000001,
+  "first_failure": 2,
+  "completed": 4,
+  "passed": false
+}

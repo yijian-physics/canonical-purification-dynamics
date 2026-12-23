@@ -1,0 +1,39 @@
+.github/scripts
+....                                                                     [100%]
+4 passed in 4.91s
+
+automatic_rank_opening
+test_automatic_rank_opening.py  executable benchmark passed
+test_rank_opening_mps.py --n 4 executable benchmark passed
+factor_tdvp
+.....................                                                    [100%]
+21 passed in 0.58s
+
+factor_tdvp_accelerated
+.......................................                                  [100%]
+39 passed in 1.44s
+
+factor_tdvp_comparison
+..........                                                               [100%]
+10 passed in 0.51s
+
+galerkin_sylvester_tdvp
+........................................................................ [ 98%]
+.                                                                        [100%]
+73 passed in 2.70s
+
+half_petz_evolution
+test_half_petz_evolution.py --n 4 --steps 2 --time .1 executable benchmark passed
+kraus_tdvp_handoff
+test_automatic_rank_opening.py  executable benchmark passed
+transition_tdvp
+........................................................................ [ 12%]
+........................................................................ [ 24%]
+........................................................................ [ 36%]
+........................................................................ [ 49%]
+........................................................................ [ 61%]
+........................................................................ [ 73%]
+........................................................................ [ 86%]
+........................................................................ [ 98%]
+.........                                                                [100%]
+585 passed in 17.60s

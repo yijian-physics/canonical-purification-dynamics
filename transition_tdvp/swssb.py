@@ -13,25 +13,14 @@ from scipy import sparse
 from scipy.sparse.linalg import expm_multiply, spsolve
 from scipy.special import entr
 
+from .swssb_tables import ABSORB, SCRAMBLE, _local_populations as _local_populations
+
 
 def _check(n, alpha):
     if not isinstance(n, (int, np.integer)) or n < 3:
         raise ValueError("The periodic triple update needs at least three sites.")
     if not np.isfinite(alpha) or not 0 <= alpha <= 1:
         raise ValueError("alpha must lie in [0, 1].")
-
-
-def _local_populations():
-    absorb = np.zeros((4, 4))
-    # The occupation of the left site becomes left XOR right; right is cleared.
-    absorb[[0, 2, 2, 0], np.arange(4)] = 1
-    scramble = np.zeros((8, 8))
-    for sector in ([0], [1, 2, 4, 7], [3, 5, 6]):
-        scramble[np.ix_(sector, sector)] = 1 / len(sector)
-    return absorb, scramble
-
-
-ABSORB, SCRAMBLE = _local_populations()
 
 
 def _transitions(n, alpha, states):

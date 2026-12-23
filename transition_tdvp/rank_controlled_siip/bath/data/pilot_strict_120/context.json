@@ -1,0 +1,40 @@
+{
+  "driver": "a7cc78e41ef9378af00038f79c0ab29c60da09fc427381f31f72bbc39196c0eb",
+  "files": {
+    "transition_tdvp.rank_controlled_siip.bath.layer": "32df8a92dcdd00f6b356f29822fb993c2424a9ff4c5372b0037594aa46141098",
+    "transition_tdvp.adaptive_spatial_siip.crossing": "33990da79c0b2d15f0cc8ccfc537b2dcd3f0500b8c2bd30299a1cb60692f5c63",
+    "transition_tdvp.scaling_adaptive_siip.prefix": "8f19058d0bf205823e05048808824ae150bc49e957d0015a24083f4105a4443e",
+    "transition_tdvp.compact_siip.scaling": "038ec5e0ea601617889c14d3b7e88931732edc5b6bb98f856076ec7a0dfc2735",
+    "transition_tdvp.compact_siip.rank_retry": "54119fdabdd0887a395a85d91528f671a298330fe097d43477a57b4d6a4c5d4d",
+    "transition_tdvp.compact_siip.adaptive": "5ef7e1baf6ae285a88e5fa5da42c21d1e0aa7a9f1a402b79c95c6ea7ded68ddb"
+  },
+  "a_s": 0.3217305829999999,
+  "mode": "strict",
+  "policy": {
+    "cap": 80,
+    "opening": 0.001,
+    "join": 0.001,
+    "tol": 2.5e-05,
+    "iterations": 48,
+    "rtol": 2e-05,
+    "motion": 0.2,
+    "curvature": 0.001,
+    "local": true,
+    "shift": 0.0,
+    "optimized": true,
+    "implicit": true,
+    "newton": 6,
+    "seed": 0.65,
+    "stream": true,
+    "incremental": true,
+    "cache": true,
+    "algebra": true,
+    "select": 0.0,
+    "inexact": 0.0,
+    "transport": false,
+    "workspace": 6000000,
+    "rss_mib": 2048
+  },
+  "budget": 120,
+  "rss": 85.1875
+}

@@ -1,0 +1,51 @@
+{
+  "overlap": [
+    {
+      "case": "9dhalf",
+      "max_abs": {
+        "density": 7.754137211673453e-16,
+        "root": 1.4299249677013427e-13,
+        "bath": 3.1086244689504383e-15,
+        "omitted": 4.773959005888173e-15,
+        "entropy": 4.440892098500626e-15,
+        "kick": 1.9984014443252818e-15
+      },
+      "events": 24
+    },
+    {
+      "case": "9dweak",
+      "max_abs": {
+        "density": 8.552032792165459e-16,
+        "root": 3.206670394952215e-13,
+        "bath": 5.773159728050814e-15,
+        "omitted": 3.189153585311799e-15,
+        "entropy": 3.1086244689504383e-15,
+        "kick": 2.6645352591003757e-15
+      },
+      "events": 24
+    }
+  ],
+  "preparation": {
+    "steps": 8,
+    "degree": 27,
+    "scaled_norm": 21.722193372676866,
+    "density_rad": 3.679022491908317e-17,
+    "density_gap": 5.167956677529822e-16
+  },
+  "sensitivity": {
+    "13dhalf": {
+      "events": 34,
+      "minimum_eigenvalue": 1.709056485403137e-10,
+      "maximum_residual": 1.0302350180507005e-15,
+      "sensitivity": 6.057576043106278e-11,
+      "maximum_cast": 2.9726590699349153e-08
+    },
+    "13dweak": {
+      "events": 34,
+      "minimum_eigenvalue": 1.709056485403137e-10,
+      "maximum_residual": 2.7881893058727795e-14,
+      "sensitivity": 1.0876030313354526e-09,
+      "maximum_cast": 2.5804934952338612e-08
+    }
+  }
+}

@@ -1,0 +1,2 @@
+n,h,target,budget,status,reached,steps,opening,setup,evolution,observer,opening_cut,open_error,peak,peak_t,first_fail,force_calls,work_cap,build,solve,compress,max_dim,peak_bond,force_bond,max_cut,minres,misses,max_residual,rss_mib
+17,0.0001,0.2,60.0,complete,0.2,16,0.002785917000000082,0.0046741249999999734,30.444950917,0.10364974999999887,0.0,0.0005869585117547474,0.0897765740153563,0.2,0.01,74,36,3.9007872930000063,22.354211464,3.60780075600001,46800,18,36,0.0032938186985762975,588,73,0.0031120925752276024,115.859375

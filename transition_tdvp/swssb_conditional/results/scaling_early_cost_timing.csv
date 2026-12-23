@@ -1,0 +1,3 @@
+profile,n,alpha,prep,method,cap,peak,repeats,cpu_s,wall_s,rss_mib,actions,individual_cpu_s,individual_rss_mib
+scaling_reference_cond-n32a0.05uniformb3c16h0.25earlyall_c48_h0.03125_t2.json,32,0.05,uniform,lift,16,0.004232573337709522,3,4.877337000000001,6.828134209,53.828125,384,4.88655 4.81299 4.87734,53.828 54.078 52.781
+scaling_reference_siip32early-c24_c48_h0.03125_t2.json,32,0.05,uniform,siip,24,0.0015209559164900987,3,29.509373,34.36629175,107.859375,1854,28.68561 29.50937 29.8243,93.891 107.859 111.141

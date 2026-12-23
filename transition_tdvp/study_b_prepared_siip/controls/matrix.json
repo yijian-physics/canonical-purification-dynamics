@@ -1,0 +1,25 @@
+{
+    "base": "ee5401bcbf9d4f36b79863ef20a4dcef75748f30",
+    "half_sizes": [5,7,9],
+    "bridge": {"V": 0.5, "t": 0.6931471805599453, "bath_p": 0.5, "methods": ["stock", "stock-off", "trial-off", "relaxed-off", "new", "new-off"]},
+    "scramble": {
+        "uncoupled": {"V":0, "t":0.2, "bath_p":0.5},
+        "high": {"V":1.4, "t":0.85, "bath_p":0},
+        "low": {"V":1.4, "t":0.03, "bath_p":0},
+        "strong": {"V":2, "t":0.5, "bath_p":0.15}
+    },
+    "exterior": {"seeds":[120215,120216,120217], "depths":[0,2,8], "method":["stock","new"]},
+    "strong": {"seeds":[120197,120198,120199], "depths":[0,1,8], "method":["stock","trial","new"]},
+    "additional_baselines": "trial and relaxed on depth eight for one seed per exterior type, plus repeats if informative",
+    "fixed_window":4,
+    "extra_windows":[6,8],
+    "channel":"XX",
+    "exposure":0.125,
+    "guard_per_input":2e-6,
+    "threshold":0.01,
+    "solver_seconds":180,
+    "observer_seconds":600,
+    "memory_mib":2048,
+    "threads":1,
+    "stops":"Retain every attempt. A memory or time stop permits skipping slower variants at that size. Use shared depth zero over seeds. No control tunes the solver. No new holdouts."
+}

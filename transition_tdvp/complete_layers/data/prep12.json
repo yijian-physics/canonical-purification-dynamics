@@ -1,0 +1,22 @@
+{
+  "10": {
+    "bond": 47,
+    "error": 7.601637106008989e-06,
+    "digest": "f3d1f3db8f2f6df30620dd47c6c185269ecd947fa403c41ca3325ce13bc3cdbd"
+  },
+  "11": {
+    "bond": 92,
+    "error": 7.001795768226945e-06,
+    "digest": "4fb4ed1afad2445ba93b19d9ba1d3b685c5d06a3f19603b174ed353fe1d24bcc"
+  },
+  "00": {
+    "bond": 1,
+    "error": 1.7704898112243028e-14,
+    "digest": "44e3e06e31cc5bb849454f7bf9524cc3f7ced5ea59290ad3b06abd7a5d48b5a0"
+  },
+  "01": {
+    "bond": 2,
+    "error": 1.53820518121613e-14,
+    "digest": "2dea746f649528c8be11c4c2533531415716ddee5f630504bb28bd51d02bdb7b"
+  }
+}

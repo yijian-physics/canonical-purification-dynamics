@@ -1,0 +1,16 @@
+{
+  "n": 8,
+  "gamma": 1.0,
+  "provider": "cache",
+  "active": 3,
+  "fit": 5,
+  "cap": 16,
+  "steps": 37,
+  "gates": 1073,
+  "reached": 8.0,
+  "peak_bond": 16,
+  "discarded": 0.0009266504484014797,
+  "evolution_s": 8.654693329,
+  "evolution_cpu_s": 4.195454,
+  "rss_mib": 52.515625
+}

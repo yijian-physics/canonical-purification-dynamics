@@ -1,0 +1,380 @@
+{
+  "criteria": {
+    "low_gain": true,
+    "no_resource_stops": true,
+    "regressions": true,
+    "time": true,
+    "transfer": true
+  },
+  "field": {
+    "failures": {
+      "V2": {
+        "fit": 40,
+        "support": 24
+      },
+      "combined": {
+        "support": 24
+      },
+      "ranked": {
+        "time": 1
+      }
+    },
+    "gains": 40,
+    "median_ratio": 0.09084867058396084,
+    "n": 64,
+    "optimal4": 40,
+    "passed": {
+      "4/6": 0,
+      "6/8": 0,
+      "V2": 0,
+      "combined": 40,
+      "ranked": 63,
+      "single": 33
+    },
+    "regressions": 0,
+    "strict_both": {
+      "V2": 0,
+      "combined": 33
+    },
+    "strict_output": {
+      "V2": 0,
+      "combined": 38
+    }
+  },
+  "held": {
+    "failures": {
+      "V2": {
+        "fit": 38,
+        "support": 1
+      },
+      "combined": {},
+      "ranked": {}
+    },
+    "gains": 39,
+    "median_ratio": 0.022849040438714604,
+    "n": 48,
+    "optimal4": 48,
+    "passed": {
+      "4/6": 9,
+      "6/8": 0,
+      "V2": 9,
+      "combined": 48,
+      "ranked": 48,
+      "single": 45
+    },
+    "regressions": 0,
+    "strict_both": {
+      "V2": 0,
+      "combined": 29
+    },
+    "strict_output": {
+      "V2": 9,
+      "combined": 48
+    }
+  },
+  "high": {
+    "failures": {
+      "V2": {
+        "support": 12
+      },
+      "combined": {
+        "support": 12
+      },
+      "ranked": {}
+    },
+    "gains": 0,
+    "median_ratio": 0.5420485569340969,
+    "n": 12,
+    "optimal4": 0,
+    "passed": {
+      "4/6": 0,
+      "6/8": 0,
+      "V2": 0,
+      "combined": 0,
+      "ranked": 12,
+      "single": 0
+    },
+    "regressions": 0,
+    "strict_both": {
+      "V2": 0,
+      "combined": 0
+    },
+    "strict_output": {
+      "V2": 0,
+      "combined": 0
+    }
+  },
+  "join": {
+    "failures": {
+      "V2": {
+        "support": 10
+      },
+      "combined": {
+        "support": 10
+      },
+      "ranked": {}
+    },
+    "gains": 0,
+    "median_ratio": 0.9393949471265647,
+    "n": 20,
+    "optimal4": 10,
+    "passed": {
+      "4/6": 10,
+      "6/8": 7,
+      "V2": 10,
+      "combined": 10,
+      "ranked": 20,
+      "single": 10
+    },
+    "regressions": 0,
+    "strict_both": {
+      "V2": 10,
+      "combined": 10
+    },
+    "strict_output": {
+      "V2": 10,
+      "combined": 10
+    }
+  },
+  "late": {
+    "failures": {
+      "V2": {
+        "fit": 15
+      },
+      "combined": {},
+      "ranked": {}
+    },
+    "gains": 15,
+    "median_ratio": 0.008976265748043433,
+    "n": 17,
+    "optimal4": 17,
+    "passed": {
+      "4/6": 2,
+      "6/8": 0,
+      "V2": 2,
+      "combined": 17,
+      "ranked": 17,
+      "single": 17
+    },
+    "regressions": 0,
+    "strict_both": {
+      "V2": 0,
+      "combined": 13
+    },
+    "strict_output": {
+      "V2": 2,
+      "combined": 17
+    }
+  },
+  "main": {
+    "failures": {
+      "V2": {
+        "fit": 231,
+        "support": 317
+      },
+      "combined": {
+        "fit": 8,
+        "support": 317
+      },
+      "ranked": {
+        "loss": 7,
+        "time": 54
+      }
+    },
+    "gains": 223,
+    "median_ratio": 0.2965980259705536,
+    "n": 576,
+    "optimal4": 259,
+    "passed": {
+      "4/6": 28,
+      "6/8": 29,
+      "V2": 28,
+      "combined": 251,
+      "ranked": 515,
+      "single": 230
+    },
+    "regressions": 0,
+    "strict_both": {
+      "V2": 21,
+      "combined": 186
+    },
+    "strict_output": {
+      "V2": 25,
+      "combined": 222
+    }
+  },
+  "main_high": {
+    "failures": {
+      "V2": {},
+      "combined": {},
+      "ranked": {}
+    },
+    "gains": 0,
+    "median_ratio": null,
+    "n": 0,
+    "optimal4": 0,
+    "passed": {
+      "4/6": 0,
+      "6/8": 0,
+      "V2": 0,
+      "combined": 0,
+      "ranked": 0,
+      "single": 0
+    },
+    "regressions": 0,
+    "strict_both": {
+      "V2": 0,
+      "combined": 0
+    },
+    "strict_output": {
+      "V2": 0,
+      "combined": 0
+    }
+  },
+  "main_low": {
+    "failures": {
+      "V2": {
+        "fit": 61
+      },
+      "combined": {},
+      "ranked": {}
+    },
+    "gains": 61,
+    "median_ratio": 8.163235573566211e-05,
+    "n": 68,
+    "optimal4": 68,
+    "passed": {
+      "4/6": 7,
+      "6/8": 5,
+      "V2": 7,
+      "combined": 68,
+      "ranked": 68,
+      "single": 68
+    },
+    "regressions": 0,
+    "strict_both": {
+      "V2": 5,
+      "combined": 65
+    },
+    "strict_output": {
+      "V2": 6,
+      "combined": 67
+    }
+  },
+  "main_middle": {
+    "failures": {
+      "V2": {
+        "fit": 170,
+        "support": 317
+      },
+      "combined": {
+        "fit": 8,
+        "support": 317
+      },
+      "ranked": {
+        "loss": 7,
+        "time": 54
+      }
+    },
+    "gains": 162,
+    "median_ratio": 0.3203766471968892,
+    "n": 508,
+    "optimal4": 191,
+    "passed": {
+      "4/6": 21,
+      "6/8": 24,
+      "V2": 21,
+      "combined": 183,
+      "ranked": 447,
+      "single": 162
+    },
+    "regressions": 0,
+    "strict_both": {
+      "V2": 16,
+      "combined": 121
+    },
+    "strict_output": {
+      "V2": 19,
+      "combined": 155
+    }
+  },
+  "matched_pairs": 18,
+  "matched_times": {
+    "V2": 0.013208166500000007,
+    "combined": 0.03669016650000001
+  },
+  "max_mib": 1558.453125,
+  "medians": {
+    "5": 0.0014712290000034045,
+    "7": 0.03418352049999385,
+    "9": 0.25498841699999986
+  },
+  "paired_ratio": 2.3949337008664733,
+  "repeat_max_delta": 0.0,
+  "repeat_n": 192,
+  "retry": {
+    "loss": 2,
+    "pass": 35,
+    "time": 17
+  },
+  "transfer": {
+    "failures": {
+      "V2": {
+        "fit": 23
+      },
+      "combined": {},
+      "ranked": {}
+    },
+    "gains": 23,
+    "median_ratio": 0.0061145627883502016,
+    "n": 29,
+    "optimal4": 29,
+    "passed": {
+      "4/6": 6,
+      "6/8": 0,
+      "V2": 6,
+      "combined": 29,
+      "ranked": 29,
+      "single": 29
+    },
+    "regressions": 0,
+    "strict_both": {
+      "V2": 0,
+      "combined": 19
+    },
+    "strict_output": {
+      "V2": 6,
+      "combined": 29
+    }
+  },
+  "transient": {
+    "failures": {
+      "V2": {
+        "fit": 1
+      },
+      "combined": {},
+      "ranked": {}
+    },
+    "gains": 1,
+    "median_ratio": 0.2209315293653971,
+    "n": 2,
+    "optimal4": 2,
+    "passed": {
+      "4/6": 1,
+      "6/8": 0,
+      "V2": 1,
+      "combined": 2,
+      "ranked": 2,
+      "single": 2
+    },
+    "regressions": 0,
+    "strict_both": {
+      "V2": 0,
+      "combined": 0
+    },
+    "strict_output": {
+      "V2": 1,
+      "combined": 2
+    }
+  }
+}

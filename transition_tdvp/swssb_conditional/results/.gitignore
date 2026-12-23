@@ -1,0 +1,5 @@
+# These per-run files are merged losslessly into finite_trajectories.jsonl.gz.
+trajectory_*.json.gz
+adaptive_*.json.gz
+baseline_*.json.gz
+!baseline_large_siip_*.json.gz

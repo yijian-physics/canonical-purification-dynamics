@@ -1,0 +1,115 @@
+{
+  "cost_ratio": 1.5323018972943248,
+  "count": 184,
+  "arms": {
+    "ranked": {
+      "solver_s": 77.80832770700002,
+      "statuses": {
+        "pass": 184
+      },
+      "passed": 184,
+      "first": {},
+      "low_probe": 84,
+      "low_path": 70,
+      "common": 184
+    },
+    "adaptive": {
+      "solver_s": 29.38567536300002,
+      "statuses": {
+        "pass": 119,
+        "loss": 65
+      },
+      "passed": 119,
+      "first": {
+        "A": 59,
+        "P": 6
+      },
+      "low_probe": 80,
+      "low_path": 67,
+      "common": 119
+    },
+    "joint": {
+      "solver_s": 45.027726112000025,
+      "statuses": {
+        "pass": 130,
+        "loss": 54
+      },
+      "passed": 130,
+      "first": {
+        "A": 49,
+        "P": 1,
+        "B": 4
+      },
+      "low_probe": 80,
+      "low_path": 67,
+      "common": 130
+    },
+    "predict": {
+      "solver_s": 62.830374876999926,
+      "statuses": {
+        "pass": 130,
+        "loss": 54
+      },
+      "passed": 130,
+      "first": {
+        "A": 49,
+        "P": 1,
+        "B": 4
+      },
+      "low_probe": 80,
+      "low_path": 67,
+      "common": 130
+    },
+    "drift": {
+      "solver_s": 52.24246078099992,
+      "statuses": {
+        "pass": 119,
+        "loss": 65
+      },
+      "passed": 119,
+      "first": {
+        "A": 59,
+        "P": 6
+      },
+      "low_probe": 80,
+      "low_path": 67,
+      "common": 119
+    }
+  },
+  "gains": 11,
+  "regressions": 0,
+  "lost": [],
+  "add_feedback": {
+    "gains": 0,
+    "regressions": 0,
+    "lost": []
+  },
+  "add_predictor": {
+    "gains": 11,
+    "regressions": 0,
+    "lost": []
+  },
+  "passed": true,
+  "archive_discrepancies": {
+    "digest": 129,
+    "peak": 120,
+    "incremental": 129,
+    "P_final": 129,
+    "max_loss4": 0,
+    "A_peak": 120,
+    "B_peak": 120,
+    "P_peak": 129,
+    "depth": 0,
+    "gates": 0,
+    "status": 0,
+    "max_delta": {
+      "peak": 2.4146044538819744e-10,
+      "incremental": 2.296586652025899e-05,
+      "P_final": 1.761989012167525e-05,
+      "A_peak": 5.065927538572268e-11,
+      "B_peak": 2.0297779429467866e-10,
+      "P_peak": 9.829566271096674e-06
+    },
+    "unique_changed_mpo": 43
+  }
+}

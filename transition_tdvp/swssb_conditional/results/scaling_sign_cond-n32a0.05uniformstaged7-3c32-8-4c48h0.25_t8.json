@@ -1,0 +1,20 @@
+{
+  "profile": "cond-n32a0.05uniformstaged7-3c32-8-4c48h0.25",
+  "samples": 1048576,
+  "seed": 746097,
+  "times": [
+    8.0
+  ],
+  "point_risk": 1e-09,
+  "peak": 0.0,
+  "rows": [
+    {
+      "t": 8.0,
+      "negative": 0,
+      "negative_norm": 0.0,
+      "signed_lcb": 0.0,
+      "negative_norm_upper_95": 0.0016902511195179292,
+      "negative_norm_upper_at_point_risk": 0.004445565328401737
+    }
+  ]
+}

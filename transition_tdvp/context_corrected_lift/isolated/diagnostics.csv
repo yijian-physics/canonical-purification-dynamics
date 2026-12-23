@@ -1,0 +1,53 @@
+kind,arm,group,metric,online,count,misses,auc,lt_1pct,lt_1pct_misses
+main,V2,all,training,1,576,548,0.5785323253388946,360,332
+main,V2,all,check,1,576,548,0.9741266944734098,143,115
+main,V2,all,gap,1,576,548,0.5,576,548
+main,V2,all,displacement,1,576,548,0.5704509906152242,446,418
+main,V2,all,outside,0,576,548,0.978167361835245,40,17
+main,V2,all,missed,0,576,548,0.9778415015641293,60,32
+main,V2,feasible,training,1,259,231,0.22696351267779838,259,231
+main,V2,feasible,check,1,259,231,0.9570191713048856,105,77
+main,V2,feasible,gap,1,259,231,0.5,259,231
+main,V2,feasible,displacement,1,259,231,0.29576376004947436,259,231
+main,V2,feasible,outside,0,259,231,0.9814471243042672,31,8
+main,V2,feasible,missed,0,259,231,0.9797464440321583,51,23
+held,V2,all,training,1,48,39,0.42165242165242167,47,38
+held,V2,all,check,1,48,39,0.9686609686609686,20,11
+held,V2,all,gap,1,48,39,0.2777777777777778,48,39
+held,V2,all,displacement,1,48,39,0.2706552706552707,48,39
+held,V2,all,outside,0,48,39,0.8717948717948718,11,5
+held,V2,all,missed,0,48,39,0.8717948717948718,15,6
+held,V2,moving low,training,1,29,23,0.30434782608695654,29,23
+held,V2,moving low,check,1,29,23,1.0,13,7
+held,V2,moving low,gap,1,29,23,0.16666666666666666,29,23
+held,V2,moving low,displacement,1,29,23,0.2898550724637681,29,23
+held,V2,moving low,outside,0,29,23,0.8260869565217391,10,4
+held,V2,moving low,missed,0,29,23,0.8260869565217391,10,4
+main,combined,all,training,1,576,325,0.9966166104811524,265,14
+main,combined,all,check,1,576,325,0.9007906834201654,576,325
+main,combined,all,gap,1,576,325,0.8346736132393503,412,174
+main,combined,all,leak,1,576,325,0.6795280416794361,575,324
+main,combined,all,displacement,1,576,325,0.8253876800490346,471,220
+main,combined,all,outside,0,576,325,0.44207171314741034,40,9
+main,combined,all,missed,0,576,325,0.5483052405761569,60,9
+main,combined,feasible,training,1,259,8,0.8944223107569721,259,8
+main,combined,feasible,check,1,259,8,0.8914342629482072,259,8
+main,combined,feasible,gap,1,259,8,0.5306274900398407,244,6
+main,combined,feasible,leak,1,259,8,0.4778386454183267,259,8
+main,combined,feasible,displacement,1,259,8,0.5268924302788844,259,8
+main,combined,feasible,outside,0,259,8,0.5129482071713147,31,0
+main,combined,feasible,missed,0,259,8,0.5249003984063745,51,0
+held,combined,all,training,1,48,0,,46,0
+held,combined,all,check,1,48,0,,48,0
+held,combined,all,gap,1,48,0,,48,0
+held,combined,all,leak,1,48,0,,48,0
+held,combined,all,displacement,1,48,0,,48,0
+held,combined,all,outside,0,48,0,,6,0
+held,combined,all,missed,0,48,0,,10,0
+held,combined,moving low,training,1,29,0,,29,0
+held,combined,moving low,check,1,29,0,,29,0
+held,combined,moving low,gap,1,29,0,,29,0
+held,combined,moving low,leak,1,29,0,,29,0
+held,combined,moving low,displacement,1,29,0,,29,0
+held,combined,moving low,outside,0,29,0,,6,0
+held,combined,moving low,missed,0,29,0,,6,0

@@ -1,0 +1,7 @@
+n,V,phase,t,method,mode,width,h,trial,loss,reason
+5,0.0,B,0.001,siip,own,4,0.0,0,0.0007110723394351537,nonfinite curvature
+5,0.0,B,0.6931471805599453,siip,isolated,4,0.0,0,0.3477671296809821,nonfinite curvature
+5,0.0,B,0.6931471805599453,siip,own,4,0.0,0,0.3477671296809821,nonfinite curvature
+7,0.0,B,0.001,siip,own,4,0.0,0,0.0007110723394358337,nonfinite curvature
+7,0.5,B,0.001,siip,isolated,4,0.0,0,0.0007110723394309557,nonfinite curvature
+7,0.5,B,0.6931471805599453,siip,isolated,4,0.0,0,0.3477671296809821,nonfinite curvature

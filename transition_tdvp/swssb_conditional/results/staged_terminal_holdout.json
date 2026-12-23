@@ -1,0 +1,14 @@
+{
+  "t": 8,
+  "root": "cond-n32a0.05uniformstaged7-3c32-8-4c48h0.25",
+  "reference": "cond-p32a0.05uniformc72h0.015625all",
+  "seed": 114937,
+  "estimate": 0.009611952154143118,
+  "squared_estimate": 9.238962421353653e-05,
+  "squared_se": 7.966481603395451e-07,
+  "two_se_lower": 0.009528710715141763,
+  "two_se_upper": 0.009694478868624946,
+  "samples": 262144,
+  "material_clipped_conditionals": 0,
+  "zero_prefixes": 0
+}

@@ -1,0 +1,321 @@
+{
+  "case": "a",
+  "pair": 3,
+  "position": 1,
+  "method": "lift",
+  "name": "a3-lift",
+  "pid": 27460,
+  "start_ns": 1797847299206451000,
+  "end_ns": 1797847299520657000,
+  "thread_env": {
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "common": {
+    "hash": "55f2c1bfc9bc0ad94a603caff8c6369d648c54869a80d23443f5a31e972362cd",
+    "bonds": [
+      4,
+      16,
+      64,
+      256,
+      256,
+      64,
+      16,
+      4
+    ],
+    "raw": 3.1378400569996083e-15,
+    "radius": 0.0,
+    "upper": 2.00000000313784e-06,
+    "norm": 0.9999999999999845,
+    "skew": 3.803979001507133e-15
+  },
+  "converted": {
+    "hash": "d5c2c495961c6c4818eaabdf5d220e88b54823e84bc284e47fa4eda1018e30f6",
+    "bonds": [
+      4,
+      16,
+      64,
+      256,
+      256,
+      64,
+      16,
+      4
+    ],
+    "raw": 2.6425285982945697e-15,
+    "radius": 0.0,
+    "upper": 2.0000000026425284e-06,
+    "norm": 0.9999999999999839,
+    "skew": 0.0
+  },
+  "roundtrip": 1.9883163110041196e-15,
+  "setup": {
+    "wall": 0.06855487500000007,
+    "cpu": 0.068556,
+    "rss": 136.6875
+  },
+  "calls": [
+    {
+      "k": 1,
+      "j": 0,
+      "p": 0.009950166250831947,
+      "input": "d5c2c495961c6c4818eaabdf5d220e88b54823e84bc284e47fa4eda1018e30f6",
+      "mem_in": null,
+      "mem_out": null,
+      "elapsed": 0.09039220800000008,
+      "cpu_sum": 0.090393,
+      "info": {
+        "canon": 0.0007205839999999686,
+        "cols": 256,
+        "retained": 4,
+        "omitted": 0.0,
+        "gate_rank": 8,
+        "full": false,
+        "fit": 0.005735457999999971,
+        "feedback": {
+          "accepted": false,
+          "age": 0
+        },
+        "left": 0,
+        "width": 5,
+        "rank": 256,
+        "defect": 5.346602120034854e-15,
+        "displacement": 2.933419143467886e-07,
+        "movement": 0.09824081026567431,
+        "split": 0.01354349999999993
+      },
+      "wall": 0.021837333000000014,
+      "cpu": 0.021836999999999995,
+      "rss": 140.21875,
+      "backend": "Local",
+      "left": 0,
+      "width": 5,
+      "output": "6f67f8835b15827a7ac6bce42d162fe5b50c2ac5e406c6faaa9a1ee6ab45a8a9",
+      "check": {
+        "hash": "6f67f8835b15827a7ac6bce42d162fe5b50c2ac5e406c6faaa9a1ee6ab45a8a9",
+        "bonds": [
+          4,
+          4,
+          4,
+          4,
+          256,
+          64,
+          16,
+          4
+        ],
+        "raw": 1.4456789057780312e-08,
+        "radius": 0.0,
+        "upper": 2.01445678905778e-06,
+        "norm": 1.0000000000000222,
+        "skew": 0.0
+      },
+      "diagnostic": false
+    },
+    {
+      "k": 2,
+      "j": 2,
+      "p": 0.009950166250831947,
+      "input": "6f67f8835b15827a7ac6bce42d162fe5b50c2ac5e406c6faaa9a1ee6ab45a8a9",
+      "mem_in": null,
+      "mem_out": {
+        "left": 1,
+        "width": 5,
+        "age": 0,
+        "hash": "7c6ef9f6a703fe53aa27d4b04f587b64ec6f421e6da484bb573f6dc6bf07dd12"
+      },
+      "elapsed": 0.12086120800000005,
+      "cpu_sum": 0.12086199999999997,
+      "info": {
+        "canon": 0.0006574160000000218,
+        "cols": 256,
+        "retained": 16,
+        "omitted": 0.0,
+        "gate_rank": 32,
+        "full": false,
+        "fit": 0.010320875000000007,
+        "feedback": {
+          "accepted": false,
+          "age": 0
+        },
+        "left": 1,
+        "width": 5,
+        "rank": 64,
+        "defect": 1.2988450606232044e-14,
+        "displacement": 2.11805529224434e-05,
+        "movement": 0.09827640718082084,
+        "split": 0.013770249999999984,
+        "moment_bytes": 2097152
+      },
+      "wall": 0.03046899999999997,
+      "cpu": 0.03046899999999997,
+      "rss": 141.375,
+      "backend": "Local",
+      "left": 1,
+      "width": 5,
+      "output": "5bc101861c60f84e69ef9ecacbcc22615a040d95898013f87b69ca6090bdfba8",
+      "check": {
+        "hash": "5bc101861c60f84e69ef9ecacbcc22615a040d95898013f87b69ca6090bdfba8",
+        "bonds": [
+          4,
+          7,
+          10,
+          11,
+          8,
+          64,
+          16,
+          4
+        ],
+        "raw": 0.0015179283520913671,
+        "radius": 0.0,
+        "upper": 0.0015199283520913672,
+        "norm": 1.0000000000000075,
+        "skew": 0.0
+      },
+      "diagnostic": false
+    },
+    {
+      "k": 3,
+      "j": 4,
+      "p": 0.009950166250831947,
+      "input": "5bc101861c60f84e69ef9ecacbcc22615a040d95898013f87b69ca6090bdfba8",
+      "mem_in": {
+        "left": 1,
+        "width": 5,
+        "age": 0,
+        "hash": "7c6ef9f6a703fe53aa27d4b04f587b64ec6f421e6da484bb573f6dc6bf07dd12"
+      },
+      "mem_out": {
+        "left": 3,
+        "width": 5,
+        "age": 0,
+        "hash": "c376c2ed170e9f6a5a6fb998a96a48c861248fb57816b6ebbdc95765f59b4975"
+      },
+      "elapsed": 0.12863449900000007,
+      "cpu_sum": 0.128635,
+      "info": {
+        "canon": 0.0002844170000000368,
+        "cols": 40,
+        "retained": 20,
+        "omitted": 3.6890327791338236e-05,
+        "gate_rank": 40,
+        "full": false,
+        "fit": 0.0038362500000000965,
+        "feedback": {
+          "accepted": false,
+          "age": 0
+        },
+        "left": 3,
+        "width": 5,
+        "rank": 14,
+        "defect": 1.6182301004414765e-14,
+        "displacement": 2.395958347492457e-05,
+        "movement": 0.09955737178634155,
+        "split": 0.002784124999999915,
+        "moment_bytes": 327680
+      },
+      "wall": 0.0077732910000000155,
+      "cpu": 0.00777300000000003,
+      "rss": 141.765625,
+      "backend": "Local",
+      "left": 3,
+      "width": 5,
+      "output": "2738795852382dbfd7cf66313da2c3e961545b1593350427a010d2d94eab7aa4",
+      "check": {
+        "hash": "2738795852382dbfd7cf66313da2c3e961545b1593350427a010d2d94eab7aa4",
+        "bonds": [
+          4,
+          7,
+          10,
+          12,
+          14,
+          11,
+          8,
+          4
+        ],
+        "raw": 0.001706365273523049,
+        "radius": 0.0,
+        "upper": 0.0017083652735230491,
+        "norm": 1.0000000000000073,
+        "skew": 0.0
+      },
+      "diagnostic": false
+    },
+    {
+      "k": 4,
+      "j": 6,
+      "p": 0.009950166250831947,
+      "input": "2738795852382dbfd7cf66313da2c3e961545b1593350427a010d2d94eab7aa4",
+      "mem_in": {
+        "left": 3,
+        "width": 5,
+        "age": 0,
+        "hash": "c376c2ed170e9f6a5a6fb998a96a48c861248fb57816b6ebbdc95765f59b4975"
+      },
+      "mem_out": {
+        "left": 4,
+        "width": 5,
+        "age": 1,
+        "hash": "bc4cb3aa7e654fc5a2f1cc5f8d4c7ed604181b4c6d9e31b1365c8bf27db33654"
+      },
+      "elapsed": 0.13213679100000003,
+      "cpu_sum": 0.132137,
+      "info": {
+        "canon": 0.000247416999999972,
+        "cols": 12,
+        "retained": 10,
+        "omitted": 2.399564944949524e-05,
+        "gate_rank": 20,
+        "full": false,
+        "fit": 0.001977624999999983,
+        "feedback": {
+          "accepted": true,
+          "age": 1
+        },
+        "left": 4,
+        "width": 5,
+        "rank": 13,
+        "defect": 1.2222758926154872e-14,
+        "displacement": 2.1643429881274318e-05,
+        "movement": 0.09952406885416891,
+        "split": 0.0010545829999999423,
+        "moment_bytes": 98304
+      },
+      "wall": 0.0035022919999999624,
+      "cpu": 0.003502000000000005,
+      "rss": 141.859375,
+      "backend": "Local",
+      "left": 4,
+      "width": 5,
+      "output": "5e48c85ed5308e278b093107ffa3a5e353ffa54c81ef892067128119e6ea7fae",
+      "check": {
+        "hash": "5e48c85ed5308e278b093107ffa3a5e353ffa54c81ef892067128119e6ea7fae",
+        "bonds": [
+          4,
+          7,
+          10,
+          12,
+          13,
+          10,
+          8,
+          4
+        ],
+        "raw": 0.0011201520138664199,
+        "radius": 0.0,
+        "upper": 0.00112215201386642,
+        "norm": 1.0000000000000064,
+        "skew": 0.0
+      },
+      "diagnostic": false
+    }
+  ],
+  "wall": 0.13213679100000003,
+  "cpu": 0.132137,
+  "rss": 141.859375,
+  "worker_rss": 162.5,
+  "common_load": 0.02647529200000004,
+  "observer": 0.14024891699999997,
+  "first_failure": null,
+  "completed": 4,
+  "passed": true
+}

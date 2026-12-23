@@ -1,0 +1,21 @@
+{
+  "pages": {
+    "repeat": 1644,
+    "driven": 1824,
+    "crossing": 1634,
+    "larger": 1958,
+    "depth": 342,
+    "restart": 678,
+    "length": 294,
+    "cost": 1002
+  },
+  "sources": {
+    "summary.csv": "577295b7e0e60893e61392eeeb6f26bb2856b109773f4539b24872e01b066f4b",
+    "per_map.csv": "eb89a649e9fc267394c5a391295aae4240199807c514d82456838cfc5427f043",
+    "restart.csv": "266247e53c362a1d15fca22aa5ee232628b25cdc61b382b2e8eb2475458876d2",
+    "seed_restart.csv": "30d722f795791a422bc5e97a35bea91665e4547eb0016db50a069411cfc44136",
+    "cost.csv": "93bbf17b0fd6c7c9299f245037ba4ab61e64b3710072970d705c17f819fff673",
+    "economy_events.csv": "21a3ee0e22754f8fa765af1432afc683448ab1d9f462a3bed82d7aed8cdfab5e",
+    "economy.csv": "f56223627637fb0ae69070dd3e4dfd7be9b2ef05c36e8b9d33260ef5f12aca43"
+  }
+}

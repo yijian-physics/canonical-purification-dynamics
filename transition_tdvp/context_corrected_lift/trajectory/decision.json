@@ -1,0 +1,70 @@
+{
+  "count": 184,
+  "arms": {
+    "ranked": {
+      "passed": 184,
+      "nonpass": 0,
+      "loss": 0,
+      "inconclusive": 0,
+      "stops": 0,
+      "first": {},
+      "low_probe": 84
+    },
+    "lift": {
+      "passed": 22,
+      "nonpass": 162,
+      "loss": 162,
+      "inconclusive": 0,
+      "stops": 0,
+      "first": {
+        "P": 25,
+        "B": 23,
+        "A": 114
+      },
+      "low_probe": 15
+    },
+    "combined": {
+      "passed": 91,
+      "nonpass": 93,
+      "loss": 93,
+      "inconclusive": 0,
+      "stops": 0,
+      "first": {
+        "P": 6,
+        "A": 79,
+        "B": 8
+      },
+      "low_probe": 76
+    },
+    "fit": {
+      "passed": 91,
+      "nonpass": 93,
+      "loss": 93,
+      "inconclusive": 0,
+      "stops": 0,
+      "first": {
+        "P": 1,
+        "A": 84,
+        "B": 8
+      },
+      "low_probe": 76
+    },
+    "correction": {
+      "passed": 22,
+      "nonpass": 162,
+      "loss": 162,
+      "inconclusive": 0,
+      "stops": 0,
+      "first": {
+        "P": 25,
+        "B": 23,
+        "A": 114
+      },
+      "low_probe": 15
+    }
+  },
+  "regressions": 0,
+  "gains": 69,
+  "lost": [],
+  "passed": true
+}

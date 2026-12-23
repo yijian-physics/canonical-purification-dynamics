@@ -1,0 +1,51 @@
+{
+  "profile": "cond-n32a0.05pairsb3c16h0.25",
+  "samples": 32768,
+  "seed": 746097,
+  "point_risk": 1e-09,
+  "peak": 0.14503054767337412,
+  "rows": [
+    {
+      "t": 0.0,
+      "negative": 0,
+      "negative_norm": 0.0,
+      "signed_lcb": 0.0
+    },
+    {
+      "t": 0.01,
+      "negative": 0,
+      "negative_norm": 0.0,
+      "signed_lcb": 0.0
+    },
+    {
+      "t": 0.125,
+      "negative": 1,
+      "negative_norm": 0.005524271728019903,
+      "signed_lcb": 1.7469281078584296e-07
+    },
+    {
+      "t": 0.5,
+      "negative": 113,
+      "negative_norm": 0.05872381397801917,
+      "signed_lcb": 0.04294970419380327
+    },
+    {
+      "t": 1.0,
+      "negative": 350,
+      "negative_norm": 0.10334966058846057,
+      "signed_lcb": 0.08726900590833206
+    },
+    {
+      "t": 2.0,
+      "negative": 470,
+      "negative_norm": 0.1197633571621554,
+      "signed_lcb": 0.10364870366494007
+    },
+    {
+      "t": 4.0,
+      "negative": 851,
+      "negative_norm": 0.1611535261307521,
+      "signed_lcb": 0.14503054767337412
+    }
+  ]
+}

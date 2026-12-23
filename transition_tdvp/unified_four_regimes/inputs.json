@@ -1,0 +1,96 @@
+{
+  "states": {
+    "a": {
+      "v": 0.0,
+      "t": 0.01,
+      "p": 0.009950166250831947,
+      "key": "l9v0k1",
+      "hash": "55f2c1bfc9bc0ad94a603caff8c6369d648c54869a80d23443f5a31e972362cd",
+      "rho_hash": "681f48b978fec0aa1c0f9075c188082859b18376f08f9ba5f326de9ba7250cb3",
+      "origin": "reference.rho + matrix_to_mpo",
+      "bonds": [
+        4,
+        16,
+        64,
+        256,
+        256,
+        64,
+        16,
+        4
+      ],
+      "reconstruction": 3.1378400569996083e-15,
+      "density_residual": 2.6657618595384823e-15,
+      "offline_wall": 0.35054404200000006
+    },
+    "b": {
+      "v": 0.0,
+      "t": 0.6931471805599453,
+      "p": 0.5,
+      "key": "l9v0k6",
+      "hash": "eb90460079b65685e7f0676ac6d3fcfac947a84a25b36ca6e72cdd064ab2e01a",
+      "rho_hash": "cbe64eaf08b5f893c6dcb77ac0debb3fb2837e9a72ab69a0c9375dcc698c6cf9",
+      "origin": "reference.rho + matrix_to_mpo",
+      "bonds": [
+        4,
+        16,
+        64,
+        107,
+        97,
+        52,
+        16,
+        4
+      ],
+      "reconstruction": 7.082322586555082e-14,
+      "density_residual": 4.91159008194651e-15,
+      "offline_wall": 0.19125291700000002
+    },
+    "c": {
+      "v": 0.5,
+      "t": 0.01,
+      "p": 0.009950166250831947,
+      "key": "l9v0.5k1",
+      "hash": "c3bfec8485a3effda7072388cc56f2650cad820704a99facdcc6b3483053175c",
+      "rho_hash": "a9f743eec12a1d92d81a3aa5d94a12ec982c363550b2fdb64105137d0fe8717e",
+      "origin": "Study B bank",
+      "bonds": [
+        4,
+        16,
+        64,
+        256,
+        256,
+        64,
+        16,
+        4
+      ],
+      "reconstruction": 3.1459367789293215e-15,
+      "density_residual": 6.045109828114005e-15,
+      "offline_wall": 0.2684874999999999
+    },
+    "d": {
+      "v": 0.5,
+      "t": 0.6931471805599453,
+      "p": 0.5,
+      "key": "l9v0.5k6",
+      "hash": "b9ab11216fe46ddbfee70f8a36f80bd99adc1f88ccacc0c2cd07573406a7fe3e",
+      "rho_hash": "7d15f65e0ab82eca46a078ba04d374233ae4f3b1d4b01bab54e68eade5d6d452",
+      "origin": "Study B bank",
+      "bonds": [
+        4,
+        16,
+        64,
+        203,
+        187,
+        56,
+        16,
+        4
+      ],
+      "reconstruction": 5.329650772031461e-14,
+      "density_residual": 2.3698076798550746e-15,
+      "offline_wall": 0.17794445800000003
+    }
+  },
+  "distances": {
+    "ac": 0.0003030496091429518,
+    "bd": 0.4198277547868603
+  }
+}

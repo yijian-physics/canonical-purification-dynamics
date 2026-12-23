@@ -1,0 +1,264 @@
+{
+  "key": "l7v0.5k6",
+  "arm": "rebuild",
+  "opts": {
+    "jacobi": false,
+    "edges": false
+  },
+  "limit": 30.0,
+  "load": 0.005762042000000189,
+  "input": "1322e5b6bd883cedcf29f410683987fafd70659b7ef500204747a32e4efc7742",
+  "wall": 1.038101,
+  "cpu": 0.7069750000000001,
+  "observer": 0.016357207999999845,
+  "rss": 263.3125,
+  "backend": "proper-block",
+  "calls": [
+    {
+      "left": 0,
+      "width": 3,
+      "dim": 2560,
+      "shape": [
+        1,
+        40,
+        8,
+        8
+      ],
+      "setup": 0.2141036249999999,
+      "krylov": 0.100011917,
+      "split": 0.005978334000000141,
+      "edge_hits": 0,
+      "edge_bytes": 2188448,
+      "edge_sites": 4,
+      "details": [
+        {
+          "iterations": 11,
+          "stop": "tolerance",
+          "relative": 0.0004405054268083348,
+          "update": 0.08627642707227495,
+          "projected": 0.12184330707942438,
+          "cache": 40960
+        },
+        {
+          "iterations": 13,
+          "stop": "tolerance",
+          "relative": 0.00027882232662552596,
+          "update": 0.006744528542862891,
+          "projected": 0.006519508029938601,
+          "cache": 40960
+        },
+        {
+          "iterations": 12,
+          "stop": "tolerance",
+          "relative": 0.0004806709239621919,
+          "update": 5.817209523354195e-05,
+          "projected": 4.8569257811607094e-05,
+          "cache": 40960
+        }
+      ],
+      "matvecs": 42,
+      "post": 2.3779568069620205e-08,
+      "normalized": 2.0187688112904058e-05,
+      "cut": 2.220446049250313e-16,
+      "rank": 40,
+      "work_bond": 16,
+      "j": 0,
+      "cumulative": 0.3329529579999999,
+      "rss": 230.15625
+    },
+    {
+      "left": 2,
+      "width": 3,
+      "dim": 16384,
+      "shape": [
+        16,
+        16,
+        8,
+        8
+      ],
+      "setup": 0.017342291999999926,
+      "krylov": 0.571261375,
+      "split": 0.029118833000000066,
+      "edge_hits": 0,
+      "edge_bytes": 137504,
+      "edge_sites": 4,
+      "details": [
+        {
+          "iterations": 14,
+          "stop": "tolerance",
+          "relative": 0.0003797793260276546,
+          "update": 0.08227608550308445,
+          "projected": 0.11495848260675458,
+          "cache": 4194304
+        },
+        {
+          "iterations": 16,
+          "stop": "tolerance",
+          "relative": 0.0003966988508168913,
+          "update": 0.0062347817514194276,
+          "projected": 0.005876312786653935,
+          "cache": 4194304
+        },
+        {
+          "iterations": 17,
+          "stop": "tolerance",
+          "relative": 0.0003366173101672531,
+          "update": 5.407663825908464e-05,
+          "projected": 3.9843085456050234e-05,
+          "cache": 4194304
+        }
+      ],
+      "matvecs": 53,
+      "post": 1.377158488199874e-08,
+      "normalized": 1.397733841652477e-08,
+      "cut": 1.1788159506791762e-14,
+      "rank": 40,
+      "work_bond": 64,
+      "j": 2,
+      "cumulative": 0.9507233329999998,
+      "rss": 242.34375
+    },
+    {
+      "left": 4,
+      "width": 3,
+      "dim": 2560,
+      "shape": [
+        40,
+        1,
+        8,
+        8
+      ],
+      "setup": 0.056546833000000074,
+      "krylov": 0.028331375000000047,
+      "split": 0.0024679999999999147,
+      "edge_hits": 0,
+      "edge_bytes": 1356960,
+      "edge_sites": 4,
+      "details": [
+        {
+          "iterations": 8,
+          "stop": "tolerance",
+          "relative": 0.0004797709945199025,
+          "update": 0.08448541204746492,
+          "projected": 0.1203062307322816,
+          "cache": 1638400
+        },
+        {
+          "iterations": 9,
+          "stop": "tolerance",
+          "relative": 0.0004134427949715385,
+          "update": 0.006506256853064579,
+          "projected": 0.0063938211151135654,
+          "cache": 1638400
+        },
+        {
+          "iterations": 9,
+          "stop": "tolerance",
+          "relative": 0.00030460394996124755,
+          "update": 5.2761069514263064e-05,
+          "projected": 4.646343811585972e-05,
+          "cache": 1638400
+        }
+      ],
+      "matvecs": 32,
+      "post": 1.4584792645378877e-08,
+      "normalized": 4.678977017683232e-05,
+      "cut": 4.440892098500626e-16,
+      "rank": 40,
+      "work_bond": 16,
+      "j": 4,
+      "cumulative": 1.038101,
+      "rss": 263.125
+    }
+  ],
+  "prefix": [
+    {
+      "raw": 1.5029945892197702e-14,
+      "radius": 0.0,
+      "herm": 5.125054253613906e-15,
+      "defect": 5.637666479715893e-15,
+      "upper": 2.0000000150299456e-06,
+      "digest": "1322e5b6bd883cedcf29f410683987fafd70659b7ef500204747a32e4efc7742",
+      "role": "input",
+      "j": 0,
+      "u": 0.0,
+      "p": 0.0,
+      "bonds": [
+        4,
+        16,
+        40,
+        40,
+        16,
+        4
+      ],
+      "storage": 193024
+    },
+    {
+      "raw": 0.0023981471669240516,
+      "radius": 0.0,
+      "herm": 0.0,
+      "defect": 0.0009769656846302507,
+      "upper": 0.0024001471669240514,
+      "digest": "bd1228d50edf78e796419dc7d05ba73b65e3a12573af7488f524debe5675c12e",
+      "role": "mix",
+      "j": 0,
+      "u": 20.0,
+      "p": 0.5,
+      "bonds": [
+        4,
+        16,
+        40,
+        40,
+        16,
+        4
+      ],
+      "storage": 193024
+    },
+    {
+      "raw": 0.0017339692822593872,
+      "radius": 0.0,
+      "herm": 0.0,
+      "defect": 0.0010292720647673158,
+      "upper": 0.0017359692822593873,
+      "digest": "b349343f36904cb782e4dd6c8d7c938b2d976218fcdbbd6cda76b1c4c4cf1bf6",
+      "role": "mix",
+      "j": 2,
+      "u": 20.0,
+      "p": 0.5,
+      "bonds": [
+        4,
+        16,
+        24,
+        40,
+        16,
+        4
+      ],
+      "storage": 135680
+    },
+    {
+      "raw": 0.0024079373874599194,
+      "radius": 0.0,
+      "herm": 0.0,
+      "defect": 0.0022475618664461656,
+      "upper": 0.002409937387459919,
+      "digest": "9d8944cabe23c6543455d096eadc62d5e105b8b4f9dc4b1d4156ae252a5a4df5",
+      "role": "mix",
+      "j": 4,
+      "u": 20.0,
+      "p": 0.5,
+      "bonds": [
+        4,
+        16,
+        24,
+        40,
+        16,
+        4
+      ],
+      "storage": 135680
+    }
+  ],
+  "peak": 0.002409937387459919,
+  "status": "complete",
+  "shift": 5.362035832712814e-16,
+  "source": "9b98a4d5db5364d0796bb64a15074939f4e7445f3b08f746105cff07f185d12b"
+}

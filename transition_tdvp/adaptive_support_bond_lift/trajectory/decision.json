@@ -1,0 +1,42 @@
+{
+  "count": 184,
+  "arms": {
+    "ranked": {
+      "statuses": {
+        "pass": 184
+      },
+      "passed": 184,
+      "first": {},
+      "low_probe": 84
+    },
+    "46": {
+      "statuses": {
+        "pass": 92,
+        "loss": 92
+      },
+      "passed": 92,
+      "first": {
+        "A": 79,
+        "P": 5,
+        "B": 8
+      },
+      "low_probe": 76
+    },
+    "joint": {
+      "statuses": {
+        "pass": 119,
+        "loss": 65
+      },
+      "passed": 119,
+      "first": {
+        "A": 59,
+        "P": 6
+      },
+      "low_probe": 80
+    }
+  },
+  "gains": 27,
+  "regressions": 0,
+  "lost": [],
+  "passed": true
+}

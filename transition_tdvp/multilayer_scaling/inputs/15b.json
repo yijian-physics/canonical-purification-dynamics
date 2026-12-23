@@ -1,0 +1,25 @@
+{
+  "source": "15b",
+  "hash": "4be3a91a67bd2791ba3b32342d5319f7b1d479d11e567f14eef4d40b01967f7e",
+  "bonds": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "raw": 7.4064621211403e-16,
+  "radius": 0.0,
+  "tol": null,
+  "observer": "transition_tdvp.multilayer_scaling.extended",
+  "details": {}
+}

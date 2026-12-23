@@ -1,0 +1,33 @@
+{
+  "commit": "65816360f348793b0156eade7306a04618a1b2dd",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "python": "3.9.6",
+  "versions": {
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "matplotlib": "3.9.4",
+    "pytest": "8.4.2"
+  },
+  "threads": 1,
+  "limit_MiB": 2048,
+  "manifest": "1bc26e26e2e3064d150637f43da1d702f2a0cf4aa7f2b2ba6915e46b7cdd7857",
+  "policy": {
+    "transition_tdvp.adaptive_local_lift.local": "94a1019b1f5cee4f16e559e5b39c577cef5ccdc3ac55b8b8f60e74ca54ff602f",
+    "transition_tdvp.compact_siip.ranked": "a8240628c0a1ee9dc8dfc158887f305a89c70b467f4c053034f946cddb030cc4"
+  },
+  "seed_ritz": 120097,
+  "seeds_depth": [
+    120197,
+    120198,
+    120199,
+    120200,
+    120201
+  ],
+  "seeds_exterior": [
+    120215,
+    120216,
+    120217,
+    120218,
+    120219
+  ]
+}

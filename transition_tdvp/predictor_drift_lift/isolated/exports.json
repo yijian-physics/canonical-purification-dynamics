@@ -1,0 +1,34 @@
+[
+  {
+    "extra_args": 0,
+    "shard": 0,
+    "i": 0,
+    "expected": "4e344b19a1a5359ca57447a6baaac7f89983a3559aeab5c9a5b63fddbd3f0fca",
+    "reconstructed": "a86c914e82a4441851c0dd3db81a87544691ac82b473260bb1d4f80d707dd42e",
+    "status": "preparation rejected before solver"
+  },
+  {
+    "extra_args": 0,
+    "shard": 1,
+    "i": 1,
+    "expected": "f981ac3adf9c551e80c1c55235690218ccd575b7123ef333a47a207bb0898793",
+    "reconstructed": "bd3a494591c1b121c2c5eb2671af1a9cbab105917f357f9957be303d53d5db55",
+    "status": "preparation rejected before solver"
+  },
+  {
+    "extra_args": 1,
+    "shard": 0,
+    "i": 0,
+    "expected": "4e344b19a1a5359ca57447a6baaac7f89983a3559aeab5c9a5b63fddbd3f0fca",
+    "reconstructed": "a86c914e82a4441851c0dd3db81a87544691ac82b473260bb1d4f80d707dd42e",
+    "status": "preparation rejected before solver"
+  },
+  {
+    "extra_args": 1,
+    "shard": 1,
+    "i": 1,
+    "expected": "f981ac3adf9c551e80c1c55235690218ccd575b7123ef333a47a207bb0898793",
+    "reconstructed": "bd3a494591c1b121c2c5eb2671af1a9cbab105917f357f9957be303d53d5db55",
+    "status": "preparation rejected before solver"
+  }
+]

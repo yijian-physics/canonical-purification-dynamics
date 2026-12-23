@@ -1,0 +1,15 @@
+{
+  "D": 75,
+  "limit": 1200,
+  "rss": 2050,
+  "cap": 256,
+  "kick": 0.001,
+  "baseline": "b95d8c820fcd195d72757b651dd870a9422920d9633f675e796cd6d7cdb4a248",
+  "schedules": {
+    "9bhalf-tail1500": "796637ea34029db1897e75282a80410278968988377802eadec2d1337b5165ec",
+    "9bhalf-published": "796637ea34029db1897e75282a80410278968988377802eadec2d1337b5165ec",
+    "9dhalf-tail1500": "db7c8ece4654af88cea7bdf45b751696ae73bb43ca1b04d1f907679344565136",
+    "9dhalf-published": "db7c8ece4654af88cea7bdf45b751696ae73bb43ca1b04d1f907679344565136"
+  },
+  "criterion": "One unchanged attempt. Grade all accepted events, input and conversion with the inherited 1% guarded criterion."
+}

@@ -1,0 +1,3 @@
+# Strong-coupling extension
+
+Preliminary physical calculations at larger V found width-four loss below 1e-4 at five sites and width-six loss below 1e-4 at seven sites even at t=.2. Follow that regime on both sizes at V=16,24,32,64,128, t=.2,.5,1, p=0,.5, with the original protocol. At nine sites add V=32 and 64, t=.2, p=0,.5 so the active six-site trial can have two fitting neighbors while remaining local. These large couplings are outside the requested main grid. Strong detuning can suppress some of the spin dynamics. Report the physical probe displacement separately. Apply the original deadlines without extensions. Keep these data separate from statistical fits.

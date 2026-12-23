@@ -1,0 +1,5 @@
+12775 grades 1088 prefixes 354 arms 1617 matched timings
+Verified 13 vector pages, embedded TrueType, no raster images, matching 320 dpi PNGs
+Published CSV and figure data checks reproduced
+Fresh 11-spin split replay agrees on all 50 signed grades
+533 passed, 240 warnings in 33.27s

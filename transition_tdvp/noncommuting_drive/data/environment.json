@@ -1,0 +1,16 @@
+{
+  "plan_sha256": "f1b45351ee9f79f8b50c41e54539e415b5fb86903942266ff2df957f9008fe17",
+  "base_tree": "12c1b9c75a7eaafb92dc98becb61c17c807a9a72",
+  "frozen_utc": "2026-12-22T09:54:48.643504+00:00",
+  "python": "3.9.6 (default, Apr  7 2026, 02:38:40) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "cpu_count": 8,
+  "threads": {
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  }
+}

@@ -1,0 +1,1 @@
+{"initial":[["X",0.30]],"post_step":[["X",1.0],["Z",1.0]],"rate_convention":"(1-exp(-2*h*rate))/2","order":"each layer left to right","grid":"A","h":0.025,"meaning":"fixed discrete refresh after each original spin segment, score independent continuous spin action between refreshes"}

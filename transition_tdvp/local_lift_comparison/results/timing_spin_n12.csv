@@ -1,0 +1,7 @@
+model,n,gamma,method,active,fit,cap,reached,peak_error,steps,actions_or_gates,evolution_s,cpu_s,evolution_rss_mib,scored_journal
+spin,12,1,siip,,,4,8.0,0.002747695019594027,28,702,9.891381541,9.729816,364.09375,opening_budget_n12_g1_extra2.json.gz
+spin,12,1,incoming,5,7,4,8.0,0.007730912299344972,28,644,3.0144383749999997,2.9852689999999997,65.421875,spin_n12_g1_w5_r7_c4_incoming_s1_h8_t8.json.gz
+spin,12,1,scheduled,5,7,4,8.0,0.009098910171616788,28,644,2.7506215,2.7278189999999998,55.0,spin_n12_g1_w5_r7_c4_scheduled_s1_h8_t8_sites-first.json.gz
+spin,12,1,scheduled-fixed,5,7,4,8.0,0.008322356743038847,21,483,1.914959791,1.88037,55.546875,spin_n12_g1_w5_r7_c4_scheduled_s1_h0.5_t8_sites-first_fixed.json.gz
+spin,12,1,scheduled,7,8,4,8.0,0.005246131758064227,28,644,11.886286667,11.799933999999999,80.625,spin_n12_g1_w7_r8_c4_scheduled_s1_h8_t8_sites-first.json.gz
+spin,12,1,incoming-fixed,5,7,4,8.0,0.008799395887316963,21,483,1.889526625,1.889527,60.65625,spin_n12_g1_w5_r7_c4_incoming_s1_h0.5_t8_fixed.json.gz

@@ -1,0 +1,10 @@
+{
+  "half":[11,13,15],
+  "v":0.5,
+  "clock":6,
+  "preparation":"independent final bath target in the large bank",
+  "default":"stock",
+  "forced":"new-off",
+  "baseline":"relaxed-off",
+  "priority":"Try default and forced candidate on all. Run relaxed-off on half 11 first, then largest if time permits. Keep timeouts."
+}

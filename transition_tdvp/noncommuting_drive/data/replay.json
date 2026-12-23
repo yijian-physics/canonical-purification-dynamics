@@ -1,0 +1,192 @@
+[
+  {
+    "tag": "bweak-lift",
+    "count": 31,
+    "max_abs": 7.955333440612389e-18
+  },
+  {
+    "tag": "bweak-siip",
+    "count": 31,
+    "max_abs": 1.0950441942103595e-17
+  },
+  {
+    "tag": "bhalf-lift",
+    "count": 31,
+    "max_abs": 4.0090153419214403e-13
+  },
+  {
+    "tag": "fresh-bhalf-lift-8",
+    "count": 3,
+    "max_abs": 2.55351295663786e-15
+  },
+  {
+    "tag": "fresh-bhalf-lift-13",
+    "count": 3,
+    "max_abs": 8.43769498715119e-15
+  },
+  {
+    "tag": "fresh-bhalf-lift-20",
+    "count": 3,
+    "max_abs": 2.831068712794149e-15
+  },
+  {
+    "tag": "fresh-bhalf-lift-27",
+    "count": 3,
+    "max_abs": 9.992007221626409e-16
+  },
+  {
+    "tag": "bhalf-siip",
+    "count": 31,
+    "max_abs": 7.806255641895632e-17
+  },
+  {
+    "tag": "dweak-lift",
+    "count": 31,
+    "max_abs": 2.0261570199409107e-15
+  },
+  {
+    "tag": "fresh-dweak-lift-15",
+    "count": 3,
+    "max_abs": 6.505213034913027e-19
+  },
+  {
+    "tag": "fresh-dweak-lift-20",
+    "count": 3,
+    "max_abs": 2.498001805406602e-16
+  },
+  {
+    "tag": "fresh-dweak-lift-27",
+    "count": 3,
+    "max_abs": 2.7755575615628914e-16
+  },
+  {
+    "tag": "dweak-siip",
+    "count": 31,
+    "max_abs": 7.45931094670027e-17
+  },
+  {
+    "tag": "dhalf-lift",
+    "count": 31,
+    "max_abs": 4.218847493575595e-15
+  },
+  {
+    "tag": "fresh-dhalf-lift-8",
+    "count": 3,
+    "max_abs": 2.220446049250313e-16
+  },
+  {
+    "tag": "fresh-dhalf-lift-13",
+    "count": 3,
+    "max_abs": 4.218847493575595e-15
+  },
+  {
+    "tag": "fresh-dhalf-lift-20",
+    "count": 3,
+    "max_abs": 1.1102230246251565e-15
+  },
+  {
+    "tag": "fresh-dhalf-lift-27",
+    "count": 3,
+    "max_abs": 1.4988010832439613e-15
+  },
+  {
+    "tag": "dhalf-siip",
+    "count": 31,
+    "max_abs": 1.1492543028346347e-15
+  },
+  {
+    "tag": "bzero-lift",
+    "count": 31,
+    "max_abs": 2.418862240879265e-19
+  },
+  {
+    "tag": "bzero-siip",
+    "count": 31,
+    "max_abs": 1.2914153668725917e-19
+  },
+  {
+    "tag": "dzero-lift",
+    "count": 31,
+    "max_abs": 4.996003610813204e-16
+  },
+  {
+    "tag": "fresh-dzero-lift-13",
+    "count": 3,
+    "max_abs": 1.2464481216034796e-18
+  },
+  {
+    "tag": "fresh-dzero-lift-19",
+    "count": 3,
+    "max_abs": 1.995101999791314e-18
+  },
+  {
+    "tag": "fresh-dzero-lift-25",
+    "count": 3,
+    "max_abs": 1.1622794060814026e-18
+  },
+  {
+    "tag": "dzero-siip",
+    "count": 31,
+    "max_abs": 3.122163443579351e-18
+  },
+  {
+    "tag": "b40-lift",
+    "count": 31,
+    "max_abs": 8.93729534823251e-15
+  },
+  {
+    "tag": "fresh-b40-lift-8",
+    "count": 3,
+    "max_abs": 1.1102230246251565e-16
+  },
+  {
+    "tag": "fresh-b40-lift-13",
+    "count": 3,
+    "max_abs": 1.5126788710517758e-15
+  },
+  {
+    "tag": "fresh-b40-lift-20",
+    "count": 3,
+    "max_abs": 1.8318679906315083e-15
+  },
+  {
+    "tag": "fresh-b40-lift-27",
+    "count": 3,
+    "max_abs": 5.440092820663267e-15
+  },
+  {
+    "tag": "b40-siip",
+    "count": 31,
+    "max_abs": 6.557254739192331e-16
+  },
+  {
+    "tag": "d40-lift",
+    "count": 31,
+    "max_abs": 8.854028621385623e-15
+  },
+  {
+    "tag": "fresh-d40-lift-8",
+    "count": 3,
+    "max_abs": 2.0539125955565396e-15
+  },
+  {
+    "tag": "fresh-d40-lift-13",
+    "count": 3,
+    "max_abs": 1.0269562977782698e-15
+  },
+  {
+    "tag": "fresh-d40-lift-20",
+    "count": 3,
+    "max_abs": 1.942890293094024e-16
+  },
+  {
+    "tag": "fresh-d40-lift-27",
+    "count": 3,
+    "max_abs": 6.106226635438361e-16
+  },
+  {
+    "tag": "d40-siip",
+    "count": 31,
+    "max_abs": 4.423544863740858e-17
+  }
+]

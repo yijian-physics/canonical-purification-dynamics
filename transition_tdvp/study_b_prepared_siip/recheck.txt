@@ -1,0 +1,42 @@
+Detached worktree at 57be9f9175486323b33895eb5395856e22ed3363
+Small cases from regenerated inputs and 17+17 using the supplied halves
+i9v1.4t0.85 [4, 16, 40, 160, 160, 40, 16, 4] 0.09737545295930428 0.06229304537442992
+s9v0.5 [4, 16, 34, 109, 160, 41, 16, 4] 0.2654442229278966 0.1448179010686106
+l9v0.5k6 [4, 16, 64, 203, 187, 56, 16, 4] [0.004344730662132035, 0.2654442229278966, 0.2410696463118711, 0.005479137395447253] [0.00035964446297676034, 0.1448179010686106, 0.004814571486071451, 0.0001601499181869137]
+main/s9v0.5-projected complete seconds 0.7219 high water MiB 122.69
+physical grade pass upper 0.0016182453433412805
+verified upper 0.0016182453433412805 max change 0.0
+main/i9v1.4t0.85-projected complete seconds 0.961 high water MiB 167.08
+physical grade pass upper 0.004674453861919326
+verified upper 0.004674453861919326 max change 0.0
+main/l9v0.5k6-projected complete seconds 2.5357 high water MiB 142.09
+physical grade pass upper 0.0020741382175363497
+verified upper 0.0020741382175363497 max change 0.0
+base/s9v0.5-stock complete seconds 4.5601 high water MiB 162.84
+physical grade pass upper 3.7314554784059115e-05
+verified upper 3.7314554784059115e-05 max change 0.0
+base/i9v1.4t0.85-relaxed complete seconds 7.3598 high water MiB 180.34
+physical grade pass upper 0.008090813466690458
+verified upper 0.008090813466690458 max change 0.0
+base/l9v0.5k6-tuned complete seconds 17.0675 high water MiB 224.62
+physical grade pass upper 0.0012948545550372419
+verified upper 0.0012948545550372419 max change 0.0
+check17-stock orbit complete 5.272049625 0.0033178829294178863 241.140625 True
+check17-new-off midpoint complete 5.968020791 0.005202609616930237 370.453125 True
+## HEAD (no branch)
+Larger jobs against the frozen common bank with final physical grades
+## HEAD (no branch)
+third/bigl17v0.5k6-projected unverified seconds 93.2708 high water MiB 681.8
+physical grade pass upper 0.00813070554435082
+verified upper 0.00813070554435082 max change 0.0
+main/bigs17v0.5k6-projected unverified seconds 7.245 high water MiB 660.38
+physical grade pass upper 0.003958676235733854
+verified upper 0.003958676235733854 max change 0.0
+main/bigl15v0.5k6-projected complete seconds 28.8105 high water MiB 628.31
+physical grade pass upper 0.007751566056422901
+verified upper 0.007751566056422901 max change 0.0
+## HEAD (no branch)
+cap64/bigl13v1.4k6-projected complete seconds 85.9937 high water MiB 1118.64
+physical grade pass upper 0.007170240885580749
+verified upper 0.007170240885580749 max change 0.0
+## HEAD (no branch)

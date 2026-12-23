@@ -1,0 +1,94 @@
+{
+  "base": "b94ba1e3cd0db2ee7fab7600dba27ba12b0210a3",
+  "source_plan": "f1b45351ee9f79f8b50c41e54539e415b5fb86903942266ff2df957f9008fe17",
+  "cases": {
+    "bweak": {
+      "source": "transition_tdvp/multilayer_scaling/inputs/11b.npz",
+      "sha256": "138564c50f8a220d952fa3b4d359d595fe1f3c7a23a094547127ba92de6a6c0a",
+      "digest": "dbffb190807cad36bc5208e773defb5a0fc2da22c1840715adb7a430de2ba609",
+      "schedule_sha256": "e323399a0b17f6cd4dd7f99a3d8faa5b26eee26e5eda24fe31ba3221a17b765d",
+      "p": 2e-06,
+      "v": 0.0
+    },
+    "bhalf": {
+      "source": "transition_tdvp/multilayer_scaling/inputs/11b.npz",
+      "sha256": "138564c50f8a220d952fa3b4d359d595fe1f3c7a23a094547127ba92de6a6c0a",
+      "digest": "dbffb190807cad36bc5208e773defb5a0fc2da22c1840715adb7a430de2ba609",
+      "schedule_sha256": "50a541b406a3125bd61b3adf53f82847719907925ff892797c1d17ecc9ab4a1b",
+      "p": 0.5,
+      "v": 0.0
+    },
+    "dweak": {
+      "source": "transition_tdvp/multilayer_scaling/inputs/11d.npz",
+      "sha256": "8ea5491f57b2546a07646c7af21b2d27a468e68d30e61b9e0e41ac845de9e701",
+      "digest": "48634400048e3be367e8fab7c1f912396c1be7dc0715f993409cd8c3959f1d39",
+      "schedule_sha256": "5a42853af3c3fd81e9642d3136557fd5a83eff50240762fd456c775c53efcef3",
+      "p": 2e-06,
+      "v": 0.5
+    },
+    "dhalf": {
+      "source": "transition_tdvp/multilayer_scaling/inputs/11d.npz",
+      "sha256": "8ea5491f57b2546a07646c7af21b2d27a468e68d30e61b9e0e41ac845de9e701",
+      "digest": "48634400048e3be367e8fab7c1f912396c1be7dc0715f993409cd8c3959f1d39",
+      "schedule_sha256": "78e559414335946c508ca54967d012aa0c8c50588f60732108f18cfaca415aeb",
+      "p": 0.5,
+      "v": 0.5
+    }
+  },
+  "policies": {
+    "published": {
+      "method": "siip",
+      "scale": 1.0,
+      "iterations": 17
+    },
+    "short": {
+      "method": "siip",
+      "scale": 1.0,
+      "iterations": 2
+    },
+    "economy": {
+      "method": "siip",
+      "scale": 1.6,
+      "iterations": 3
+    },
+    "lean": {
+      "method": "siip",
+      "scale": 2.5,
+      "iterations": 1
+    },
+    "tail30": {
+      "method": "lift",
+      "bath": 2.9999999999999997e-05
+    },
+    "tail500": {
+      "method": "lift",
+      "bath": 0.0005
+    },
+    "tail1500": {
+      "method": "lift",
+      "bath": 0.0015
+    },
+    "tail3000": {
+      "method": "lift",
+      "bath": 0.003
+    },
+    "tail5000": {
+      "method": "lift",
+      "bath": 0.005
+    },
+    "tail8000": {
+      "method": "lift",
+      "bath": 0.008
+    },
+    "tail12000": {
+      "method": "lift",
+      "bath": 0.012
+    }
+  },
+  "kick": 0.001,
+  "limit": 1200,
+  "goal": 0.01,
+  "rank": "minimum satisfying local squared tail budget; no imposed cap",
+  "metric": "Minimum full-run CPU among guarded passes, with wall, RSS and rank reported. Repeat finalists.",
+  "controller": "Published lift and overlap-predictor midpoint. Compare projected iteration limits and uniform numerical scales. No oracle or trajectory restarts."
+}

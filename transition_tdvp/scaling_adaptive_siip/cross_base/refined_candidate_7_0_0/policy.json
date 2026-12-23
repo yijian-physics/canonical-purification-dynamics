@@ -1,0 +1,16 @@
+{
+  "cap": 80,
+  "opening": 0.0005,
+  "join": 0.0005,
+  "tol": 2.5e-05,
+  "iterations": 48,
+  "rtol": 2e-05,
+  "motion": 0.2,
+  "curvature": 0.001,
+  "local": true,
+  "shift": 0.0,
+  "optimized": true,
+  "implicit": true,
+  "newton": 6,
+  "seed": 0.65
+}

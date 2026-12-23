@@ -1,0 +1,1254 @@
+{
+  "cases": {
+    "9bweak": {
+      "archived": "39a53998404a918c3d6ce3c5990adda71304354ee443747fe7381ddf5474a8a4",
+      "fresh": "4eddab99dad3e3bedc5acc04896565c46b5bc92bef24f65a0e71fbfa1ac09107",
+      "observables": "4893c988c756ea86408edd4ddaaf53f990c01b131c3d97f14dd3ed952b719c5f",
+      "common": 24,
+      "max_common_gap": 0.0,
+      "max_standard_gap": 1.3322676295501878e-15,
+      "summaries": [
+        {
+          "case": "9bweak",
+          "D": 5,
+          "events": 24,
+          "baths": 20,
+          "omitted": 0.0005950386698476142,
+          "z_signal": 2.0403759598516015e-06,
+          "small": true,
+          "L4": {
+            "max_bath": 1.6023975296430848e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.38389035899677104,
+            "max_signed_kick": 4.440892098500626e-16
+          },
+          "L6": {
+            "max_bath": 1.0608895710362276e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.3423972085432143,
+            "max_signed_kick": -0.03897127837929526
+          }
+        }
+      ],
+      "max_root_z_gap": 2.8892474367821175e-15
+    },
+    "9bhalf": {
+      "archived": "da779c8214848be1b33887b7fafac565e07a7e97044b95b89a65c6e04e7df2a8",
+      "fresh": "62dc4f4184f6c97d834424fb9c23773235b24800697fc0367cf9646672356bad",
+      "observables": "55e156b5c2ee6743ac8fd3cabd2c73a8c9942592a0dd86b88151ab9bf2331006",
+      "common": 99,
+      "max_common_gap": 0.0,
+      "max_standard_gap": 1.7763568394002505e-15,
+      "summaries": [
+        {
+          "case": "9bhalf",
+          "D": 5,
+          "events": 24,
+          "baths": 20,
+          "omitted": 1.0930487702304783,
+          "z_signal": 0.06669271853368496,
+          "small": false,
+          "L4": {
+            "max_bath": 0.35131698563713565,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "min_signed_kick": -0.2653881025861,
+            "max_signed_kick": 4.440892098500626e-16
+          },
+          "L6": {
+            "max_bath": 0.21684020134441795,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "min_signed_kick": -0.21684020134441706,
+            "max_signed_kick": -0.03874186592832407
+          }
+        },
+        {
+          "case": "9bhalf",
+          "D": 75,
+          "events": 374,
+          "baths": 300,
+          "omitted": 1.0930487702304779,
+          "z_signal": 0.22670644665497822,
+          "small": false,
+          "L4": {
+            "max_bath": 0.35131698563713565,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "min_signed_kick": -0.2653881025861,
+            "max_signed_kick": 1.7763568394002505e-15
+          },
+          "L6": {
+            "max_bath": 0.21684020134441795,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "min_signed_kick": -0.21684020134441706,
+            "max_signed_kick": 2.220446049250313e-15
+          }
+        }
+      ],
+      "max_root_z_gap": 2.8892474367821175e-15
+    },
+    "9dweak": {
+      "archived": "32a601c4ca9c57d45cf3c4d245d5d353fa8e1673468445eb59a52b5dbbacd920",
+      "fresh": "b0b1d9db6b8bb5ea9d4703308a56e50c21098d280a6903c0024bc165c9dfcf60",
+      "observables": "4999e7e0185bfb836d44c11ee873c74ea2b123d56be25aac3f19a2c54d87d8a4",
+      "common": 24,
+      "max_common_gap": 0.0,
+      "max_standard_gap": 1.9984014443252818e-15,
+      "summaries": [
+        {
+          "case": "9dweak",
+          "D": 5,
+          "events": 24,
+          "baths": 20,
+          "omitted": 0.00039877103026419455,
+          "z_signal": 4.970952381142594e-06,
+          "small": true,
+          "L4": {
+            "max_bath": 1.3825335998252086e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.35814787070193477,
+            "max_signed_kick": -8.881784197001252e-16
+          },
+          "L6": {
+            "max_bath": 1.009881804447943e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.27605384193036686,
+            "max_signed_kick": -0.0051477369383441385
+          }
+        }
+      ],
+      "max_root_z_gap": 2.3092659257274123e-15
+    },
+    "9dhalf": {
+      "archived": "e3ef94b6a3e93b90e932665fac6ab2f890f09a6bbc849c4b123e0eb6fc142416",
+      "fresh": "ef380e532b657c138c804be6a0a1111cf5e2fb6bd43c9c4f974d4c6c70b8e1f3",
+      "observables": "8b500156adda328e5c614e58d6df3b6a7b8965225d17acea9de936fb9fabdaf0",
+      "common": 99,
+      "max_common_gap": 0.0,
+      "max_standard_gap": 2.6645352591003757e-15,
+      "summaries": [
+        {
+          "case": "9dhalf",
+          "D": 5,
+          "events": 24,
+          "baths": 20,
+          "omitted": 1.0702659309402367,
+          "z_signal": 0.16248265169474188,
+          "small": false,
+          "L4": {
+            "max_bath": 0.2848069462007645,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "min_signed_kick": -0.24266093091269525,
+            "max_signed_kick": 1.3322676295501878e-15
+          },
+          "L6": {
+            "max_bath": 0.16244157465200537,
+            "strong_sweeps": [
+              1,
+              2,
+              4
+            ],
+            "min_signed_kick": -0.17575763068688577,
+            "max_signed_kick": -0.053060682510919666
+          }
+        },
+        {
+          "case": "9dhalf",
+          "D": 75,
+          "events": 374,
+          "baths": 300,
+          "omitted": 1.0740502715296552,
+          "z_signal": 0.06780540579561316,
+          "small": false,
+          "L4": {
+            "max_bath": 0.2848069462007645,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "min_signed_kick": -0.24266093091269525,
+            "max_signed_kick": 1.7763568394002505e-15
+          },
+          "L6": {
+            "max_bath": 0.16244157465200537,
+            "strong_sweeps": [
+              1,
+              2,
+              4
+            ],
+            "min_signed_kick": -0.17575763068688577,
+            "max_signed_kick": 3.1086244689504383e-15
+          }
+        }
+      ],
+      "max_root_z_gap": 1.5764580553371185e-15
+    },
+    "11bweak": {
+      "archived": "6478e94e36f730edaf2306db4430b7396c5bc238c655a3a607b47ff48dce3f86",
+      "fresh": "0f03d7255c1f3514fbd2907ed0834082029076fd577cad6f4771b7d5a2ef0b7c",
+      "observables": "c8818b6feffab9e829f94e5d221f91a7a33e0c0b012770e3a0b914b9b1574278",
+      "common": 29,
+      "max_common_gap": 0.0,
+      "max_standard_gap": 2.220446049250313e-15,
+      "summaries": [
+        {
+          "case": "11bweak",
+          "D": 5,
+          "events": 29,
+          "baths": 25,
+          "omitted": 0.0007455425922419757,
+          "z_signal": 4.776044049001948e-06,
+          "small": true,
+          "L4": {
+            "max_bath": 1.9245281482671572e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.40090431222122347,
+            "max_signed_kick": -4.440892098500626e-16
+          },
+          "L6": {
+            "max_bath": 1.654030688058583e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.5395971488054752,
+            "max_signed_kick": 4.440892098500626e-16
+          }
+        }
+      ],
+      "max_root_z_gap": 1.0349978412550686e-14
+    },
+    "11bhalf": {
+      "archived": "52d117362605452240e263a3e789424559e62cf4c627a2144832aaa930f94b31",
+      "fresh": "75d9b70ac77ee47935bc37dcb882fe2d32e5e3325032499fecf87b7bb3cd07ef",
+      "observables": "ee28e6698a57e1f45c8c9ba5c1051196efb05698dbab7a54bc872fdb772a8d14",
+      "common": 29,
+      "max_common_gap": 0.0,
+      "max_standard_gap": 2.220446049250313e-15,
+      "summaries": [
+        {
+          "case": "11bhalf",
+          "D": 5,
+          "events": 29,
+          "baths": 25,
+          "omitted": 1.1656356848950784,
+          "z_signal": 0.22220975427133552,
+          "small": false,
+          "L4": {
+            "max_bath": 0.35131698563713476,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "min_signed_kick": -0.43836870524720695,
+            "max_signed_kick": 0.0
+          },
+          "L6": {
+            "max_bath": 0.24254447108091792,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "min_signed_kick": -0.4305666374210708,
+            "max_signed_kick": 0.007866246310837877
+          }
+        }
+      ],
+      "max_root_z_gap": 1.8841791807421418e-14
+    },
+    "11dweak": {
+      "archived": "4425fcdc0174e5bead4dd3a03212678e8d8dff0be97d9cedf3bdea34fcc84568",
+      "fresh": "f3abf0eb6c0b4a056ccd25143932add11ce3135a269d8acad7f119b136095a12",
+      "observables": "bd9c76aac9c50105d8005f23badd9f19de67cb1d029d6a198d44eef8e1444cb7",
+      "common": 29,
+      "max_common_gap": 0.0,
+      "max_standard_gap": 2.220446049250313e-15,
+      "summaries": [
+        {
+          "case": "11dweak",
+          "D": 5,
+          "events": 29,
+          "baths": 25,
+          "omitted": 0.00047897654719878123,
+          "z_signal": 7.69002223490407e-06,
+          "small": true,
+          "L4": {
+            "max_bath": 1.6315931770538583e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.4004348707551091,
+            "max_signed_kick": 1.1102230246251565e-15
+          },
+          "L6": {
+            "max_bath": 1.4199055022423579e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.5378375200993686,
+            "max_signed_kick": 8.881784197001252e-16
+          }
+        }
+      ],
+      "max_root_z_gap": 6.709964222550449e-15
+    },
+    "11dhalf": {
+      "archived": "f20da02e3608c5aadc7e4c15458c3c595bd2aff100dd364597502e169232388f",
+      "fresh": "95c7553fb271e6889560fb68126161e7eba7d8110635b0f94d09d16a0f45af7d",
+      "observables": "564bdb1b7058fdd65cd3a573d0f33e76f57360ba913931bf6cfbd4fd47a4ef9c",
+      "common": 29,
+      "max_common_gap": 0.0,
+      "max_standard_gap": 1.7763568394002505e-15,
+      "summaries": [
+        {
+          "case": "11dhalf",
+          "D": 5,
+          "events": 29,
+          "baths": 25,
+          "omitted": 1.1410603181181889,
+          "z_signal": 0.3145130528942938,
+          "small": false,
+          "L4": {
+            "max_bath": 0.2843436222839686,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "min_signed_kick": -0.3473045551896834,
+            "max_signed_kick": -1.3322676295501878e-15
+          },
+          "L6": {
+            "max_bath": 0.17122275613828197,
+            "strong_sweeps": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "min_signed_kick": -0.3532306045307725,
+            "max_signed_kick": 0.007715807589581569
+          }
+        }
+      ],
+      "max_root_z_gap": 6.709964222550449e-15
+    },
+    "13bweak": {
+      "archived": "a762dfe1e93107748bceb16e232c6513f630656197750b867669dbf84d1986ba",
+      "fresh": "287535ae14aa2e5a06ab6b9b07012e203ed088801e14cd6f189c50b7084f6ee1",
+      "observables": "e352a62f808d29f9ef451d0e60651943a25060c4cb4d1e8406457109c2af2363",
+      "common": 34,
+      "max_common_gap": 3.552713678800501e-15,
+      "max_standard_gap": null,
+      "summaries": [
+        {
+          "case": "13bweak",
+          "D": 5,
+          "events": 34,
+          "baths": 30,
+          "omitted": 0.0007464433373843172,
+          "z_signal": 5.10296986030436e-06,
+          "small": true,
+          "L4": {
+            "max_bath": 1.9245281465796182e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.3838841133068771,
+            "max_signed_kick": 2.220446049250313e-16
+          },
+          "L6": {
+            "max_bath": 1.6540306868151333e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.34257944996129774,
+            "max_signed_kick": 4.440892098500626e-16
+          }
+        }
+      ],
+      "max_root_z_gap": 6.0528593272868435e-15
+    },
+    "13bhalf": {
+      "archived": "e6c49fa0c07006c2b7c50d6d5d4542ce7e91074caa1ec441eada149c19366bd5",
+      "fresh": "9ef1ec1d1c131fc0d4bba20ce219b527ef93fdffa2e9d1f27f37f303030043a4",
+      "observables": "09417caa17db2ec4eb8465af9f86f4c4f878f281035c3a014dff3566616e8e62",
+      "common": 34,
+      "max_common_gap": 0.0,
+      "max_standard_gap": null,
+      "summaries": [
+        {
+          "case": "13bhalf",
+          "D": 5,
+          "events": 34,
+          "baths": 30,
+          "omitted": 1.2130940261068324,
+          "z_signal": 0.22670644665497908,
+          "small": false,
+          "L4": {
+            "max_bath": 0.35131698563713565,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "min_signed_kick": -0.14627248076739097,
+            "max_signed_kick": 0.0
+          },
+          "L6": {
+            "max_bath": 0.24254447108094368,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "min_signed_kick": -0.21684020134441928,
+            "max_signed_kick": 0.11082401551294829
+          }
+        }
+      ],
+      "max_root_z_gap": 5.398625492034628e-15
+    },
+    "13dweak": {
+      "archived": "400e0363219006bc55556e43112d18ecb86d3f9f719fd404fee864ccf8c0c87f",
+      "fresh": "400e0363219006bc55556e43112d18ecb86d3f9f719fd404fee864ccf8c0c87f",
+      "observables": "a539a4250f39ddf28a476c4a40c4f36aa8631d7d63b43cbc64aaeddeffb81dd5",
+      "common": 34,
+      "max_common_gap": 0.0,
+      "max_standard_gap": null,
+      "summaries": [
+        {
+          "case": "13dweak",
+          "D": 5,
+          "events": 34,
+          "baths": 30,
+          "omitted": 0.00048003094211717366,
+          "z_signal": 9.609877245192492e-06,
+          "small": true,
+          "L4": {
+            "max_bath": 1.620115536815625e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.3679231696208567,
+            "max_signed_kick": 0.0
+          },
+          "L6": {
+            "max_bath": 1.4061537178644556e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.2903735796735547,
+            "max_signed_kick": 0.006739056356483086
+          }
+        }
+      ],
+      "max_root_z_gap": 1.582456882069035e-09
+    },
+    "13dhalf": {
+      "archived": "ec6cd1500262b3b9ff877d53ed6819a45e2c4f17237ef1e9047ef7dbc3c5882a",
+      "fresh": "ec6cd1500262b3b9ff877d53ed6819a45e2c4f17237ef1e9047ef7dbc3c5882a",
+      "observables": "18428ad47b8613ed94ecb0e5ddda6e08c7974bb6bb9ae54c3820992f9386f4d3",
+      "common": 34,
+      "max_common_gap": 0.0,
+      "max_standard_gap": null,
+      "summaries": [
+        {
+          "case": "13dhalf",
+          "D": 5,
+          "events": 34,
+          "baths": 30,
+          "omitted": 1.1884820572191066,
+          "z_signal": 0.3459443932281741,
+          "small": false,
+          "L4": {
+            "max_bath": 0.28433729879727987,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "min_signed_kick": -0.145896726150055,
+            "max_signed_kick": 0.0
+          },
+          "L6": {
+            "max_bath": 0.1624325507232296,
+            "strong_sweeps": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "min_signed_kick": -0.17595738015329365,
+            "max_signed_kick": 0.036264090223296463
+          }
+        }
+      ],
+      "max_root_z_gap": 1.1689428976048051e-08
+    },
+    "19bweak": {
+      "archived": "023daac43e606d88ea713840bef268c9c8765700e7d51fe9f8161dab7e77d566",
+      "fresh": "face3f3dee404dac7c98fb6df46d86883a1a838f8822d0c0fe5317093eefb134",
+      "observables": "be39455dda3c3951c8bee37761952c40a39b8514ce2867318b21ee510d49c46e",
+      "common": 49,
+      "max_common_gap": 3.552713678800501e-15,
+      "max_standard_gap": null,
+      "summaries": [
+        {
+          "case": "19bweak",
+          "D": 5,
+          "events": 49,
+          "baths": 45,
+          "omitted": 0.0007491390746743281,
+          "z_signal": 5.977408742757731e-06,
+          "small": true,
+          "L4": {
+            "max_bath": 1.9245281465796182e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.4008998345510839,
+            "max_signed_kick": 1.5543122344752192e-15
+          },
+          "L6": {
+            "max_bath": 1.6540306868151333e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.5395859929570479,
+            "max_signed_kick": 1.3322676295501878e-15
+          }
+        }
+      ],
+      "max_root_z_gap": 6.169836221638459e-15
+    },
+    "19bhalf": {
+      "archived": "677b4a060d3b7e094ec550b907b7c07df536f3012b92e1103a9fbcd8b1ee4856",
+      "fresh": "504c1603681a4212ba81f817b7404f4fa5acbe6ecaf7b9578f19a1480cccdc91",
+      "observables": "26a0687a4217614c438c08a8c9f8248b4c101ba662fd912e0e7d9e6fe3560755",
+      "common": 49,
+      "max_common_gap": 0.0,
+      "max_standard_gap": null,
+      "summaries": [
+        {
+          "case": "19bhalf",
+          "D": 5,
+          "events": 49,
+          "baths": 45,
+          "omitted": 1.3055303958447075,
+          "z_signal": 0.23969089915915573,
+          "small": false,
+          "L4": {
+            "max_bath": 0.35131698563713565,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "min_signed_kick": -0.3307738218065812,
+            "max_signed_kick": 8.881784197001252e-16
+          },
+          "L6": {
+            "max_bath": 0.24254447108094368,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "min_signed_kick": -0.32297175398044287,
+            "max_signed_kick": 1.3322676295501878e-15
+          }
+        }
+      ],
+      "max_root_z_gap": 5.431225754658738e-15
+    },
+    "31bweak": {
+      "archived": "92eb8848df6339b552380eaa945d51a4d57c9ba40a51fb76c104adfdf311e1e8",
+      "fresh": "f2832171192f4100b15b333a34b5452282dde7354d62ea69b85d7e525115e385",
+      "observables": "d6c1491f29006381cb3142186e8e16746270f9712a9a6a9ba5f4414c35c4e6c2",
+      "common": 79,
+      "max_common_gap": 3.552713678800501e-15,
+      "max_standard_gap": null,
+      "summaries": [
+        {
+          "case": "31bweak",
+          "D": 5,
+          "events": 79,
+          "baths": 75,
+          "omitted": 0.0007545016552244726,
+          "z_signal": 7.423452232192264e-06,
+          "small": true,
+          "L4": {
+            "max_bath": 1.9245281465796182e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": 0.0,
+            "max_signed_kick": 5.773159728050814e-15
+          },
+          "L6": {
+            "max_bath": 1.6540306868151333e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -8.881784197001252e-16,
+            "max_signed_kick": 1.7763568394002505e-15
+          }
+        }
+      ],
+      "max_root_z_gap": 6.131406688708713e-15
+    },
+    "31bhalf": {
+      "archived": "492f4c910c96999cd5b90e7b5f52341709563f0f2af0469b57d304f39683d215",
+      "fresh": "960fd75aeb5817a91a963b55160a636eea685721d565705a66a145eea9b57cb5",
+      "observables": "6a22c15145f2a0e46e16f3216433a16c6fe74796da0333f74338319107850ffe",
+      "common": 79,
+      "max_common_gap": 0.0,
+      "max_standard_gap": null,
+      "summaries": [
+        {
+          "case": "31bhalf",
+          "D": 5,
+          "events": 79,
+          "baths": 75,
+          "omitted": 1.3811228226215442,
+          "z_signal": 0.2637490388784761,
+          "small": false,
+          "L4": {
+            "max_bath": 0.35131698563713565,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "min_signed_kick": -1.532107773982716e-14,
+            "max_signed_kick": 4.440892098500626e-16
+          },
+          "L6": {
+            "max_bath": 0.24254447108094368,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "min_signed_kick": -1.2434497875801753e-14,
+            "max_signed_kick": 4.440892098500626e-16
+          }
+        }
+      ],
+      "max_root_z_gap": 6.884328367196486e-15
+    },
+    "47bweak": {
+      "archived": "2ba9bd3f52feda6ba6fe67f4d4c8036e2de14468d8180281f603a000e24ef77c",
+      "fresh": "72b0a1de38d04c97290a0e09bc93a2454642e6ed28d9122b2bc839c9550bdaa0",
+      "observables": "3160c0d4912748a85b045c2d5381dcd1253a3d6f85dad64f30e67ef348005300",
+      "common": 119,
+      "max_common_gap": 3.552713678800501e-15,
+      "max_standard_gap": null,
+      "summaries": [
+        {
+          "case": "47bweak",
+          "D": 5,
+          "events": 119,
+          "baths": 115,
+          "omitted": 0.0007615930280641885,
+          "z_signal": 8.996959489988751e-06,
+          "small": true,
+          "L4": {
+            "max_bath": 1.9245281465796182e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": 0.0,
+            "max_signed_kick": 4.218847493575595e-15
+          },
+          "L6": {
+            "max_bath": 1.6540306868151333e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -8.881784197001252e-16,
+            "max_signed_kick": 1.3322676295501878e-15
+          }
+        }
+      ],
+      "max_root_z_gap": 6.148833756222217e-15
+    },
+    "47bhalf": {
+      "archived": "436ec18cf92252eaa05430a681e6ccd66640419174da56b0beee2432f2731d18",
+      "fresh": "f69a148beaf251ed0d75653e5d2d1c4b74e0ee4689c48a2bf6060f4062725490",
+      "observables": "e22493f1666149b869728ea254952753f192393ae293d89c0761affadf8bf562",
+      "common": 119,
+      "max_common_gap": 0.0,
+      "max_standard_gap": null,
+      "summaries": [
+        {
+          "case": "47bhalf",
+          "D": 5,
+          "events": 119,
+          "baths": 115,
+          "omitted": 1.407248366108748,
+          "z_signal": 0.2927672454392973,
+          "small": false,
+          "L4": {
+            "max_bath": 0.35131698563713565,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "min_signed_kick": -1.532107773982716e-14,
+            "max_signed_kick": 4.440892098500626e-16
+          },
+          "L6": {
+            "max_bath": 0.24254447108094368,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "min_signed_kick": -1.2434497875801753e-14,
+            "max_signed_kick": 4.440892098500626e-16
+          }
+        }
+      ],
+      "max_root_z_gap": 1.147598910322472e-14
+    },
+    "63bweak": {
+      "archived": "0abda00a02879510f45a6e67b60fe06d80dd79123ae59d304a30b2aecb7f8848",
+      "fresh": "1a110e11438c208ca122c9e9062f09c5e9a4ad7cfd3a276fca5cca2259455ce5",
+      "observables": "9506b1168de59b2002a23e4596dfdd9a109796c2460a688749b3ee7ae402353a",
+      "common": 159,
+      "max_common_gap": 3.552713678800501e-15,
+      "max_standard_gap": null,
+      "summaries": [
+        {
+          "case": "63bweak",
+          "D": 5,
+          "events": 159,
+          "baths": 155,
+          "omitted": 0.0007686189777761777,
+          "z_signal": 1.033358200651434e-05,
+          "small": true,
+          "L4": {
+            "max_bath": 1.9245281465796182e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": 0.0,
+            "max_signed_kick": 4.218847493575595e-15
+          },
+          "L6": {
+            "max_bath": 1.6540306868151333e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -8.881784197001252e-16,
+            "max_signed_kick": 1.3322676295501878e-15
+          }
+        }
+      ],
+      "max_root_z_gap": 6.077378207091571e-15
+    },
+    "63bhalf": {
+      "archived": "81882f2bfb75701da6539de4fdfc1d43c2221f1902a0c64b7520dd163979b316",
+      "fresh": "cf1f4e11983c980b1fcccec216d476f07929f03537577fed3511ae98d4333f55",
+      "observables": "fa6e1683bbf00047eefd59555174a00efdb654022dd0210762b2eaad070fc969",
+      "common": 159,
+      "max_common_gap": 0.0,
+      "max_standard_gap": null,
+      "summaries": [
+        {
+          "case": "63bhalf",
+          "D": 5,
+          "events": 159,
+          "baths": 155,
+          "omitted": 1.4127366443397487,
+          "z_signal": 0.3191578990012742,
+          "small": false,
+          "L4": {
+            "max_bath": 0.35131698563713565,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "min_signed_kick": -1.532107773982716e-14,
+            "max_signed_kick": 4.440892098500626e-16
+          },
+          "L6": {
+            "max_bath": 0.24254447108094368,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "min_signed_kick": -1.2434497875801753e-14,
+            "max_signed_kick": 4.440892098500626e-16
+          }
+        }
+      ],
+      "max_root_z_gap": 1.8020445508962732e-14
+    },
+    "9buniform": {
+      "archived": "d6d6c8e554d1b0d470667f4e51e79ef9db80c5b4cc469ab6ac5baa7988c87578",
+      "fresh": "d6d6c8e554d1b0d470667f4e51e79ef9db80c5b4cc469ab6ac5baa7988c87578",
+      "observables": "531fecec188393a276c7dc48f3d6ffba4b20a86c31f87ffb47982d6229c3dfef",
+      "common": 499,
+      "max_common_gap": 0.0,
+      "max_standard_gap": 3.1086244689504383e-15,
+      "summaries": [
+        {
+          "case": "9buniform",
+          "D": 5,
+          "events": 24,
+          "baths": 20,
+          "omitted": 0.0019284998902992317,
+          "z_signal": 7.651112041563305e-06,
+          "small": true,
+          "L4": {
+            "max_bath": 5.911545026293652e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.38386336768110874,
+            "max_signed_kick": -2.886579864025407e-15
+          },
+          "L6": {
+            "max_bath": 3.7743484754937384e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.3423876078021615,
+            "max_signed_kick": -0.038983966563178374
+          }
+        },
+        {
+          "case": "9buniform",
+          "D": 75,
+          "events": 374,
+          "baths": 300,
+          "omitted": 0.015247465119259675,
+          "z_signal": 0.0003843715903609233,
+          "small": true,
+          "L4": {
+            "max_bath": 5.911545026293652e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.38386336768110874,
+            "max_signed_kick": 0.2884562212122843
+          },
+          "L6": {
+            "max_bath": 3.7743484754937384e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.3423876078021615,
+            "max_signed_kick": 0.428822516793121
+          }
+        },
+        {
+          "case": "9buniform",
+          "D": 100,
+          "events": 499,
+          "baths": 400,
+          "omitted": 0.019085729743950904,
+          "z_signal": 0.000493519143748162,
+          "small": true,
+          "L4": {
+            "max_bath": 5.911545026293652e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.38386336768110874,
+            "max_signed_kick": 0.2884562212122843
+          },
+          "L6": {
+            "max_bath": 3.7743484754937384e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.3423876078021615,
+            "max_signed_kick": 0.428822516793121
+          }
+        }
+      ],
+      "max_root_z_gap": 2.8892474367821175e-15
+    },
+    "9bforty": {
+      "archived": "19b9ed79872c70a1cfd7cad6fb0232dd40c5f2ceace14e83f0cea49582682fd3",
+      "fresh": "19b9ed79872c70a1cfd7cad6fb0232dd40c5f2ceace14e83f0cea49582682fd3",
+      "observables": "41f699bcfbfc9da12640a198ba4546840a78d0f6bf7acb68b2588e7de43af2db",
+      "common": 24,
+      "max_common_gap": 0.0,
+      "max_standard_gap": 3.552713678800501e-15,
+      "summaries": [
+        {
+          "case": "9bforty",
+          "D": 5,
+          "events": 24,
+          "baths": 20,
+          "omitted": 1.0886940788144481,
+          "z_signal": 0.06669056732695987,
+          "small": false,
+          "L4": {
+            "max_bath": 0.3450506021560482,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "min_signed_kick": -0.26467197172434065,
+            "max_signed_kick": -1.1102230246251565e-15
+          },
+          "L6": {
+            "max_bath": 0.2091401814047784,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "min_signed_kick": -0.21703718097090618,
+            "max_signed_kick": -0.03874174675851849
+          }
+        }
+      ],
+      "max_root_z_gap": 2.8892474367821175e-15
+    },
+    "9bzero": {
+      "archived": "ad9ad4a46a8a633431028e55b5db4f76135a9b02f646a834da7f27240f218ed2",
+      "fresh": "ad9ad4a46a8a633431028e55b5db4f76135a9b02f646a834da7f27240f218ed2",
+      "observables": "226cac2a54ebcf1e2e13722464298e5f977494a242bda16437713fe3405ca1b1",
+      "common": 24,
+      "max_common_gap": 0.0,
+      "max_standard_gap": 0.0,
+      "summaries": [
+        {
+          "case": "9bzero",
+          "D": 5,
+          "events": 24,
+          "baths": 20,
+          "omitted": 3.5424263462872106e-13,
+          "z_signal": 0.0,
+          "small": true,
+          "L4": {
+            "max_bath": 0.0,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.3839001774555282,
+            "max_signed_kick": 1.3322676295501878e-15
+          },
+          "L6": {
+            "max_bath": 0.0,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.3424007001298337,
+            "max_signed_kick": -0.03896666064072507
+          }
+        }
+      ],
+      "max_root_z_gap": 2.8892474367821175e-15
+    },
+    "9bmerged": {
+      "archived": "612cfa47dd888a9d6999237b270e23adfd75fac305784580777db759f5121516",
+      "fresh": "612cfa47dd888a9d6999237b270e23adfd75fac305784580777db759f5121516",
+      "observables": "52801ab673cf0aa19a8b422b1e89dfccc13bac980797fb35bda23f09cfb2e606",
+      "common": 24,
+      "max_common_gap": 0.0,
+      "max_standard_gap": 1.7763568394002505e-15,
+      "summaries": [
+        {
+          "case": "9bmerged",
+          "D": 5,
+          "events": 24,
+          "baths": 20,
+          "omitted": 0.01776948697717096,
+          "z_signal": 0.00012741255317431216,
+          "small": false,
+          "L4": {
+            "max_bath": 0.0008769943834288085,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.38329000600126495,
+            "max_signed_kick": 1.7763568394002505e-15
+          },
+          "L6": {
+            "max_bath": 0.000526819463981365,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.3421828928928492,
+            "max_signed_kick": -0.03925141577277458
+          }
+        }
+      ],
+      "max_root_z_gap": 2.8892474367821175e-15
+    },
+    "9bsplit": {
+      "archived": "5b8bb7fcfd439764f3cef31798bcc3dd086ae7484b846fbaba316f02d91c0c3d",
+      "fresh": "5b8bb7fcfd439764f3cef31798bcc3dd086ae7484b846fbaba316f02d91c0c3d",
+      "observables": "981ae1d6a665ecd971deac0ffa0be6d6af2f175c2689e806892749d72f747d9a",
+      "common": 324,
+      "max_common_gap": 0.0,
+      "max_standard_gap": 3.1086244689504383e-15,
+      "summaries": [
+        {
+          "case": "9bsplit",
+          "D": 5,
+          "events": 324,
+          "baths": 320,
+          "omitted": 0.017769486977164593,
+          "z_signal": 0.00012741255317546115,
+          "small": true,
+          "L4": {
+            "max_bath": 6.10248458725593e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.38329000600126273,
+            "max_signed_kick": -2.6645352591003757e-15
+          },
+          "L6": {
+            "max_bath": 3.9074468579425314e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.34218289289285186,
+            "max_signed_kick": -0.03925141577277813
+          }
+        }
+      ],
+      "max_root_z_gap": 2.8892474367821175e-15
+    },
+    "9duniform": {
+      "archived": "a099129bfaad6f9696da6c6c445b29018e88681c6cf968bed54d2d400a0542b5",
+      "fresh": "a099129bfaad6f9696da6c6c445b29018e88681c6cf968bed54d2d400a0542b5",
+      "observables": "c4ad29582a34c0f1b7f93ef2025fa0ed22b07766256fb09c4ee891a076eb0094",
+      "common": 499,
+      "max_common_gap": 0.0,
+      "max_standard_gap": 2.6645352591003757e-15,
+      "summaries": [
+        {
+          "case": "9duniform",
+          "D": 5,
+          "events": 24,
+          "baths": 20,
+          "omitted": 0.001340638677195106,
+          "z_signal": 1.8640345879284274e-05,
+          "small": true,
+          "L4": {
+            "max_bath": 5.1390101157622325e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.3581292237554219,
+            "max_signed_kick": -8.881784197001252e-16
+          },
+          "L6": {
+            "max_bath": 3.6826951316459855e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.27604739028038194,
+            "max_signed_kick": -0.0051590935897145584
+          }
+        },
+        {
+          "case": "9duniform",
+          "D": 75,
+          "events": 374,
+          "baths": 300,
+          "omitted": 0.013293801221285751,
+          "z_signal": 0.00014123347401409105,
+          "small": true,
+          "L4": {
+            "max_bath": 5.996468733782123e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.3581292237554219,
+            "max_signed_kick": 0.13397874306668234
+          },
+          "L6": {
+            "max_bath": 4.957686030859776e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.27604739028038194,
+            "max_signed_kick": 0.24411152362258548
+          }
+        },
+        {
+          "case": "9duniform",
+          "D": 100,
+          "events": 499,
+          "baths": 400,
+          "omitted": 0.016618160907643828,
+          "z_signal": 0.00043316402145997945,
+          "small": true,
+          "L4": {
+            "max_bath": 5.996468733782123e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.3581292237554219,
+            "max_signed_kick": 0.13397874306668234
+          },
+          "L6": {
+            "max_bath": 4.957686030859776e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.27604739028038194,
+            "max_signed_kick": 0.24411152362258548
+          }
+        }
+      ],
+      "max_root_z_gap": 1.6257755858903289e-15
+    },
+    "9dforty": {
+      "archived": "f4af031c86efd719dfe1de58ed8dc9352ff3de2304cfe2c30140df6e20e7c70d",
+      "fresh": "f4af031c86efd719dfe1de58ed8dc9352ff3de2304cfe2c30140df6e20e7c70d",
+      "observables": "5769bbba63f5c339b4c7b03a26d9dd53d0b7dc43560ab469914b7382c3d7e65c",
+      "common": 24,
+      "max_common_gap": 0.0,
+      "max_standard_gap": 1.7763568394002505e-15,
+      "summaries": [
+        {
+          "case": "9dforty",
+          "D": 5,
+          "events": 24,
+          "baths": 20,
+          "omitted": 1.065979050001859,
+          "z_signal": 0.16247741076425679,
+          "small": false,
+          "L4": {
+            "max_bath": 0.27970037699762207,
+            "strong_sweeps": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "min_signed_kick": -0.24241743367963764,
+            "max_signed_kick": 1.3322676295501878e-15
+          },
+          "L6": {
+            "max_bath": 0.16125668137609006,
+            "strong_sweeps": [
+              1,
+              2,
+              4
+            ],
+            "min_signed_kick": -0.17556023036432844,
+            "max_signed_kick": -0.05308506010124159
+          }
+        }
+      ],
+      "max_root_z_gap": 1.5764580553371185e-15
+    },
+    "9dzero": {
+      "archived": "67ed17b4a3c83070bf33381367ed9e96c3a49c658ef32d818ce4305daf659232",
+      "fresh": "67ed17b4a3c83070bf33381367ed9e96c3a49c658ef32d818ce4305daf659232",
+      "observables": "3cb8e12bb64058421b53fa39a76b5d212347616286883a2efffd0657d2c15723",
+      "common": 24,
+      "max_common_gap": 0.0,
+      "max_standard_gap": 0.0,
+      "summaries": [
+        {
+          "case": "9dzero",
+          "D": 5,
+          "events": 24,
+          "baths": 20,
+          "omitted": 3.569471895540767e-13,
+          "z_signal": 0.0,
+          "small": true,
+          "L4": {
+            "max_bath": 0.0,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.35815465313216355,
+            "max_signed_kick": 2.6645352591003757e-15
+          },
+          "L6": {
+            "max_bath": 0.0,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.27605618816946764,
+            "max_signed_kick": -0.005143604279488567
+          }
+        }
+      ],
+      "max_root_z_gap": 1.5764580553371185e-15
+    },
+    "9dmerged": {
+      "archived": "0e88200f89697cca48b4d1081a405afeb3b955d7009bbffe4a7b33fd766dd5c5",
+      "fresh": "0e88200f89697cca48b4d1081a405afeb3b955d7009bbffe4a7b33fd766dd5c5",
+      "observables": "6620526c4fc1d3faee1e776d4c92a4cbda531ed3fffd54088d90d557adcc09d8",
+      "common": 24,
+      "max_common_gap": 0.0,
+      "max_standard_gap": 2.220446049250313e-15,
+      "summaries": [
+        {
+          "case": "9dmerged",
+          "D": 5,
+          "events": 24,
+          "baths": 20,
+          "omitted": 0.01348235124166259,
+          "z_signal": 0.0003104142303343639,
+          "small": false,
+          "L4": {
+            "max_bath": 0.0007913173388036654,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.35773250064488415,
+            "max_signed_kick": -4.440892098500626e-16
+          },
+          "L6": {
+            "max_bath": 0.0005332787191725252,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.2759097370167929,
+            "max_signed_kick": -0.005398921321170036
+          }
+        }
+      ],
+      "max_root_z_gap": 1.8041124150158794e-15
+    },
+    "9dsplit": {
+      "archived": "d0a64eb6757274430abd03a46ad43c3fdafd5199df4346946fc5cc4c8e8462aa",
+      "fresh": "d0a64eb6757274430abd03a46ad43c3fdafd5199df4346946fc5cc4c8e8462aa",
+      "observables": "e1b5dd6efba3cf9449637c2d3c7341953d8da5b5fa60a2ce5582394fe308a7a8",
+      "common": 324,
+      "max_common_gap": 0.0,
+      "max_standard_gap": 3.1086244689504383e-15,
+      "summaries": [
+        {
+          "case": "9dsplit",
+          "D": 5,
+          "events": 324,
+          "baths": 320,
+          "omitted": 0.013482351241665039,
+          "z_signal": 0.00031041423033719394,
+          "small": true,
+          "L4": {
+            "max_bath": 5.293460843880382e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.3577325006448806,
+            "max_signed_kick": 1.9984014443252818e-15
+          },
+          "L6": {
+            "max_bath": 3.678761792746954e-05,
+            "strong_sweeps": [],
+            "min_signed_kick": -0.2759097370167911,
+            "max_signed_kick": -0.005398921321168704
+          }
+        }
+      ],
+      "max_root_z_gap": 1.9397156336316165e-15
+    }
+  },
+  "matched": {
+    "b": {
+      "max_loss_or_omission_gap": 6.661338147750939e-15,
+      "root_gap": 7.600204332162026e-13
+    },
+    "d": {
+      "max_loss_or_omission_gap": 5.773159728050814e-15,
+      "root_gap": 3.2267497695778643e-13
+    }
+  }
+}

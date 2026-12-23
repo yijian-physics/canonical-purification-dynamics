@@ -1,0 +1,39 @@
+{
+  "base": "e21c549a4d1cf14aaad92cd75b7032673dbfe3b4",
+  "reviewed": "e21c549a4d1cf14aaad92cd75b7032673dbfe3b4",
+  "base_branch": "research/suppress-accumulation-lift-siip",
+  "original": [
+    "r11a",
+    "r11b",
+    "r11c",
+    "r11d"
+  ],
+  "fixed": [
+    "low11b-0",
+    "r11b",
+    "low11d-0",
+    "r11d"
+  ],
+  "methods": [
+    "local",
+    "seed"
+  ],
+  "sha256": {
+    "transition_tdvp/accumulation_control/comparison.csv": "49c7143530072c548fb8b700882046cb678f9afc21c427d63b515d338288ec32",
+    "transition_tdvp/accumulation_control/economy.csv": "f56223627637fb0ae69070dd3e4dfd7be9b2ef05c36e8b9d33260ef5f12aca43",
+    "transition_tdvp/accumulation_control/economy_events.csv": "21a3ee0e22754f8fa765af1432afc683448ab1d9f462a3bed82d7aed8cdfab5e",
+    "transition_tdvp/accumulation_control/per_map.csv": "eb89a649e9fc267394c5a391295aae4240199807c514d82456838cfc5427f043",
+    "transition_tdvp/accumulation_control/plan.json": "97606c525a2cc93f239312c1cda2f142387e421e637b8f146ec8fd14de41f4c3",
+    "transition_tdvp/accumulation_control/scores/economy-low11b-0.gz": "04aa942da30afa03db66e660980282a85a1678de8cd46707a48c5969bb89eed9",
+    "transition_tdvp/accumulation_control/scores/economy-r11a.gz": "1ad5e5698311442101205f490089591aec86a0587ad1e93a4f86bc1842eee3f6",
+    "transition_tdvp/accumulation_control/scores/low11b-0.gz": "489073a2e9472a1f74f3d32d09efafcf1b3e55d058a6ba66929944b3b94933d0",
+    "transition_tdvp/accumulation_control/scores/low11d-0.gz": "01a2dc0795a329858e271ced2e2b645ffd3ecfd3c325e40e7e8921fcebeb1e16",
+    "transition_tdvp/accumulation_control/scores/probe-r11c-seed.gz": "cdb7a68dd1b3b3a3db9928a0c584e6de206ada255ccdf785bb6c321363e155e0",
+    "transition_tdvp/accumulation_control/scores/r11a.gz": "e58d2d016cfd5b756d45e0c5fe02da1adb84a31af7db34635e440773892df0c0",
+    "transition_tdvp/accumulation_control/scores/r11b.gz": "22739d885efa8c6a7affcdfe5daf8deff596bb647bced0f45d344a1329c7aca1",
+    "transition_tdvp/accumulation_control/scores/r11c.gz": "6f0d3b18f7854ad4a3549eec6ef43557f484f047791b38e1e2e50d05fc93d80e",
+    "transition_tdvp/accumulation_control/scores/r11d.gz": "1144732a9eef07b94e38d9930087eb1fe026bfb2cead8b7bbe43aea86ca05402",
+    "transition_tdvp/accumulation_control/scores/resource-low11d-0.gz": "a567edd394f37879a094acd28e0b1e0fb44d433585d301da1ea783cb290cc590",
+    "transition_tdvp/accumulation_control/summary.csv": "577295b7e0e60893e61392eeeb6f26bb2856b109773f4539b24872e01b066f4b"
+  }
+}

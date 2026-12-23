@@ -1,0 +1,58 @@
+{
+  "plan": "b95d8c820fcd195d72757b651dd870a9422920d9633f675e796cd6d7cdb4a248",
+  "time": "2026-12-22T12:01:55.040358+00:00",
+  "python": "3.9.6 (default, Apr  7 2026, 02:38:40) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "inputs": {
+    "9b": {
+      "sha": "dbd5a7ad14e8ed6b24b1b722d6adc5882b82a1138a5c6b227ff3cc7abd79567b",
+      "digest": "eb90460079b65685e7f0676ac6d3fcfac947a84a25b36ca6e72cdd064ab2e01a"
+    },
+    "9d": {
+      "sha": "1ee0827db164112983d9d970a496e97580e32c2b37ec6bd280f8cfa8689724ed",
+      "digest": "b9ab11216fe46ddbfee70f8a36f80bd99adc1f88ccacc0c2cd07573406a7fe3e"
+    },
+    "11b": {
+      "sha": "138564c50f8a220d952fa3b4d359d595fe1f3c7a23a094547127ba92de6a6c0a",
+      "digest": "dbffb190807cad36bc5208e773defb5a0fc2da22c1840715adb7a430de2ba609"
+    },
+    "11d": {
+      "sha": "8ea5491f57b2546a07646c7af21b2d27a468e68d30e61b9e0e41ac845de9e701",
+      "digest": "48634400048e3be367e8fab7c1f912396c1be7dc0715f993409cd8c3959f1d39"
+    },
+    "13b": {
+      "sha": "3f1c2585f129c45a252fcf88ed16b7830790d4ed6e8a5a8c7b3ae8ceb8fd8d68",
+      "digest": "0c432b861a617da4ed8b9c58f3457784aece95626fefaceb6fa5346edcf68e13"
+    },
+    "13d": {
+      "sha": "531d8465076e609cc4aa1e9bbaa82dfb7d3984c9754366c58f9a47885891479d",
+      "digest": "6d0bd9d50335916bb5726e6c626dff0b38ae23682c6a79aa9fc3cb0250d86023"
+    },
+    "15b": {
+      "sha": "013a7e8a1e3dd2c2438b7d7a9b3c9c60d275df7f4914b23b1bbe1f011b6905a0",
+      "digest": "4be3a91a67bd2791ba3b32342d5319f7b1d479d11e567f14eef4d40b01967f7e"
+    },
+    "19b": {
+      "sha": "f70aefa6a96b1e6216bf2db9338255c6233cc7c8c72da7b9dbed194f00b189b7",
+      "digest": "a945d8ce09497bebeb247503fc8fa856563ad3002d715457aaf6060ed48037bc"
+    },
+    "23b": {
+      "sha": "e2eeb8cab56db6c93d60d47abf743f21ee9b638a0504588505627e1fd71c1a11",
+      "digest": "1eca89ed61fc6113c9e435098a6065fa4da17c566cb6cb85269a46a68213aed0"
+    },
+    "31b": {
+      "sha": "53572883b10130dee5027c7b42f67ddd960d8616085f24cada23cb7236120a1f",
+      "digest": "4bb054bec288afecbdc585cad60c441ef99ef01214d6dfb4aec833cfa9cf3cb7"
+    },
+    "47b": {
+      "sha": "8b5733bc215e62e9a0ad75b6821e97091b7331e970b270d7ff191dd7e4847e8f",
+      "digest": "59dfe9c5241a8003e849ce06c8fdb5f9e4cf89b9b57d17606e6fe8360e4d2bfb"
+    },
+    "63b": {
+      "sha": "7500b21bc09068b8640292677ec4c3e47cf6dc587d19a18308fffb4efdd8ea54",
+      "digest": "47a48da6b7d8f8d9bee931e871782f32dfef1b07c83fb081ee0d9149f12a60b8"
+    }
+  }
+}
