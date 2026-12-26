@@ -1,5 +1,7 @@
 # Canonical purification dynamics
 
+[**Critical Ising chain under X and Z dephasing**](ising_cp/README.md) reproduces the canonical-root measurements through 256 sites. [Projected Sylvester solver](ising_cp/docs/algorithm.md) · [Theory and finite-size bounds](ising_cp/docs/physics.md) · [Reference data](ising_cp/reference/)
+
 [**CMI loss and tensor complexity**](transition_tdvp/cmi_loss_complexity/REPORT.md) compares 576 interior probes, connected evolutions and controlled changes of basis. It separates the best possible local action from fitting error and the cost of ranked S-II-P.
 
 [**Adaptive local unitary lift**](transition_tdvp/adaptive_local_lift/REPORT.md) reaches the 1% target through both early bath layers on chains up to 65 spins. The comparison with ranked S-II-P separates gate support, fitting information and accumulated error through the interacting crossing.
